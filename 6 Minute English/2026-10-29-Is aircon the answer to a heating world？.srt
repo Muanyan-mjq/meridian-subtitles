@@ -1,499 +1,499 @@
 1
-00:01:46,530 --> 00:01:50,910
+00:00:00,000 --> 00:00:04,380
 Hello, and welcome to 6 Minute English from BBC Learning English. I'm Georgie.
 
 2
-00:01:50,930 --> 00:01:51,710
+00:00:04,400 --> 00:00:05,180
 And I'm Neil.
 
 3
-00:01:51,840 --> 00:01:54,710
+00:00:05,310 --> 00:00:08,180
 Did you know there is now a video version of this podcast?
 
 4
-00:01:55,280 --> 00:01:57,900
+00:00:08,750 --> 00:00:11,370
 Find it at bbclearningenglish.com.
 
 5
-00:01:57,910 --> 00:01:58,690
+00:00:11,380 --> 00:00:12,160
 Hi Neil.
 
 6
-00:01:58,710 --> 00:01:59,770
+00:00:12,180 --> 00:00:13,240
 Hi Georgie.
 
 7
-00:01:59,790 --> 00:02:02,810
+00:00:13,260 --> 00:00:16,280
 So, Neil, we've just had a really hot summer in the UK.
 
 8
-00:02:03,080 --> 00:02:05,730
+00:00:16,550 --> 00:00:19,200
 Did you have air conditioning in your house?
 
 9
-00:02:05,880 --> 00:02:08,280
+00:00:19,350 --> 00:00:21,750
 I didn't have air conditioning in my house.
 
 10
-00:02:08,300 --> 00:02:12,250
+00:00:21,770 --> 00:00:25,720
 I wish I had, because it was really hot and I couldn't sleep.
 
 11
-00:02:12,270 --> 00:02:16,230
+00:00:25,740 --> 00:00:29,700
 No, I had one of those big fans, which didn't always do its job.
 
 12
-00:02:16,540 --> 00:02:18,570
+00:00:30,010 --> 00:00:32,040
 But there is a really serious side to this.
 
 13
-00:02:19,040 --> 00:02:21,790
+00:00:32,510 --> 00:00:35,260
 Heat records continue to be broken around the world.
 
 14
-00:02:22,180 --> 00:02:24,970
+00:00:35,650 --> 00:00:38,440
 You may be feeling that summers are getting too hot.
 
 15
-00:02:25,240 --> 00:02:27,890
+00:00:38,710 --> 00:00:41,360
 Have you been using air conditioning more to cope?
 
 16
-00:02:28,360 --> 00:02:29,870
+00:00:41,830 --> 00:00:43,340
 If so, you're not alone.
 
 17
-00:02:30,180 --> 00:02:33,400
+00:00:43,650 --> 00:00:46,870
 Experts are predicting that ten new air conditioning units
 
 18
-00:02:33,420 --> 00:02:36,870
+00:00:46,890 --> 00:00:50,340
 will be installed every second for the next 30 years.
 
 19
-00:02:37,200 --> 00:02:40,520
+00:00:50,670 --> 00:00:53,990
 Today on 6 Minute English, we're talking about this and whether air
 
 20
-00:02:40,540 --> 00:02:44,130
+00:00:54,010 --> 00:00:57,600
 conditioning really is the best way to cope with a warming world.
 
 21
-00:02:45,000 --> 00:02:48,130
+00:00:58,470 --> 00:01:01,600
 OK. As always, Neil, we'll start with a quiz question.
 
 22
-00:02:48,620 --> 00:02:52,130
+00:01:02,090 --> 00:01:05,600
 So, modern air conditioning was invented in 1902,
 
 23
-00:02:52,760 --> 00:02:54,990
+00:01:06,230 --> 00:01:08,460
 but what was it originally used for?
 
 24
-00:02:55,140 --> 00:03:01,470
+00:01:08,610 --> 00:01:14,940
 Is it: a) to protect people in hospitals, b) to dry ink, or c) to clean air?
 
 25
-00:03:01,940 --> 00:03:05,050
+00:01:15,410 --> 00:01:18,520
 Well, I have absolutely no idea, Georgie.
 
 26
-00:03:05,080 --> 00:03:07,930
+00:01:18,550 --> 00:01:21,400
 I'm going to guess and say c) clean air.
 
 27
-00:03:07,950 --> 00:03:11,450
+00:01:21,420 --> 00:01:24,920
 OK, Neil, we'll find out the answer at the end of the programme.
 
 28
-00:03:11,780 --> 00:03:13,490
+00:01:25,250 --> 00:01:26,960
 OK. Georgie, we've been talking about
 
 29
-00:03:13,510 --> 00:03:17,450
+00:01:26,980 --> 00:01:30,920
 how uncomfortable the hot weather can make you feel in the summer.
 
 30
-00:03:17,920 --> 00:03:20,390
+00:01:31,390 --> 00:01:33,860
 Is air conditioning all about comfort, though?
 
 31
-00:03:20,820 --> 00:03:22,630
+00:01:34,290 --> 00:01:36,100
 No, it's not just about comfort.
 
 32
-00:03:22,840 --> 00:03:25,770
+00:01:36,310 --> 00:01:39,240
 Summer heat can be a real health issue as well.
 
 33
-00:03:26,120 --> 00:03:28,450
+00:01:39,590 --> 00:01:41,920
 It's thought that across Europe, over 30,
 
 34
-00:03:28,470 --> 00:03:31,450
+00:01:41,940 --> 00:01:44,920
 000 people died as a result of this summer's heat.
 
 35
-00:03:32,120 --> 00:03:34,830
+00:01:45,590 --> 00:01:48,300
 Dr Radhika Khosla, an expert in climatology,
 
 36
-00:03:34,920 --> 00:03:37,560
+00:01:48,390 --> 00:01:51,030
 told BBC World Service's The Climate Question
 
 37
-00:03:37,580 --> 00:03:40,610
+00:01:51,050 --> 00:01:54,080
 how important air conditioning can be:
 
 38
-00:03:40,800 --> 00:03:42,990
+00:01:54,270 --> 00:01:56,460
 Actually, air conditioning is life-saving.
 
 39
-00:03:44,060 --> 00:03:46,980
+00:01:57,530 --> 00:02:00,450
 You know, in Singapore, when Lee Kuan Yew was asked
 
 40
-00:03:47,000 --> 00:03:52,410
+00:02:00,470 --> 00:02:05,880
 what made civilisation possible in the tropics, he said it was air conditioning.
 
 41
-00:03:52,880 --> 00:03:56,060
+00:02:06,350 --> 00:02:09,530
 And there are so many large parts of the world where we would not be able
 
 42
-00:03:56,080 --> 00:03:58,450
+00:02:09,550 --> 00:02:11,920
 to inhabit if we did not have air conditioning.
 
 43
-00:03:58,660 --> 00:04:02,530
+00:02:12,130 --> 00:02:16,000
 So, Radhika is saying that air conditioning is life-saving.
 
 44
-00:04:02,640 --> 00:04:04,970
+00:02:16,110 --> 00:02:18,440
 It literally stops people from dying.
 
 45
-00:04:05,000 --> 00:04:08,780
+00:02:18,470 --> 00:02:22,250
 Yes, and she makes the point that there are many parts of the world
 
 46
-00:04:08,800 --> 00:04:10,720
+00:02:22,270 --> 00:02:24,190
 that we would not be able to inhabit –
 
 47
-00:04:10,750 --> 00:04:13,550
+00:02:24,220 --> 00:02:27,020
 that means live in – without this technology.
 
 48
-00:04:13,800 --> 00:04:14,750
+00:02:27,270 --> 00:02:28,220
 OK Georgie.
 
 49
-00:04:14,770 --> 00:04:18,930
+00:02:28,240 --> 00:02:32,400
 So, it sounds like air conditioning has a lot of good things about it.
 
 50
-00:04:19,200 --> 00:04:20,590
+00:02:32,670 --> 00:02:34,060
 Is it all positive, though?
 
 51
-00:04:20,800 --> 00:04:23,070
+00:02:34,270 --> 00:02:36,540
 No. There are some serious downsides.
 
 52
-00:04:23,180 --> 00:04:27,090
+00:02:36,650 --> 00:02:40,560
 So, one big problem with air conditioning is the amount of energy it uses.
 
 53
-00:04:27,400 --> 00:04:30,390
+00:02:40,870 --> 00:02:43,860
 Let's hear more from Radhika talking to The Climate Question:
 
 54
-00:04:30,780 --> 00:04:33,470
+00:02:44,250 --> 00:02:46,940
 When air conditioning becomes the first,
 
 55
-00:04:33,500 --> 00:04:37,340
+00:02:46,970 --> 00:02:50,810
 go-to solution for how we deal with the increased,
 
 56
-00:04:37,360 --> 00:04:41,590
+00:02:50,830 --> 00:02:55,060
 prolonged and extreme heat that we're going to face and are facing,
 
 57
-00:04:41,660 --> 00:04:46,610
+00:02:55,130 --> 00:03:00,080
 it places stresses across the system that are not able to be met.
 
 58
-00:04:46,740 --> 00:04:48,810
+00:03:00,210 --> 00:03:02,280
 So, you know, we're going to see the grid collapse.
 
 59
-00:04:48,880 --> 00:04:50,710
+00:03:02,350 --> 00:03:04,180
 We're going to see emissions rise.
 
 60
-00:04:51,020 --> 00:04:53,470
+00:03:04,490 --> 00:03:06,940
 We're going to see all kinds of other impacts
 
 61
-00:04:53,500 --> 00:04:55,650
+00:03:06,970 --> 00:03:09,120
 that actually are quite detrimental.
 
 62
-00:04:55,680 --> 00:04:57,650
+00:03:09,150 --> 00:03:11,120
 And we reach a vicious cycle,
 
 63
-00:04:57,680 --> 00:05:00,830
+00:03:11,150 --> 00:03:14,300
 because then you're in a world where it's getting warmer.
 
 64
-00:05:01,220 --> 00:05:04,010
+00:03:14,690 --> 00:03:17,480
 We're using air conditioning to be able to protect ourselves.
 
 65
-00:05:04,320 --> 00:05:06,940
+00:03:17,790 --> 00:03:20,410
 That's leading to more emissions and more energy use.
 
 66
-00:05:06,960 --> 00:05:08,530
+00:03:20,430 --> 00:03:22,000
 That is then making the world warmer.
 
 67
-00:05:08,560 --> 00:05:10,110
+00:03:22,030 --> 00:03:23,580
 And then we need more air conditioning.
 
 68
-00:05:10,320 --> 00:05:11,810
+00:03:23,790 --> 00:03:25,280
 We heard about the grid.
 
 69
-00:05:11,880 --> 00:05:16,230
+00:03:25,350 --> 00:03:29,700
 The grid is the network that distributes electricity across towns,
 
 70
-00:05:16,420 --> 00:05:17,690
+00:03:29,890 --> 00:03:31,160
 cities and countries.
 
 71
-00:05:18,020 --> 00:05:18,920
+00:03:31,490 --> 00:03:32,390
 If people are trying
 
 72
-00:05:18,940 --> 00:05:22,180
+00:03:32,410 --> 00:03:35,650
 to use more electricity than it can cope with, then the grid
 
 73
-00:05:22,200 --> 00:05:26,810
+00:03:35,670 --> 00:03:40,280
 can collapse – you get power cuts, which is when you can't get any electricity.
 
 74
-00:05:27,340 --> 00:05:30,430
+00:03:40,810 --> 00:03:43,900
 We heard that air conditioning creates emissions,
 
 75
-00:05:30,640 --> 00:05:35,050
+00:03:44,110 --> 00:03:48,520
 which can lead the world to warm up, which means we then need more air conditioning.
 
 76
-00:05:35,440 --> 00:05:38,310
+00:03:48,910 --> 00:03:51,780
 This makes the world even warmer and so on.
 
 77
-00:05:38,580 --> 00:05:40,950
+00:03:52,050 --> 00:03:54,420
 And Radhika calls this a vicious cycle.
 
 78
-00:05:41,180 --> 00:05:43,430
+00:03:54,650 --> 00:03:56,900
 A vicious cycle, or a vicious circle,
 
 79
-00:05:43,500 --> 00:05:46,950
+00:03:56,970 --> 00:04:00,420
 is where a solution to a problem actually makes it worse,
 
 80
-00:05:47,100 --> 00:05:51,570
+00:04:00,570 --> 00:04:05,040
 which means you have to do more and that makes the problem even worse still.
 
 81
-00:05:52,160 --> 00:05:54,850
+00:04:05,630 --> 00:04:08,320
 OK. Well, that sounds like a bit of a problem.
 
 82
-00:05:55,160 --> 00:05:56,170
+00:04:08,630 --> 00:04:09,640
 What are the solutions?
 
 83
-00:05:56,740 --> 00:06:00,120
+00:04:10,210 --> 00:04:13,590
 Well, Radhika says that there are some things we should try first
 
 84
-00:06:00,140 --> 00:06:03,530
+00:04:13,610 --> 00:04:17,000
 before using air conditioning, which will still be important.
 
 85
-00:06:03,760 --> 00:06:06,530
+00:04:17,230 --> 00:04:20,000
 Here she is again talking to The Climate Question.
 
 86
-00:06:07,340 --> 00:06:11,730
+00:04:20,810 --> 00:04:25,200
 So, one of the most important things is to do passive cooling first.
 
 87
-00:06:12,240 --> 00:06:15,860
+00:04:25,710 --> 00:04:29,330
 Now, passive cooling is when we take steps
 
 88
-00:06:15,880 --> 00:06:19,350
+00:04:29,350 --> 00:04:32,820
 to provide thermal comfort that are not energy intensive.
 
 89
-00:06:20,120 --> 00:06:24,410
+00:04:33,590 --> 00:04:37,880
 Some of the most important ones are first to cut solar gain,
 
 90
-00:06:24,620 --> 00:06:26,050
+00:04:38,090 --> 00:04:39,520
 which is through things like shading.
 
 91
-00:06:26,940 --> 00:06:31,390
+00:04:40,410 --> 00:04:44,860
 Passive cooling is where you cool your house down without using a lot of energy.
 
 92
-00:06:31,660 --> 00:06:34,450
+00:04:45,130 --> 00:04:47,920
 Yes, heat from the sun can be blocked by shading,
 
 93
-00:06:34,620 --> 00:06:37,630
+00:04:48,090 --> 00:04:51,100
 which could be with trees, curtains or blinds.
 
 94
-00:06:37,960 --> 00:06:41,810
+00:04:51,430 --> 00:04:55,280
 OK Georgie. So, passive cooling and shading – that sounds really easy.
 
 95
-00:06:41,900 --> 00:06:43,030
+00:04:55,370 --> 00:04:56,500
 Is it that simple?
 
 96
-00:06:43,100 --> 00:06:45,050
+00:04:56,570 --> 00:04:58,520
 No, that's not all we have to do.
 
 97
-00:06:45,180 --> 00:06:48,760
+00:04:58,650 --> 00:05:02,230
 Radhika also talks about the importance of using sustainable energy
 
 98
-00:06:48,780 --> 00:06:51,890
+00:05:02,250 --> 00:05:05,360
 to power the air conditioning that we still will need.
 
 99
-00:06:52,760 --> 00:06:53,500
+00:05:06,230 --> 00:05:06,970
 OK Georgie.
 
 100
-00:06:53,520 --> 00:06:57,290
+00:05:06,990 --> 00:05:10,760
 It's time, I think, for you to give the answer to the question you asked us.
 
 101
-00:06:57,540 --> 00:06:58,490
+00:05:11,010 --> 00:05:11,960
 Yes, Neil.
 
 102
-00:06:58,660 --> 00:07:01,050
+00:05:12,130 --> 00:05:14,520
 I asked you what modern air conditioning was used
 
 103
-00:07:01,070 --> 00:07:03,610
+00:05:14,540 --> 00:05:17,080
 for when it was first invented in 1902.
 
 104
-00:07:04,080 --> 00:07:06,470
+00:05:17,550 --> 00:05:19,940
 And I had a wild guess.
 
 105
-00:07:06,840 --> 00:07:08,790
+00:05:20,310 --> 00:05:22,260
 I said c) to clean air.
 
 106
-00:07:08,810 --> 00:07:09,420
+00:05:22,280 --> 00:05:22,890
 But you know what?
 
 107
-00:07:09,440 --> 00:07:11,190
+00:05:22,910 --> 00:05:24,660
 I'm feeling pretty confident now.
 
 108
-00:07:11,880 --> 00:07:13,230
+00:05:25,350 --> 00:05:26,700
 Sadly, you are incorrect.
 
 109
-00:07:13,340 --> 00:07:15,650
+00:05:26,810 --> 00:05:29,120
 The correct answer was b) to dry ink.
 
 110
-00:07:15,860 --> 00:07:20,430
+00:05:29,330 --> 00:05:33,900
 It was invented by Willis Carrier at a printing company in Brooklyn, New York.
 
 111
-00:07:20,580 --> 00:07:24,050
+00:05:34,050 --> 00:05:37,520
 OK. Let's recap the vocabulary we learned in this programme,
 
 112
-00:07:24,140 --> 00:07:29,240
+00:05:37,610 --> 00:05:42,710
 starting with life-saving, which describes something that stops people from dying.
 
 113
-00:07:29,260 --> 00:07:33,230
+00:05:42,730 --> 00:05:46,700
 If it's possible to inhabit somewhere, that means it's possible to live there.
 
 114
-00:07:33,400 --> 00:07:38,730
+00:05:46,870 --> 00:05:52,200
 The grid is the system or network that distributes electricity across towns,
 
 115
-00:07:39,000 --> 00:07:40,110
+00:05:52,470 --> 00:05:53,580
 cities, and countries.
 
 116
-00:07:40,200 --> 00:07:44,480
+00:05:53,670 --> 00:05:57,950
 A vicious cycle is where a solution to a problem also makes it worse,
 
 117
-00:07:44,500 --> 00:07:48,890
+00:05:57,970 --> 00:06:02,360
 meaning the problem just keeps getting even worse as you try to fix it.
 
 118
-00:07:49,060 --> 00:07:51,430
+00:06:02,530 --> 00:06:04,900
 Passive cooling is where you make a building
 
 119
-00:07:51,450 --> 00:07:53,910
+00:06:04,920 --> 00:06:07,380
 cooler without using a lot of power.
 
 120
-00:07:54,440 --> 00:07:57,410
+00:06:07,910 --> 00:06:10,880
 And shading is blocking the sun's light and heat.
 
 121
-00:07:57,580 --> 00:07:59,190
+00:06:11,050 --> 00:06:12,660
 Once again, our six minutes are up.
 
 122
-00:07:59,500 --> 00:08:02,270
+00:06:12,970 --> 00:06:15,740
 Test what you've learned with the worksheet on our website,
 
 123
-00:08:02,280 --> 00:08:04,020
+00:06:15,750 --> 00:06:17,490
 bbclearningenglish.com.
 
 124
-00:08:04,030 --> 00:08:05,490
+00:06:17,500 --> 00:06:18,960
 Thank you for joining us. Goodbye.
 
 125
-00:08:05,700 --> 00:08:06,110
+00:06:19,170 --> 00:06:19,580
 Goodbye!

@@ -1,423 +1,423 @@
 1
-00:01:33,930 --> 00:01:40,510
+00:00:04,570 --> 00:00:11,150
 Hello, this is 6 Minute English from BBC Learning English.
 
 2
-00:01:40,530 --> 00:01:41,060
+00:00:11,170 --> 00:00:11,700
 I'm Neil.
 
 3
-00:01:41,130 --> 00:01:42,260
+00:00:11,770 --> 00:00:12,900
 And I'm Pippa.
 
 4
-00:01:42,470 --> 00:01:45,640
+00:00:13,110 --> 00:00:16,280
 When it comes to household chores, jobs like cleaning,
 
 5
-00:01:45,690 --> 00:01:50,520
+00:00:16,330 --> 00:00:21,160
 washing clothes or looking after the kids, it's often women who do most of the work.
 
 6
-00:01:50,930 --> 00:01:54,240
+00:00:21,570 --> 00:00:24,880
 Here, two female listeners of BBC World Service programme
 
 7
-00:01:54,260 --> 00:01:56,940
+00:00:24,900 --> 00:00:27,580
 People Fixing the World share their experiences.
 
 8
-00:01:57,390 --> 00:01:59,200
+00:00:28,030 --> 00:00:29,840
 Do they sound familiar to you?
 
 9
-00:01:59,610 --> 00:02:00,380
+00:00:30,250 --> 00:00:31,020
 I do everything.
 
 10
-00:02:00,430 --> 00:02:03,540
+00:00:31,070 --> 00:00:34,180
 I do all the house chores, I do the food shopping,
 
 11
-00:02:03,570 --> 00:02:06,920
+00:00:34,210 --> 00:00:37,560
 I do all the cooking, I clean the bathroom.
 
 12
-00:02:07,530 --> 00:02:10,340
+00:00:38,170 --> 00:00:40,980
 Are the chores done equally between me and my husband?
 
 13
-00:02:11,030 --> 00:02:12,980
+00:00:41,670 --> 00:00:43,620
 No, they're not done equally.
 
 14
-00:02:13,250 --> 00:02:15,020
+00:00:43,890 --> 00:00:45,660
 I do most of the chores.
 
 15
-00:02:15,770 --> 00:02:17,700
+00:00:46,410 --> 00:00:48,340
 So, you're a family man, Neil.
 
 16
-00:02:17,720 --> 00:02:20,400
+00:00:48,360 --> 00:00:51,040
 Do you do your fair share of household chores?
 
 17
-00:02:20,850 --> 00:02:22,080
+00:00:51,490 --> 00:00:52,720
 I think so.
 
 18
-00:02:22,370 --> 00:02:28,560
+00:00:53,010 --> 00:00:59,200
 My wife works part time and I work full time, so when I'm not working,
 
 19
-00:02:28,580 --> 00:02:31,560
+00:00:59,220 --> 00:01:02,200
 I do things, and when she's not working, she does things.
 
 20
-00:02:31,890 --> 00:02:34,200
+00:01:02,530 --> 00:01:04,840
 Yeah, it's similar in my house,
 
 21
-00:02:34,270 --> 00:02:38,480
+00:01:04,910 --> 00:01:09,120
 so me and my husband try to split things, but it's difficult, isn't it?
 
 22
-00:02:38,510 --> 00:02:39,240
+00:01:09,150 --> 00:01:09,880
 It is.
 
 23
-00:02:39,390 --> 00:02:43,480
+00:01:10,030 --> 00:01:14,120
 Of course, no one enjoys cleaning the toilet or taking out the bins,
 
 24
-00:02:43,550 --> 00:02:45,980
+00:01:14,190 --> 00:01:16,620
 but there is a serious side to the issue.
 
 25
-00:02:46,610 --> 00:02:47,650
+00:01:17,250 --> 00:01:18,290
 Figures from UN Women,
 
 26
-00:02:47,670 --> 00:02:51,880
+00:01:18,310 --> 00:01:22,520
 an organisation promoting gender equality, suggest that every day
 
 27
-00:02:51,900 --> 00:02:55,060
+00:01:22,540 --> 00:01:25,700
 women around the world spend three hours more than men
 
 28
-00:02:55,080 --> 00:02:57,220
+00:01:25,720 --> 00:01:27,860
 on unpaid care and domestic work.
 
 29
-00:02:57,240 --> 00:03:01,590
+00:01:27,880 --> 00:01:32,230
 So, in this episode, we'll be hearing about two projects helping husbands
 
 30
-00:03:01,610 --> 00:03:04,400
+00:01:32,250 --> 00:01:35,040
 and wives share the housework more fairly.
 
 31
-00:03:04,470 --> 00:03:07,560
+00:01:35,110 --> 00:01:38,200
 And as usual, you'll find a quiz and a worksheet to go
 
 32
-00:03:07,580 --> 00:03:11,300
+00:01:38,220 --> 00:01:41,940
 with this episode on our website, bbclearningenglish.com.
 
 33
-00:03:11,610 --> 00:03:14,440
+00:01:42,250 --> 00:01:45,080
 But now I have a question for you, Pippa.
 
 34
-00:03:14,470 --> 00:03:19,340
+00:01:45,110 --> 00:01:49,980
 According to a survey conducted by Good Housekeeping magazine earlier this year,
 
 35
-00:03:19,830 --> 00:03:23,380
+00:01:50,470 --> 00:01:54,020
 what is the most hated household chore in Britain?
 
 36
-00:03:23,890 --> 00:03:26,400
+00:01:54,530 --> 00:01:57,040
 Is it: a) deep cleaning the oven,
 
 37
-00:03:26,950 --> 00:03:30,980
+00:01:57,590 --> 00:02:01,620
 b) scrubbing the toilet, or c) cleaning the windows?
 
 38
-00:03:31,550 --> 00:03:32,100
+00:02:02,190 --> 00:02:02,740
 Hmm.
 
 39
-00:03:32,170 --> 00:03:36,720
+00:02:02,810 --> 00:02:07,360
 I'm going to say deep cleaning the oven because I really hate that job.
 
 40
-00:03:36,740 --> 00:03:37,980
+00:02:07,380 --> 00:02:08,620
 I hardly ever do it.
 
 41
-00:03:38,810 --> 00:03:41,800
+00:02:09,450 --> 00:02:12,440
 I don't like any of those, but we'll find out the answer
 
 42
-00:03:41,830 --> 00:03:43,260
+00:02:12,470 --> 00:02:13,900
 at the end of the programme.
 
 43
-00:03:43,730 --> 00:03:45,790
+00:02:14,370 --> 00:02:16,430
 Now, the first project we're going to look
 
 44
-00:03:45,810 --> 00:03:49,260
+00:02:16,450 --> 00:02:19,900
 at is on the remote Indonesian island of Rote.
 
 45
-00:03:49,770 --> 00:03:53,300
+00:02:20,410 --> 00:02:23,940
 Here, men traditionally work as rice farmers or fishermen,
 
 46
-00:03:53,330 --> 00:03:57,240
+00:02:23,970 --> 00:02:27,880
 while women look after the home, the children and older people.
 
 47
-00:03:57,690 --> 00:04:00,600
+00:02:28,330 --> 00:02:31,240
 But with few washing machines and no running water,
 
 48
-00:04:00,690 --> 00:04:03,300
+00:02:31,330 --> 00:02:33,940
 these domestic chores take a long time.
 
 49
-00:04:03,370 --> 00:04:07,390
+00:02:34,010 --> 00:02:38,030
 The NGO ARUNGI runs a project trying to change attitudes
 
 50
-00:04:07,410 --> 00:04:09,380
+00:02:38,050 --> 00:02:40,020
 about the role of the island's women.
 
 51
-00:04:09,530 --> 00:04:12,860
+00:02:40,170 --> 00:02:43,500
 They work alongside community leaders like Mama Shilpa,
 
 52
-00:04:12,880 --> 00:04:16,540
+00:02:43,520 --> 00:02:47,180
 who spoke with BBC World Service reporter Ade Mardiyati.
 
 53
-00:04:16,850 --> 00:04:22,220
+00:02:47,490 --> 00:02:52,860
 It is expected that the tasks done in the house, like holding the child,
 
 54
-00:04:22,270 --> 00:04:27,860
+00:02:52,910 --> 00:02:58,500
 feeding the child, washing dishes, cooking, will all be done by the mother.
 
 55
-00:04:28,530 --> 00:04:31,620
+00:02:59,170 --> 00:03:02,260
 Shilpa tells me these are all considered women's work.
 
 56
-00:04:32,130 --> 00:04:37,640
+00:03:02,770 --> 00:03:08,280
 And you might be thinking, "Well, the man is busy in the fields, so it's just a fair
 
 57
-00:04:37,670 --> 00:04:42,670
+00:03:08,310 --> 00:03:13,310
 division of labour." But Shilpa tells me women also help out in the fields.
 
 58
-00:04:42,690 --> 00:04:47,920
+00:03:13,330 --> 00:03:18,560
 On Rote, cleaning, cooking and sweeping are considered women's work –
 
 59
-00:04:47,990 --> 00:04:50,950
+00:03:18,630 --> 00:03:21,590
 a negative term for boring and repetitive tasks
 
 60
-00:04:50,970 --> 00:04:53,050
+00:03:21,610 --> 00:03:23,690
 which are traditionally done by women.
 
 61
-00:04:53,080 --> 00:04:57,630
+00:03:23,720 --> 00:03:28,270
 Many cultures have a division of labour – a way of organising work
 
 62
-00:04:57,650 --> 00:05:00,360
+00:03:28,290 --> 00:03:31,000
 where different tasks are done by different groups of people.
 
 63
-00:05:00,610 --> 00:05:03,780
+00:03:31,250 --> 00:03:34,420
 But on Rote this means women work even harder,
 
 64
-00:05:03,910 --> 00:05:06,420
+00:03:34,550 --> 00:03:37,060
 helping out with the farming and fishing too.
 
 65
-00:05:06,750 --> 00:05:09,840
+00:03:37,390 --> 00:03:40,480
 You might think this only happens in traditional societies,
 
 66
-00:05:09,860 --> 00:05:11,190
+00:03:40,500 --> 00:03:41,830
 but research suggests
 
 67
-00:05:11,210 --> 00:05:15,140
+00:03:41,850 --> 00:03:45,780
 that women in wealthy countries also spend much more time
 
 68
-00:05:15,170 --> 00:05:17,220
+00:03:45,810 --> 00:03:47,860
 on unpaid care work than men.
 
 69
-00:05:17,770 --> 00:05:23,800
+00:03:48,410 --> 00:03:54,440
 One such country is Croatia, where the NGO Status M run their Superdads project.
 
 70
-00:05:24,270 --> 00:05:28,670
+00:03:54,910 --> 00:03:59,310
 Project worker Anamarija Sočo leads workshops encouraging dads
 
 71
-00:05:28,690 --> 00:05:31,520
+00:03:59,330 --> 00:04:02,160
 and sons to take some of the pressure off mums.
 
 72
-00:05:31,990 --> 00:05:35,860
+00:04:02,630 --> 00:04:06,500
 Here, she explains the benefits of this to the BBC World Service.
 
 73
-00:05:36,050 --> 00:05:39,770
+00:04:06,690 --> 00:04:10,410
 Mothers have, you know, of course, more space for their careers,
 
 74
-00:05:39,790 --> 00:05:45,160
+00:04:10,430 --> 00:04:15,800
 or hobbies, or just simply to rest – I mean, just to take a breather.
 
 75
-00:05:45,510 --> 00:05:51,400
+00:04:16,150 --> 00:04:22,040
 Women tend to especially appreciate men who do these kinds of chores.
 
 76
-00:05:51,420 --> 00:05:54,620
+00:04:22,060 --> 00:04:25,260
 And when they start pulling their weight,
 
 77
-00:05:54,640 --> 00:05:59,340
+00:04:25,280 --> 00:04:29,980
 then they jokingly say that, "Uh yeah, women tend to nag less."
 
 78
-00:06:00,190 --> 00:06:02,340
+00:04:30,830 --> 00:04:32,980
 Sometimes mums need to take a breather –
 
 79
-00:06:02,450 --> 00:06:05,210
+00:04:33,090 --> 00:04:35,850
 an informal way of saying stop and rest a while.
 
 80
-00:06:05,230 --> 00:06:10,180
+00:04:35,870 --> 00:04:40,820
 Anamarija also thinks women appreciate it when their husbands pull their weight.
 
 81
-00:06:10,390 --> 00:06:13,600
+00:04:41,030 --> 00:04:44,240
 If you pull your weight, you work as hard as everyone else.
 
 82
-00:06:13,890 --> 00:06:17,200
+00:04:44,530 --> 00:04:47,840
 Both these NGO projects agree about one thing –
 
 83
-00:06:17,570 --> 00:06:19,550
+00:04:48,210 --> 00:04:50,190
 men doing more to help around the house
 
 84
-00:06:19,570 --> 00:06:23,960
+00:04:50,210 --> 00:04:54,600
 results in happier homes, even if that means cleaning the toilet now and then.
 
 85
-00:06:24,230 --> 00:06:26,130
+00:04:54,870 --> 00:04:56,770
 And speaking of cleaning the toilet,
 
 86
-00:06:26,150 --> 00:06:28,460
+00:04:56,790 --> 00:04:59,100
 what was the answer to your quiz question, Neil?
 
 87
-00:06:28,930 --> 00:06:32,840
+00:04:59,570 --> 00:05:03,480
 I asked you what chore is the most hated in Britain.
 
 88
-00:06:33,070 --> 00:06:34,940
+00:05:03,710 --> 00:05:05,580
 I thought it was cleaning the oven.
 
 89
-00:06:35,370 --> 00:06:37,690
+00:05:06,010 --> 00:05:08,330
 Well, I'm afraid that's not the right answer.
 
 90
-00:06:37,710 --> 00:06:42,040
+00:05:08,350 --> 00:05:12,680
 People hate cleaning the windows even more than scrubbing the oven.
 
 91
-00:06:42,350 --> 00:06:47,100
+00:05:12,990 --> 00:05:17,740
 Apparently, 23% of the people who did the survey said cleaning the windows.
 
 92
-00:06:47,970 --> 00:06:51,660
+00:05:18,610 --> 00:05:22,300
 OK. Let's recap the vocabulary we've learned, starting with chores –
 
 93
-00:06:52,390 --> 00:06:56,620
+00:05:23,030 --> 00:05:27,260
 household tasks like cleaning, washing and ironing that have to be done regularly.
 
 94
-00:06:57,070 --> 00:07:01,060
+00:05:27,710 --> 00:05:31,700
 If you do your fair share of work, you do a reasonable amount.
 
 95
-00:07:01,390 --> 00:07:04,190
+00:05:32,030 --> 00:05:34,830
 Women's work is a negative term for the boring
 
 96
-00:07:04,210 --> 00:07:08,060
+00:05:34,850 --> 00:05:38,700
 and repetitive tasks which are stereotypically done by women.
 
 97
-00:07:08,350 --> 00:07:11,520
+00:05:38,990 --> 00:05:42,160
 The division of labour is a way of organising work
 
 98
-00:07:11,540 --> 00:07:14,340
+00:05:42,180 --> 00:05:44,980
 where different tasks are done by different groups of people.
 
 99
-00:07:14,410 --> 00:07:16,900
+00:05:45,050 --> 00:05:47,540
 The idiom take a breather means to stop
 
 100
-00:07:16,920 --> 00:07:19,260
+00:05:47,560 --> 00:05:49,900
 what you're doing for a short time and rest.
 
 101
-00:07:19,430 --> 00:07:21,780
+00:05:50,070 --> 00:05:52,420
 And finally, if you pull your weight,
 
 102
-00:07:21,810 --> 00:07:24,780
+00:05:52,450 --> 00:05:55,420
 you work as hard as everyone else doing the same job.
 
 103
-00:07:25,190 --> 00:07:29,360
+00:05:55,830 --> 00:06:00,000
 Once again, our six minutes are up, but remember, you can find a free transcript
 
 104
-00:07:29,380 --> 00:07:33,840
+00:06:00,020 --> 00:06:04,480
 including all the vocabulary on our website, at bbclearningenglish.com.
 
 105
-00:07:33,910 --> 00:07:34,620
+00:06:04,550 --> 00:06:05,260
 Goodbye for now.
 
 106
-00:07:34,640 --> 00:07:35,240
+00:06:05,280 --> 00:06:05,880
 Goodbye!

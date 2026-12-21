@@ -1,387 +1,387 @@
 1
-00:01:12,010 --> 00:01:18,660
+00:00:04,590 --> 00:00:11,240
 Hello, this is 6 Minute English from BBC Learning English.
 
 2
-00:01:18,730 --> 00:01:19,160
+00:00:11,310 --> 00:00:11,740
 I'm Neil.
 
 3
-00:01:19,180 --> 00:01:20,260
+00:00:11,760 --> 00:00:12,840
 And I'm Becca.
 
 4
-00:01:20,850 --> 00:01:23,020
+00:00:13,430 --> 00:00:15,600
 Cycling is a popular activity in Britain.
 
 5
-00:01:23,350 --> 00:01:23,850
+00:00:15,930 --> 00:00:16,430
 Yes.
 
 6
-00:01:23,870 --> 00:01:28,640
+00:00:16,450 --> 00:00:21,220
 This year, sales of bicycles, or bikes as they're usually called, are up in Britain.
 
 7
-00:01:28,890 --> 00:01:32,720
+00:00:21,470 --> 00:00:25,300
 Many people choose cycling because it's good for their health and the environment.
 
 8
-00:01:33,110 --> 00:01:36,660
+00:00:25,690 --> 00:00:29,240
 And electric bikes are making cycling accessible to more people,
 
 9
-00:01:36,930 --> 00:01:38,300
+00:00:29,510 --> 00:00:30,880
 including older people.
 
 10
-00:01:38,610 --> 00:01:41,140
+00:00:31,190 --> 00:00:33,720
 In this episode, we'll visit two countries:
 
 11
-00:01:41,330 --> 00:01:45,900
+00:00:33,910 --> 00:00:38,480
 one with a long history of cycling and another where it's just getting started.
 
 12
-00:01:46,270 --> 00:01:49,900
+00:00:38,850 --> 00:00:42,480
 And as usual, we'll be learning some useful new words and phrases.
 
 13
-00:01:50,090 --> 00:01:52,490
+00:00:42,670 --> 00:00:45,070
 And remember, you'll find all the vocabulary
 
 14
-00:01:52,510 --> 00:01:56,900
+00:00:45,090 --> 00:00:49,480
 from this episode on our website, bbclearningenglish.com.
 
 15
-00:01:56,990 --> 00:01:58,080
+00:00:49,570 --> 00:00:50,660
 But first, Neil,
 
 16
-00:01:58,100 --> 00:02:02,180
+00:00:50,680 --> 00:00:54,760
 I have a question about a country that's world famous for its bikes:
 
 17
-00:02:02,430 --> 00:02:05,540
+00:00:55,010 --> 00:00:58,120
 the Netherlands, also often referred to as Holland.
 
 18
-00:02:06,030 --> 00:02:10,240
+00:00:58,610 --> 00:01:02,820
 The Netherlands' cycle network spreads over 95,000 miles,
 
 19
-00:02:10,260 --> 00:02:14,080
+00:01:02,840 --> 00:01:06,660
 and there are more bikes in the country than its 18 million citizens.
 
 20
-00:02:14,890 --> 00:02:19,200
+00:01:07,470 --> 00:01:11,780
 So, roughly speaking, how many bikes are there in the Netherlands?
 
 21
-00:02:19,910 --> 00:02:25,760
+00:01:12,490 --> 00:01:18,340
 Is it: a) 20 million, b) 24 million, or c) 34 million?
 
 22
-00:02:25,970 --> 00:02:29,200
+00:01:18,550 --> 00:01:21,780
 Well, I'm going to say c) 34 million.
 
 23
-00:02:29,630 --> 00:02:32,800
+00:01:22,210 --> 00:01:25,380
 Well, we'll reveal the correct answer later in the programme.
 
 24
-00:02:33,270 --> 00:02:36,500
+00:01:25,850 --> 00:01:29,080
 Staying in the Netherlands, let's hear from Meredith Glaser,
 
 25
-00:02:36,910 --> 00:02:40,260
+00:01:29,490 --> 00:01:32,840
 CEO of Amsterdam's Urban Cycling Institute.
 
 26
-00:02:40,690 --> 00:02:43,990
+00:01:33,270 --> 00:01:36,570
 Here, Meredith tells BBC World Service programme
 
 27
-00:02:44,010 --> 00:02:47,580
+00:01:36,590 --> 00:01:40,160
 The Inquiry more about Dutch people's love of cycling.
 
 28
-00:02:47,850 --> 00:02:52,200
+00:01:40,430 --> 00:01:44,780
 The bicycle is deeply ingrained into Dutch culture.
 
 29
-00:02:52,310 --> 00:02:56,660
+00:01:44,890 --> 00:01:49,240
 But the rise of cycling started in the industrial era,
 
 30
-00:02:56,680 --> 00:02:59,900
+00:01:49,260 --> 00:01:52,480
 when bicycle manufacturing took off.
 
 31
-00:03:00,230 --> 00:03:08,000
+00:01:52,810 --> 00:02:00,580
 And it went from a toy for rich people to an everyday tool for transportation,
 
 32
-00:03:08,350 --> 00:03:11,760
+00:02:00,930 --> 00:02:04,340
 and this was a really important milestone for cycling in the Netherlands.
 
 33
-00:03:12,290 --> 00:03:15,580
+00:02:04,870 --> 00:02:08,160
 Cycling is deeply ingrained into Dutch culture.
 
 34
-00:03:15,850 --> 00:03:20,760
+00:02:08,430 --> 00:02:13,340
 Deeply ingrained are two words that go together commonly, and it means something
 
 35
-00:03:20,790 --> 00:03:25,820
+00:02:13,370 --> 00:02:18,400
 that's firmly established within a person or culture, and unlikely to change.
 
 36
-00:03:26,390 --> 00:03:30,200
+00:02:18,970 --> 00:02:22,780
 During the 1890s, bike manufacturing took off in the Netherlands.
 
 37
-00:03:30,950 --> 00:03:35,420
+00:02:23,530 --> 00:02:28,000
 Take off is a phrasal verb meaning to suddenly become popular or successful.
 
 38
-00:03:36,530 --> 00:03:40,360
+00:02:29,110 --> 00:02:32,940
 Certain brands became symbols of a new, comfortable style of bike.
 
 39
-00:03:40,570 --> 00:03:42,920
+00:02:33,150 --> 00:02:35,500
 New factories made bikes cheaper to buy.
 
 40
-00:03:43,610 --> 00:03:46,360
+00:02:36,190 --> 00:02:38,940
 This was a milestone for cycling in the Netherlands.
 
 41
-00:03:46,990 --> 00:03:49,920
+00:02:39,570 --> 00:02:42,500
 A milestone is an important event in someone's life
 
 42
-00:03:49,950 --> 00:03:52,080
+00:02:42,530 --> 00:02:44,660
 or in the development of something.
 
 43
-00:03:52,450 --> 00:03:56,000
+00:02:45,030 --> 00:02:48,580
 Our second destination is better known for cars than bicycles:
 
 44
-00:03:56,510 --> 00:03:58,800
+00:02:49,090 --> 00:02:51,380
 the United Arab Emirates or UAE.
 
 45
-00:03:59,550 --> 00:04:03,580
+00:02:52,130 --> 00:02:56,160
 UAE is hoping cycling could be a greener way for visitors
 
 46
-00:04:03,610 --> 00:04:08,000
+00:02:56,190 --> 00:03:00,580
 to explore tourist attractions in cities like Dubai and Abu Dhabi.
 
 47
-00:04:08,650 --> 00:04:11,990
+00:03:01,230 --> 00:03:04,570
 Transport consultant Martin Tillman, who lives in the Gulf region,
 
 48
-00:04:12,010 --> 00:04:15,410
+00:03:04,590 --> 00:03:07,990
 explained more to BBC World Service programme The Inquiry.
 
 49
-00:04:15,430 --> 00:04:18,780
+00:03:08,010 --> 00:03:11,360
 We also have quality of life and liveability.
 
 50
-00:04:19,170 --> 00:04:21,970
+00:03:11,750 --> 00:03:14,550
 All the cities in the Gulf are very competitive,
 
 51
-00:04:21,990 --> 00:04:26,250
+00:03:14,570 --> 00:03:18,830
 and they would love to be ranked very high in those global rankings,
 
 52
-00:04:26,270 --> 00:04:30,260
+00:03:18,850 --> 00:03:22,840
 and cycling is seen as part of that quality-of-life solution.
 
 53
-00:04:30,730 --> 00:04:35,660
+00:03:23,310 --> 00:03:28,240
 Gulf cities like Dubai want a reputation as places with a good quality of life.
 
 54
-00:04:36,070 --> 00:04:40,100
+00:03:28,650 --> 00:03:32,680
 The phrase quality of life refers to someone's level of enjoyment,
 
 55
-00:04:40,470 --> 00:04:43,450
+00:03:33,050 --> 00:03:36,030
 comfort and health when living in a particular place.
 
 56
-00:04:43,470 --> 00:04:46,940
+00:03:36,050 --> 00:03:39,520
 It's a measure of a person's overall wellbeing.
 
 57
-00:04:47,510 --> 00:04:50,360
+00:03:40,090 --> 00:03:42,940
 Gulf cities are also interested in liveability –
 
 58
-00:04:50,610 --> 00:04:53,960
+00:03:43,190 --> 00:03:46,540
 the degree to which somewhere is a pleasant place to live.
 
 59
-00:04:54,890 --> 00:04:57,700
+00:03:47,470 --> 00:03:50,280
 Cycling is good for mental as well as physical health,
 
 60
-00:04:57,950 --> 00:05:00,070
+00:03:50,530 --> 00:03:52,650
 and Dubai's town planners are hoping
 
 61
-00:05:00,090 --> 00:05:03,420
+00:03:52,670 --> 00:03:56,000
 the 600km of cycle tracks already built
 
 62
-00:05:03,450 --> 00:05:06,220
+00:03:56,030 --> 00:03:58,800
 will make the city more attractive to live in.
 
 63
-00:05:06,350 --> 00:05:10,260
+00:03:58,930 --> 00:04:02,840
 Of course, there are big differences between the Netherlands and UAE –
 
 64
-00:05:10,530 --> 00:05:17,130
+00:04:03,110 --> 00:04:09,710
 the temperature for one, which in Dubai regularly hits 45ºC.
 
 65
-00:05:17,150 --> 00:05:21,630
+00:04:09,730 --> 00:04:14,210
 Martin told BBC World Service's The Inquiry that Dubai is studying
 
 66
-00:05:21,650 --> 00:05:26,580
+00:04:14,230 --> 00:04:19,160
 countries like the Netherlands not to copy them, but to discover what works.
 
 67
-00:05:26,650 --> 00:05:30,920
+00:04:19,230 --> 00:04:23,500
 It's certainly not a copy and paste of what is good in Holland or Denmark,
 
 68
-00:05:30,940 --> 00:05:33,580
+00:04:23,520 --> 00:04:26,160
 but the key is that we're looking for the principles.
 
 69
-00:05:34,490 --> 00:05:38,540
+00:04:27,070 --> 00:04:31,120
 Cycling in UAE isn't a copy and paste of cycling in Holland.
 
 70
-00:05:39,150 --> 00:05:43,700
+00:04:31,730 --> 00:04:36,280
 Martin uses the phrase a copy and paste to mean an exact copy of something,
 
 71
-00:05:43,720 --> 00:05:45,720
+00:04:36,300 --> 00:04:38,300
 which is moved and put somewhere else.
 
 72
-00:05:46,270 --> 00:05:50,250
+00:04:38,850 --> 00:04:42,830
 Dubai can't simply copy the Netherlands, and a range of measures,
 
 73
-00:05:50,270 --> 00:05:53,220
+00:04:42,850 --> 00:04:45,800
 including water stations and shaded rest areas,
 
 74
-00:05:53,240 --> 00:05:55,780
+00:04:45,820 --> 00:04:48,360
 have been created for cycling in the heat.
 
 75
-00:05:56,390 --> 00:05:59,920
+00:04:48,970 --> 00:04:52,500
 Cycling isn't the perfect solution for everyone, everywhere.
 
 76
-00:05:59,940 --> 00:06:04,240
+00:04:52,520 --> 00:04:56,820
 But in some places, it can be a popular and green alternative.
 
 77
-00:06:04,430 --> 00:06:05,770
+00:04:57,010 --> 00:04:58,350
 Yes, just look at the Netherlands.
 
 78
-00:06:05,790 --> 00:06:08,440
+00:04:58,370 --> 00:05:01,020
 And that reminds me of your question, Becca.
 
 79
-00:06:08,470 --> 00:06:12,660
+00:05:01,050 --> 00:05:05,240
 Ah yes. I asked you roughly how many bikes are there in the Netherlands?
 
 80
-00:06:13,010 --> 00:06:15,620
+00:05:05,590 --> 00:05:08,200
 I said 34 million.
 
 81
-00:06:15,690 --> 00:06:16,300
+00:05:08,270 --> 00:05:08,880
 Was I right?
 
 82
-00:06:16,550 --> 00:06:19,180
+00:05:09,130 --> 00:05:11,760
 There are certainly a lot of bikes in the Netherlands.
 
 83
-00:06:19,530 --> 00:06:24,000
+00:05:12,110 --> 00:05:16,580
 However, there are only roughly 24 million bikes.
 
 84
-00:06:24,150 --> 00:06:25,840
+00:05:16,730 --> 00:05:18,420
 Only?! That's still quite a lot!
 
 85
-00:06:26,310 --> 00:06:30,900
+00:05:18,890 --> 00:05:23,480
 Right, let's recap the vocabulary we've learned, starting with deeply ingrained –
 
 86
-00:06:31,270 --> 00:06:35,290
+00:05:23,850 --> 00:05:27,870
 a combination of words meaning well established and unlikely to change.
 
 87
-00:06:35,300 --> 00:06:39,440
+00:05:27,880 --> 00:05:32,020
 If something takes off, it suddenly becomes popular or successful.
 
 88
-00:06:39,870 --> 00:06:44,560
+00:05:32,450 --> 00:05:37,140
 A milestone is an important event in the development of something or someone.
 
 89
-00:06:45,070 --> 00:06:47,530
+00:05:37,650 --> 00:05:40,110
 Quality of life describes a person's wellbeing
 
 90
-00:06:47,540 --> 00:06:50,860
+00:05:40,120 --> 00:05:43,440
 in terms of their level of enjoyment, comfort, and health.
 
 91
-00:06:51,170 --> 00:06:55,800
+00:05:43,750 --> 00:05:48,380
 The noun liveability means the degree to which a place is pleasant to live in.
 
 92
-00:06:56,070 --> 00:06:59,700
+00:05:48,650 --> 00:05:52,280
 And finally, a copy and paste is an exact copy of something,
 
 93
-00:06:59,720 --> 00:07:02,010
+00:05:52,300 --> 00:05:54,590
 which is then moved and put somewhere else.
 
 94
-00:07:02,030 --> 00:07:06,530
+00:05:54,610 --> 00:05:59,110
 Once again, our six minutes are up, but remember you can find a transcript,
 
 95
-00:07:06,540 --> 00:07:12,120
+00:05:59,120 --> 00:06:04,700
 and a worksheet and a quiz, all over on our website at bbclearningenglish.com.
 
 96
-00:07:12,370 --> 00:07:12,940
+00:06:04,950 --> 00:06:05,520
 Goodbye for now.
 
 97
-00:07:13,010 --> 00:07:13,520
+00:06:05,590 --> 00:06:06,100
 Bye!

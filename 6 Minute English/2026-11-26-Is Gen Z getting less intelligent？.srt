@@ -1,431 +1,431 @@
 1
-00:01:47,550 --> 00:01:48,100
+00:00:00,000 --> 00:00:00,550
 Hello.
 
 2
-00:01:48,120 --> 00:01:51,710
+00:00:00,570 --> 00:00:04,160
 Welcome to 6 Minute English from BBC Learning English.
 
 3
-00:01:51,940 --> 00:01:52,610
+00:00:04,390 --> 00:00:05,060
 I'm Phil.
 
 4
-00:01:52,660 --> 00:01:53,850
+00:00:05,110 --> 00:00:06,300
 And I'm Georgie.
 
 5
-00:01:53,940 --> 00:01:57,630
+00:00:06,390 --> 00:00:10,080
 Did you know that you can now watch a video version of this podcast?
 
 6
-00:01:58,020 --> 00:02:00,890
+00:00:10,470 --> 00:00:13,340
 Find it at bbclearningenglish.com.
 
 7
-00:02:03,640 --> 00:02:04,410
+00:00:16,090 --> 00:00:16,860
 Hi Phil.
 
 8
-00:02:04,640 --> 00:02:05,470
+00:00:17,090 --> 00:00:17,920
 Hi Georgie.
 
 9
-00:02:06,100 --> 00:02:09,550
+00:00:18,550 --> 00:00:22,000
 Georgie, how do you find tests and exams?
 
 10
-00:02:10,080 --> 00:02:12,690
+00:00:22,530 --> 00:00:25,140
 Well, it's been a while since I've taken an exam,
 
 11
-00:02:12,740 --> 00:02:17,490
+00:00:25,190 --> 00:00:29,940
 but when I was at school I was a bit of a nerd, so I actually quite enjoyed exams.
 
 12
-00:02:17,880 --> 00:02:19,330
+00:00:30,330 --> 00:00:31,780
 You know what? Me too.
 
 13
-00:02:19,820 --> 00:02:21,750
+00:00:32,270 --> 00:00:34,200
 But let's talk about Gen Z.
 
 14
-00:02:22,380 --> 00:02:26,270
+00:00:34,830 --> 00:00:38,720
 Something is going on with Gen Z's test scores.
 
 15
-00:02:26,840 --> 00:02:30,110
+00:00:39,290 --> 00:00:42,560
 Since 2012, when this generation were at school,
 
 16
-00:02:30,820 --> 00:02:35,590
+00:00:43,270 --> 00:00:48,040
 results of a big international test of 15-year-olds have got worse.
 
 17
-00:02:36,360 --> 00:02:40,200
+00:00:48,810 --> 00:00:52,650
 Today on 6 Minute English, we'll be hearing about some reasons
 
 18
-00:02:40,220 --> 00:02:47,090
+00:00:52,670 --> 00:00:59,540
 why test scores are falling and asking, 'Is Gen Z getting less intelligent?'
 
 19
-00:02:49,220 --> 00:02:52,810
+00:01:01,670 --> 00:01:05,260
 Well, speaking of tests, we'll start with our quiz question.
 
 20
-00:02:53,400 --> 00:02:54,820
+00:01:05,850 --> 00:01:07,270
 We're looking at some data
 
 21
-00:02:54,830 --> 00:02:58,170
+00:01:07,280 --> 00:01:10,620
 from the Programme for International Students Assessment,
 
 22
-00:02:58,190 --> 00:03:04,780
+00:01:10,640 --> 00:01:17,230
 or PISA, but how many 15-year-olds around the world take this assessment?
 
 23
-00:03:04,800 --> 00:03:17,330
+00:01:17,250 --> 00:01:29,780
 Is it: a) 250,000, b) 500,000, or c) 750,000?
 
 24
-00:03:17,680 --> 00:03:20,170
+00:01:30,130 --> 00:01:32,620
 Phil, I'm not feeling too confident about this one.
 
 25
-00:03:20,190 --> 00:03:20,930
+00:01:32,640 --> 00:01:33,380
 I might fail.
 
 26
-00:03:21,140 --> 00:03:23,510
+00:01:33,590 --> 00:01:35,960
 I'm going to go with b) 500,000.
 
 27
-00:03:23,680 --> 00:03:26,610
+00:01:36,130 --> 00:01:39,060
 Well, we'll find out at the end of the programme.
 
 28
-00:03:27,280 --> 00:03:31,130
+00:01:39,730 --> 00:01:43,580
 OK Phil. So, you said that Gen Z's test scores have been falling.
 
 29
-00:03:31,300 --> 00:03:32,450
+00:01:43,750 --> 00:01:44,900
 Can you explain a bit more?
 
 30
-00:03:32,470 --> 00:03:35,470
+00:01:44,920 --> 00:01:47,920
 OK. So, every three years,
 
 31
-00:03:35,600 --> 00:03:41,910
+00:01:48,050 --> 00:01:54,360
 15-year-olds around the world take tests in reading, maths and science.
 
 32
-00:03:42,380 --> 00:03:46,110
+00:01:54,830 --> 00:01:58,560
 And the PISA tests started 25 years ago.
 
 33
-00:03:46,160 --> 00:03:50,790
+00:01:58,610 --> 00:02:03,240
 And if you look at the average scores across the 30 countries
 
 34
-00:03:50,810 --> 00:03:55,570
+00:02:03,260 --> 00:02:08,020
 that have been doing it since the beginning, they're all going down.
 
 35
-00:03:56,180 --> 00:03:57,990
+00:02:08,630 --> 00:02:10,440
 OK. So, what is going on?
 
 36
-00:03:58,020 --> 00:03:59,860
+00:02:10,470 --> 00:02:12,310
 Why are the test scores going down?
 
 37
-00:03:59,880 --> 00:04:03,390
+00:02:12,330 --> 00:02:15,840
 Well, the reasons behind the scores are complicated,
 
 38
-00:04:03,740 --> 00:04:08,550
+00:02:16,190 --> 00:02:21,000
 but one factor that many experts point to is Covid.
 
 39
-00:04:09,420 --> 00:04:12,140
+00:02:21,870 --> 00:02:24,590
 Professor Amy Orben from the University of Cambridge
 
 40
-00:04:12,160 --> 00:04:15,390
+00:02:24,610 --> 00:02:27,840
 explained more to the BBC World Service.
 
 41
-00:04:16,020 --> 00:04:18,760
+00:02:28,470 --> 00:02:31,210
 Covid was a massive disruption in our children's lives,
 
 42
-00:04:18,780 --> 00:04:21,440
+00:02:31,230 --> 00:02:33,890
 with school closures as well as, just,
 
 43
-00:04:21,460 --> 00:04:24,640
+00:02:33,910 --> 00:02:37,090
 disruptions in both the family and society.
 
 44
-00:04:24,660 --> 00:04:29,830
+00:02:37,110 --> 00:02:42,280
 Amy reminds us that Covid was a big disruption for school children.
 
 45
-00:04:29,860 --> 00:04:34,330
+00:02:42,310 --> 00:02:46,780
 A disruption is something which stops someone from doing what they normally do.
 
 46
-00:04:34,560 --> 00:04:38,240
+00:02:47,010 --> 00:02:50,690
 OK. So, Covid has likely impacted test scores, but you mentioned
 
 47
-00:04:38,260 --> 00:04:43,030
+00:02:50,710 --> 00:02:55,480
 that the scores have been lower since 2012, several years before Covid.
 
 48
-00:04:43,260 --> 00:04:46,410
+00:02:55,710 --> 00:02:58,860
 So, are there any other reasons for the fall in test scores?
 
 49
-00:04:46,620 --> 00:04:51,330
+00:02:59,070 --> 00:03:03,780
 Well, there's been another big change impacting schoolchildren in that time,
 
 50
-00:04:51,360 --> 00:04:53,990
+00:03:03,810 --> 00:03:06,440
 and that's the use of technology.
 
 51
-00:04:54,640 --> 00:04:58,980
+00:03:07,090 --> 00:03:11,430
 The theory is that replacing textbooks and notebooks with laptops
 
 52
-00:04:59,000 --> 00:05:04,210
+00:03:11,450 --> 00:03:16,660
 and tablets in schools... it can directly affect test scores.
 
 53
-00:05:04,280 --> 00:05:07,310
+00:03:16,730 --> 00:03:19,760
 Andreas Schleicher is the head of the PISA study,
 
 54
-00:05:07,540 --> 00:05:12,230
+00:03:19,990 --> 00:03:24,680
 and he thinks we may be seeing the impact of tech in the test results.
 
 55
-00:05:13,260 --> 00:05:15,750
+00:03:25,710 --> 00:03:28,200
 The elephant in the room is technology itself.
 
 56
-00:05:15,900 --> 00:05:19,860
+00:03:28,350 --> 00:03:32,310
 If we were to see the same decline in all subject areas, you might say,
 
 57
-00:05:19,890 --> 00:05:22,890
+00:03:32,340 --> 00:03:35,340
 "Well, education is deteriorating," but that's not the case.
 
 58
-00:05:23,000 --> 00:05:27,830
+00:03:35,450 --> 00:03:40,280
 The steep drop really is in reading, and this steep drop is along those lines
 
 59
-00:05:27,860 --> 00:05:31,630
+00:03:40,310 --> 00:03:44,080
 that actually, you know, mark the digital world.
 
 60
-00:05:31,980 --> 00:05:35,090
+00:03:44,430 --> 00:03:47,540
 Andreas calls technology the elephant in the room,
 
 61
-00:05:35,280 --> 00:05:38,670
+00:03:47,730 --> 00:03:51,120
 meaning the obvious thing that people don't want to talk about.
 
 62
-00:05:38,960 --> 00:05:39,490
+00:03:51,410 --> 00:03:51,940
 Right.
 
 63
-00:05:39,960 --> 00:05:45,080
+00:03:52,410 --> 00:03:57,530
 Andreas says that it's not true that all education is deteriorating,
 
 64
-00:05:45,100 --> 00:05:46,640
+00:03:57,550 --> 00:03:59,090
 or getting worse.
 
 65
-00:05:46,660 --> 00:05:49,710
+00:03:59,110 --> 00:04:02,160
 Andreas says there has been a steep drop,
 
 66
-00:05:49,800 --> 00:05:53,510
+00:04:02,250 --> 00:04:05,960
 which means a big fall, in reading test scores in particular.
 
 67
-00:05:53,980 --> 00:05:55,270
+00:04:06,430 --> 00:04:07,720
 And he believes this suggests
 
 68
-00:05:55,300 --> 00:05:58,590
+00:04:07,750 --> 00:04:11,040
 that learning through screens could be behind the scores.
 
 69
-00:05:58,960 --> 00:06:03,390
+00:04:11,410 --> 00:04:15,840
 So, Phil, do experts believe that we should stop using technology in schools?
 
 70
-00:06:04,260 --> 00:06:05,610
+00:04:16,710 --> 00:04:18,060
 Well, it's complicated.
 
 71
-00:06:06,200 --> 00:06:09,270
+00:04:18,650 --> 00:04:21,720
 Other evidence suggests that screens aren't the problem.
 
 72
-00:06:09,720 --> 00:06:11,050
+00:04:22,170 --> 00:04:23,500
 If we look at Singapore,
 
 73
-00:06:11,640 --> 00:06:15,450
+00:04:24,090 --> 00:04:27,900
 students there have some of the best test scores in all subjects,
 
 74
-00:06:15,470 --> 00:06:21,250
+00:04:27,920 --> 00:04:33,700
 but they also say they use technology in class more than almost anyone else.
 
 75
-00:06:21,740 --> 00:06:26,170
+00:04:34,190 --> 00:04:38,620
 And of course, 15-year-olds don't just use technology in schools.
 
 76
-00:06:26,660 --> 00:06:30,550
+00:04:39,110 --> 00:04:43,000
 Let's hear from Jade Bowler, an education content creator.
 
 77
-00:06:31,920 --> 00:06:34,350
+00:04:44,370 --> 00:04:46,800
 Even if you were to just put a blanket ban
 
 78
-00:06:34,370 --> 00:06:37,430
+00:04:46,820 --> 00:04:49,880
 on technology at schools, they will come home
 
 79
-00:06:37,450 --> 00:06:41,120
+00:04:49,900 --> 00:04:53,570
 to environments where they can go on their phone
 
 80
-00:06:41,140 --> 00:06:43,370
+00:04:53,590 --> 00:04:55,820
 for as long as they like, if they want to.
 
 81
-00:06:43,700 --> 00:06:46,780
+00:04:56,150 --> 00:04:59,230
 You know, they could literally come home after a day of not using tech
 
 82
-00:06:46,800 --> 00:06:51,190
+00:04:59,250 --> 00:05:03,640
 and scroll for the next eight hours if they wanted to.
 
 83
-00:06:52,420 --> 00:06:54,040
+00:05:04,870 --> 00:05:06,490
 Jade talks about what might happen
 
 84
-00:06:54,050 --> 00:06:57,330
+00:05:06,500 --> 00:05:09,780
 if there was a blanket ban on technology in schools.
 
 85
-00:06:57,700 --> 00:07:01,470
+00:05:10,150 --> 00:05:13,920
 A blanket ban is completely stopping people from doing something.
 
 86
-00:07:02,060 --> 00:07:04,570
+00:05:14,510 --> 00:05:17,020
 Yes, and Jade points out that if technology
 
 87
-00:07:04,590 --> 00:07:08,350
+00:05:17,040 --> 00:05:20,800
 in schools was banned, teenagers could scroll
 
 88
-00:07:08,400 --> 00:07:13,210
+00:05:20,850 --> 00:05:25,660
 outside school, meaning they could look at the internet with no limits or end.
 
 89
-00:07:13,680 --> 00:07:17,430
+00:05:26,130 --> 00:05:29,880
 So, are Gen Z getting less intelligent?
 
 90
-00:07:17,820 --> 00:07:23,250
+00:05:30,270 --> 00:05:35,700
 Well, their PISA test scores have got worse, but as we've heard,
 
 91
-00:07:23,480 --> 00:07:27,090
+00:05:35,930 --> 00:05:39,540
 their education has been impacted by some big changes.
 
 92
-00:07:28,040 --> 00:07:30,710
+00:05:40,490 --> 00:05:43,160
 OK. Phil, I think it's time we revealed whether
 
 93
-00:07:30,730 --> 00:07:33,090
+00:05:43,180 --> 00:05:45,540
 I have failed this week's quiz question.
 
 94
-00:07:33,110 --> 00:07:34,150
+00:05:45,560 --> 00:05:46,600
 Well, yes.
 
 95
-00:07:34,200 --> 00:07:40,450
+00:05:46,650 --> 00:05:52,900
 I asked you how many people take the PISA assessment and you said it was b) 500,
 
 96
-00:07:40,470 --> 00:07:46,870
+00:05:52,920 --> 00:05:59,320
 000, which means you failed because it's c) 750,000.
 
 97
-00:07:47,940 --> 00:07:52,050
+00:06:00,390 --> 00:06:04,500
 OK. It's time to recap the vocabulary we learned in this programme,
 
 98
-00:07:52,140 --> 00:07:53,550
+00:06:04,590 --> 00:06:06,000
 starting with disruption,
 
 99
-00:07:53,760 --> 00:07:56,870
+00:06:06,210 --> 00:06:09,320
 which means stopping people doing what they normally do.
 
 100
-00:07:57,060 --> 00:08:01,090
+00:06:09,510 --> 00:06:13,540
 The expression the elephant in the room is used to refer
 
 101
-00:08:01,110 --> 00:08:04,650
+00:06:13,560 --> 00:06:17,100
 to something that's obvious, but nobody is talking about.
 
 102
-00:08:05,080 --> 00:08:07,550
+00:06:17,530 --> 00:06:20,000
 If something deteriorates, it gets worse.
 
 103
-00:08:07,880 --> 00:08:10,170
+00:06:20,330 --> 00:06:22,620
 A steep drop is a big fall.
 
 104
-00:08:10,720 --> 00:08:14,890
+00:06:23,170 --> 00:06:27,340
 A blanket ban means completely stopping someone from doing something.
 
 105
-00:08:15,340 --> 00:08:20,950
+00:06:27,790 --> 00:06:33,400
 And if someone scrolls, they look at the internet with no limits or end.
 
 106
-00:08:21,500 --> 00:08:23,370
+00:06:33,950 --> 00:06:35,820
 Once again, our six minutes are up.
 
 107
-00:08:23,400 --> 00:08:25,250
+00:06:35,850 --> 00:06:37,700
 Thanks for joining us and goodbye.
 
 108
-00:08:25,540 --> 00:08:26,090
+00:06:37,990 --> 00:06:38,540
 Goodbye!

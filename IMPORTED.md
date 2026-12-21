@@ -22,33 +22,35 @@
 | 马尔克斯的朋友 | 一则关于新播客的介绍 | 2026-12-21 | 144 | 本机转录+全量校对后，向日葵逐句复核修正再导入 |
 
 注：2026-12-21 向日葵逐句复核 17 集共修正 1864 句（同音错字/专名/术语），修正版已同步回本仓库；105 集背景歌词段、少数拿不准处保留原文。
-| 6 Minute English | 2026-12-17-How to enjoy winter | 2026-12-21 | 113 | 本机转录，向日葵对照 BBC 官方稿逐句复核；整体后移 120 秒对齐 BBC 宣传段+片头（节目 2:00 开始）后导入 |
-| 6 Minute English | 2026-05-28-Living with debt | 2026-12-21 | 106 | 本机转录，偏移 89.36 秒平移后导入，内容修正 0 处 |
-| 6 Minute English | 2026-06-04-The power of poetry | 2026-12-21 | 102 | 本机转录，偏移 74.98 秒平移后导入，内容修正 0 处 |
-| 6 Minute English | 2026-06-11-How advertisers make us spend money | 2026-12-21 | 110 | 本机转录，偏移 89.42 秒平移后导入，内容修正 0 处 |
-| 6 Minute English | 2026-06-18-Limiting screen time for children | 2026-12-21 | 101 | 本机转录，偏移 90.0 秒平移后导入，内容修正 5 处 |
-| 6 Minute English | 2026-06-25-Stress-free family meals | 2026-12-21 | 107 | 本机转录，偏移 97.64 秒平移后导入，内容修正 0 处 |
-| 6 Minute English | 2026-07-02-Rude emails | 2026-12-21 | 96 | 本机转录，偏移 87.04 秒平移后导入，内容修正 0 处 |
-| 6 Minute English | 2026-07-09-Should we cycle more？ | 2026-12-21 | 97 | 本机转录，偏移 67.42 秒平移后导入，内容修正 0 处 |
-| 6 Minute English | 2026-07-16-What's in a footballer's brain？ | 2026-12-21 | 109 | 本机转录，偏移 86.3 秒平移后导入，内容修正 1 处 |
-| 6 Minute English | 2026-07-30-The Enhanced Games | 2026-12-21 | 108 | 本机转录，偏移 89.36 秒平移后导入，内容修正 0 处 |
-| 6 Minute English | 2026-08-06-How do climate scientists make predictions？ | 2026-12-21 | 99 | 本机转录，偏移 91.36 秒平移后导入，内容修正 0 处 |
-| 6 Minute English | 2026-08-13-Who does the housework？ | 2026-12-21 | 106 | 本机转录，偏移 89.36 秒平移后导入，内容修正 0 处 |
-| 6 Minute English | 2026-08-20-Sharing the road with driverless cars | 2026-12-21 | 104 | 本机转录，偏移 89.5 秒平移后导入，内容修正 0 处 |
-| 6 Minute English | 2026-08-27-How do we describe smells？ | 2026-12-21 | 115 | 本机转录，偏移 90.16 秒平移后导入，内容修正 0 处 |
-| 6 Minute English | 2026-09-03-Climate change and extreme weather | 2026-12-21 | 104 | 本机转录，偏移 89.36 秒平移后导入，内容修正 1 处 |
-| 6 Minute English | 2026-09-10-Can apps teach you a language？ | 2026-12-21 | 113 | 本机转录，偏移 89.36 秒平移后导入，内容修正 2 处 |
-| 6 Minute English | 2026-09-17-Is rejection good for us？ | 2026-12-21 | 117 | 本机转录，偏移 67.38 秒平移后导入，内容修正 0 处 |
-| 6 Minute English | 2026-09-24-Why do we itch？ | 2026-12-21 | 103 | 本机转录，偏移 70.12 秒平移后导入，内容修正 0 处 |
-| 6 Minute English | 2026-10-01-Why does heartbreak hurt so much？ | 2026-12-21 | 112 | 本机转录，偏移 59.82 秒平移后导入，内容修正 0 处 |
-| 6 Minute English | 2026-10-08-Are people drinking less alcohol？ | 2026-12-21 | 126 | 本机转录，偏移 52.42 秒平移后导入，内容修正 0 处 |
-| 6 Minute English | 2026-10-22-What should you eat for a better night’s sleep？ | 2026-12-21 | 110 | 本机转录，偏移 79.62 秒平移后导入，内容修正 0 处 |
-| 6 Minute English | 2026-10-29-Is aircon the answer to a heating world？ | 2026-12-21 | 125 | 本机转录，偏移 106.53 秒平移后导入，内容修正 0 处 |
-| 6 Minute English | 2026-11-05-Could vaccines cure cancer？ | 2026-12-21 | 112 | 本机转录，偏移 144.29 秒平移后导入，内容修正 0 处 |
-| 6 Minute English | 2026-11-12-Learning from different generations | 2026-12-21 | 118 | 本机转录，偏移 37.32 秒平移后导入，内容修正 0 处 |
-| 6 Minute English | 2026-11-19-Are microplastics harming us？ | 2026-12-21 | 101 | 本机转录，偏移 122.38 秒平移后导入，内容修正 0 处 |
-| 6 Minute English | 2026-11-26-Is Gen Z getting less intelligent？ | 2026-12-21 | 108 | 本机转录，偏移 107.55 秒平移后导入，内容修正 0 处 |
-| 6 Minute English | 2026-12-03-Is ignoring someone ever OK？ | 2026-12-21 | 103 | 本机转录，偏移 107.54 秒平移后导入，内容修正 0 处 |
-| 6 Minute English | 2026-12-10-The future of Vietnam’s coffee | 2026-12-21 | 109 | 本机转录，偏移 118.02 秒平移后导入，内容修正 0 处 |
+| 6 Minute English | 2026-05-28-Living with debt | 2026-12-21 | 106 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
+| 6 Minute English | 2026-06-04-The power of poetry | 2026-12-21 | 102 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
+| 6 Minute English | 2026-06-11-How advertisers make us spend money | 2026-12-21 | 110 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
+| 6 Minute English | 2026-06-18-Limiting screen time for children | 2026-12-21 | 101 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
+| 6 Minute English | 2026-06-25-Stress-free family meals | 2026-12-21 | 107 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
+| 6 Minute English | 2026-07-02-Rude emails | 2026-12-21 | 96 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
+| 6 Minute English | 2026-07-09-Should we cycle more？ | 2026-12-21 | 97 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
+| 6 Minute English | 2026-07-16-What's in a footballer's brain？ | 2026-12-21 | 109 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
+| 6 Minute English | 2026-07-23-Children in warzones | 2026-12-21 | 108 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
+| 6 Minute English | 2026-07-30-The Enhanced Games | 2026-12-21 | 108 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
+| 6 Minute English | 2026-08-06-How do climate scientists make predictions？ | 2026-12-21 | 99 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
+| 6 Minute English | 2026-08-13-Who does the housework？ | 2026-12-21 | 106 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
+| 6 Minute English | 2026-08-20-Sharing the road with driverless cars | 2026-12-21 | 104 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
+| 6 Minute English | 2026-08-27-How do we describe smells？ | 2026-12-21 | 115 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
+| 6 Minute English | 2026-09-03-Climate change and extreme weather | 2026-12-21 | 104 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
+| 6 Minute English | 2026-09-10-Can apps teach you a language？ | 2026-12-21 | 113 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
+| 6 Minute English | 2026-09-17-Is rejection good for us？ | 2026-12-21 | 117 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
+| 6 Minute English | 2026-09-24-Why do we itch？ | 2026-12-21 | 103 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
+| 6 Minute English | 2026-10-01-Why does heartbreak hurt so much？ | 2026-12-21 | 112 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
+| 6 Minute English | 2026-10-08-Are people drinking less alcohol？ | 2026-12-21 | 126 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
+| 6 Minute English | 2026-10-15-Why has gold got so expensive？ | 2026-12-21 | 105 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
+| 6 Minute English | 2026-10-22-What should you eat for a better night’s sleep？ | 2026-12-21 | 110 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
+| 6 Minute English | 2026-10-29-Is aircon the answer to a heating world？ | 2026-12-21 | 125 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
+| 6 Minute English | 2026-11-05-Could vaccines cure cancer？ | 2026-12-21 | 112 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
+| 6 Minute English | 2026-11-12-Learning from different generations | 2026-12-21 | 118 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
+| 6 Minute English | 2026-11-19-Are microplastics harming us？ | 2026-12-21 | 101 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
+| 6 Minute English | 2026-11-26-Is Gen Z getting less intelligent？ | 2026-12-21 | 108 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
+| 6 Minute English | 2026-12-03-Is ignoring someone ever OK？ | 2026-12-21 | 103 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
+| 6 Minute English | 2026-12-10-The future of Vietnam’s coffee | 2026-12-21 | 109 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
+| 6 Minute English | 2026-12-17-How to enjoy winter | 2026-12-21 | 113 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
 
-注：2026-10-15《Why has gold got so expensive?》、2026-07-23《Children in warzones》未找到官网下载版音频测偏移，暂未导入。BBC RSS 为动态广告插入，偏移随下载会话/UA变化，表中偏移为导入时实测值。
+注：BBC RSS 为 Triton 动态广告插入，宣传段长度随会话/UA 变化，字幕无法与 RSS 音频对齐；2026-12-21 起 Meridian 中 30 集 BBC 全部改播官网干净版音频，仓库字幕为干净版时间轴。06-18、07-16 两集有漏转段落，保留原样。

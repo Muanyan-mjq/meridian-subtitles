@@ -1,503 +1,503 @@
 1
-00:00:57,110 --> 00:00:57,880
+00:00:04,690 --> 00:00:05,460
 Hello.
 
 2
-00:00:59,670 --> 00:01:03,770
+00:00:07,250 --> 00:00:11,350
 Welcome to 6 Minute English from BBC Learning English. I'm Georgie.
 
 3
-00:01:03,790 --> 00:01:04,520
+00:00:11,370 --> 00:00:12,100
 And I'm Neil.
 
 4
-00:01:04,790 --> 00:01:08,000
+00:00:12,370 --> 00:00:15,580
 Did you know you can now watch this podcast with subtitles?
 
 5
-00:01:08,490 --> 00:01:11,300
+00:00:16,070 --> 00:00:18,880
 Find it at bbclearningenglish.com.
 
 6
-00:01:11,450 --> 00:01:12,140
+00:00:19,030 --> 00:00:19,720
 Hi Neil.
 
 7
-00:01:12,310 --> 00:01:13,060
+00:00:19,890 --> 00:00:20,640
 Hi Georgie.
 
 8
-00:01:13,230 --> 00:01:15,820
+00:00:20,810 --> 00:00:23,400
 Do you want to hear something quite unusual for me?
 
 9
-00:01:15,890 --> 00:01:16,700
+00:00:23,470 --> 00:00:24,280
 Err, yes!
 
 10
-00:01:17,090 --> 00:01:20,420
+00:00:24,670 --> 00:00:28,000
 I haven't had an alcoholic drink this year.
 
 11
-00:01:20,440 --> 00:01:22,920
+00:00:28,020 --> 00:00:30,500
 Wow! That is really impressive.
 
 12
-00:01:23,030 --> 00:01:23,840
+00:00:30,610 --> 00:00:31,420
 How do you feel?
 
 13
-00:01:23,950 --> 00:01:24,760
+00:00:31,530 --> 00:00:32,340
 Like a new person?
 
 14
-00:01:25,350 --> 00:01:27,600
+00:00:32,930 --> 00:00:35,180
 I do feel very good, I have to say.
 
 15
-00:01:27,910 --> 00:01:29,140
+00:00:35,490 --> 00:00:36,720
 I can't say the same –
 
 16
-00:01:29,170 --> 00:01:32,760
+00:00:36,750 --> 00:00:40,340
 I did have a few alcoholic drinks at the weekend with my friends.
 
 17
-00:01:33,570 --> 00:01:36,960
+00:00:41,150 --> 00:00:44,540
 But in many parts of the world, people don't drink alcohol at all.
 
 18
-00:01:37,250 --> 00:01:41,260
+00:00:44,830 --> 00:00:48,840
 In the UK it's very common – that is until recently.
 
 19
-00:01:41,510 --> 00:01:43,020
+00:00:49,090 --> 00:00:50,600
 Today on 6 Minute English,
 
 20
-00:01:43,040 --> 00:01:46,800
+00:00:50,620 --> 00:00:54,380
 we're going to find out why many people are choosing to give up
 
 21
-00:01:46,830 --> 00:01:50,100
+00:00:54,410 --> 00:00:57,680
 or cut down on alcohol, and we'll be asking,
 
 22
-00:01:50,120 --> 00:01:53,340
+00:00:57,700 --> 00:01:00,920
 "Is this the end of British drinking culture?"
 
 23
-00:01:55,330 --> 00:01:57,900
+00:01:02,910 --> 00:01:05,480
 OK. Neil, let's start with a quiz question.
 
 24
-00:01:58,290 --> 00:02:03,530
+00:01:05,870 --> 00:01:11,110
 Many people in the UK and other countries choose to give up alcohol in the new year
 
 25
-00:02:03,540 --> 00:02:08,420
+00:01:11,120 --> 00:01:16,000
 for the whole of the month of January, but what is the challenge called?
 
 26
-00:02:08,610 --> 00:02:15,760
+00:01:16,190 --> 00:01:23,340
 Is it: a) No-drink New Year b) Alcohol-free January, or c) Dry January?
 
 27
-00:02:16,110 --> 00:02:19,960
+00:01:23,690 --> 00:01:27,540
 Well, I know the answer to this, but I'm not going to give it away.
 
 28
-00:02:20,190 --> 00:02:23,800
+00:01:27,770 --> 00:01:31,380
 OK. Well, then our listeners can find out the answer at the end of the programme.
 
 29
-00:02:24,010 --> 00:02:24,820
+00:01:31,590 --> 00:01:32,400
 Yes, they can.
 
 30
-00:02:24,890 --> 00:02:29,160
+00:01:32,470 --> 00:01:36,740
 So, Georgie, I hear all the time that younger people don't drink
 
 31
-00:02:29,180 --> 00:02:32,440
+00:01:36,760 --> 00:01:40,020
 as much alcohol today as they used to in the past.
 
 32
-00:02:32,730 --> 00:02:33,650
+00:01:40,310 --> 00:01:41,230
 Is that true?
 
 33
-00:02:33,670 --> 00:02:40,000
+00:01:41,250 --> 00:01:47,580
 Well, in the UK, surveys suggest that 16 to 24-year-olds are more likely
 
 34
-00:02:40,020 --> 00:02:42,860
+00:01:47,600 --> 00:01:50,440
 to be non-drinkers than the older generations.
 
 35
-00:02:43,090 --> 00:02:47,100
+00:01:50,670 --> 00:01:54,680
 OK. So, why are more young people choosing to be sober?
 
 36
-00:02:47,490 --> 00:02:49,320
+00:01:55,070 --> 00:01:56,900
 That means not to drink alcohol.
 
 37
-00:02:49,810 --> 00:02:54,420
+00:01:57,390 --> 00:02:02,000
 Well, the BBC World Service podcast What in the World have been investigating this.
 
 38
-00:02:54,830 --> 00:02:58,120
+00:02:02,410 --> 00:02:05,700
 Presenter Hannah Gelbart met three young people who choose
 
 39
-00:02:58,140 --> 00:03:02,180
+00:02:05,720 --> 00:02:09,760
 to be sober for some alcohol-free drinks to find out more.
 
 40
-00:03:02,350 --> 00:03:03,580
+00:02:09,930 --> 00:02:11,160
 Here's Daniel's story:
 
 41
-00:03:04,410 --> 00:03:07,820
+00:02:11,990 --> 00:02:15,400
 Yeah. So, today I don't drink at all, but when I was in my early 20s,
 
 42
-00:03:07,970 --> 00:03:09,250
+00:02:15,550 --> 00:02:16,830
 I think I felt maybe a bit of, like,
 
 43
-00:03:09,270 --> 00:03:11,830
+00:02:16,850 --> 00:02:19,410
 societal pressure – you know, work drinks or being at uni,
 
 44
-00:03:11,850 --> 00:03:14,080
+00:02:19,430 --> 00:02:21,660
 where it was the norm to just join in.
 
 45
-00:03:14,250 --> 00:03:16,140
+00:02:21,830 --> 00:02:23,720
 I think you'd probably get a few weird glances if you're like,
 
 46
-00:03:16,170 --> 00:03:17,920
+00:02:23,750 --> 00:02:25,500
 "Yeah, I'm not going to join in at all." So, I did
 
 47
-00:03:17,950 --> 00:03:21,890
+00:02:25,530 --> 00:02:29,470
 that and I think Covid lockdown just gave me a bit of confidence to say,
 
 48
-00:03:21,920 --> 00:03:23,600
+00:02:29,500 --> 00:02:31,180
 "OK, let me step away from this.
 
 49
-00:03:23,620 --> 00:03:26,040
+00:02:31,200 --> 00:02:33,620
 It's not necessarily something I want to do moving forward."
 
 50
-00:03:26,190 --> 00:03:28,570
+00:02:33,770 --> 00:02:36,150
 So, how many years have you been sober for?
 
 51
-00:03:28,590 --> 00:03:30,580
+00:02:36,170 --> 00:02:38,160
 I would say it's been six years now.
 
 52
-00:03:30,600 --> 00:03:31,080
+00:02:38,180 --> 00:02:38,660
 Six years?
 
 53
-00:03:31,850 --> 00:03:34,130
+00:02:39,430 --> 00:02:41,710
 So, Daniel says that when he was younger,
 
 54
-00:03:34,150 --> 00:03:36,980
+00:02:41,730 --> 00:02:44,560
 he felt societal pressure to drink alcohol.
 
 55
-00:03:37,490 --> 00:03:40,570
+00:02:45,070 --> 00:02:48,150
 Societal pressure is feeling like you need to do something
 
 56
-00:03:40,590 --> 00:03:43,400
+00:02:48,170 --> 00:02:50,980
 because lots of people around you are doing it.
 
 57
-00:03:43,510 --> 00:03:43,940
+00:02:51,090 --> 00:02:51,520
 Right.
 
 58
-00:03:44,070 --> 00:03:48,260
+00:02:51,650 --> 00:02:55,840
 So, Daniel says drinking was the norm at university and after work.
 
 59
-00:03:48,630 --> 00:03:51,980
+00:02:56,210 --> 00:02:59,560
 The norm is a way of saying that something is normal or common.
 
 60
-00:03:52,010 --> 00:03:56,980
+00:02:59,590 --> 00:03:04,560
 But during the Covid-19 pandemic, when people in the UK were unable
 
 61
-00:03:57,010 --> 00:04:02,300
+00:03:04,590 --> 00:03:09,880
 to socialise and visit pubs and bars, Daniel's attitude to alcohol changed.
 
 62
-00:04:02,630 --> 00:04:07,480
+00:03:10,210 --> 00:03:15,060
 After that, he decided to be sober and he hasn't had a drink for about six years.
 
 63
-00:04:08,210 --> 00:04:12,260
+00:03:15,790 --> 00:03:19,840
 So, Georgie, it seems like many young people don't drink at all
 
 64
-00:04:12,290 --> 00:04:16,440
+00:03:19,870 --> 00:03:24,020
 and lots of them share their experience of being sober on social media.
 
 65
-00:04:16,810 --> 00:04:19,850
+00:03:24,390 --> 00:03:27,430
 But recently there's been a bit of a change, hasn't there?
 
 66
-00:04:19,870 --> 00:04:20,660
+00:03:27,450 --> 00:03:28,240
 Yes.
 
 67
-00:04:20,930 --> 00:04:22,850
+00:03:28,510 --> 00:03:30,430
 Whilst many people use social media
 
 68
-00:04:22,870 --> 00:04:27,520
+00:03:30,450 --> 00:03:35,100
 to share their experience of drinking less alcohol or no alcohol at all,
 
 69
-00:04:27,790 --> 00:04:29,690
+00:03:35,370 --> 00:03:37,270
 some people have been saying that they want
 
 70
-00:04:29,710 --> 00:04:32,400
+00:03:37,290 --> 00:03:39,980
 to go out more and drink and have fun with friends.
 
 71
-00:04:32,830 --> 00:04:35,810
+00:03:40,410 --> 00:03:43,390
 They argue we're too worried about fitness and wellness,
 
 72
-00:04:35,830 --> 00:04:39,220
+00:03:43,410 --> 00:03:46,800
 and that drinking some alcohol to have a good time is fine.
 
 73
-00:04:39,770 --> 00:04:42,080
+00:03:47,350 --> 00:03:49,660
 Here's Millie talking more about this to BBC
 
 74
-00:04:42,110 --> 00:04:44,420
+00:03:49,690 --> 00:03:52,000
 World Service podcast What in the World:
 
 75
-00:04:44,690 --> 00:04:48,760
+00:03:52,270 --> 00:03:56,340
 I think we had this, like, rise of self-optimisation content.
 
 76
-00:04:48,780 --> 00:04:52,230
+00:03:56,360 --> 00:03:59,810
 I think unfortunately sobriety, kind of, got swept in with that and it got touted
 
 77
-00:04:52,250 --> 00:04:55,030
+00:03:59,830 --> 00:04:02,610
 as this way to, you know, get up at 5am, do a HYROX.
 
 78
-00:04:55,050 --> 00:04:56,010
+00:04:02,630 --> 00:04:03,590
 And, you know, for many of us,
 
 79
-00:04:56,030 --> 00:04:58,000
+00:04:03,610 --> 00:04:05,580
 that's probably not our reality with not drinking.
 
 80
-00:04:58,070 --> 00:05:01,570
+00:04:05,650 --> 00:04:09,150
 It's that we do it to feel a bit more sane or, you know, things like that.
 
 81
-00:05:01,590 --> 00:05:03,750
+00:04:09,170 --> 00:04:11,330
 And so, I think now we are entering this, like,
 
 82
-00:05:03,770 --> 00:05:07,510
+00:04:11,350 --> 00:04:15,090
 almost pushback era of that content and you're seeing celebrities... Like,
 
 83
-00:05:07,530 --> 00:05:10,040
+00:04:15,110 --> 00:04:17,620
 it's not just alcohol – you're seeing more celebrities smoking and, like,
 
 84
-00:05:10,060 --> 00:05:12,820
+00:04:17,640 --> 00:04:20,400
 posting that on their Instagram and not worrying if it's brand-friendly.
 
 85
-00:05:12,840 --> 00:05:16,250
+00:04:20,420 --> 00:04:23,830
 OK. So, Millie thinks that being sober is associated
 
 86
-00:05:16,270 --> 00:05:19,700
+00:04:23,850 --> 00:04:27,280
 with certain kinds of self-optimisation content,
 
 87
-00:05:19,720 --> 00:05:24,080
+00:04:27,300 --> 00:04:31,660
 where people talk about fitness, diet and having big goals for themselves.
 
 88
-00:05:24,570 --> 00:05:27,420
+00:04:32,150 --> 00:04:35,000
 Yes, and Millie says being sober gets touted
 
 89
-00:05:27,440 --> 00:05:30,480
+00:04:35,020 --> 00:04:38,060
 as a way to get up at 5am to exercise.
 
 90
-00:05:30,770 --> 00:05:35,260
+00:04:38,350 --> 00:04:42,840
 In other words, people talk about it a lot and try to encourage people to do it.
 
 91
-00:05:35,350 --> 00:05:39,910
+00:04:42,930 --> 00:04:47,490
 But Millie says that being sober isn't always about being super fit and healthy.
 
 92
-00:05:39,920 --> 00:05:42,420
+00:04:47,500 --> 00:04:50,000
 For her, it's about being sane.
 
 93
-00:05:42,970 --> 00:05:45,410
+00:04:50,550 --> 00:04:52,990
 But still, Millie thinks there's a pushback
 
 94
-00:05:45,420 --> 00:05:47,740
+00:04:53,000 --> 00:04:55,320
 against self-optimisation content.
 
 95
-00:05:48,090 --> 00:05:50,640
+00:04:55,670 --> 00:04:58,220
 Pushback means a criticism of the content,
 
 96
-00:05:50,730 --> 00:05:53,560
+00:04:58,310 --> 00:05:01,140
 and people are pushing back by doing the opposite.
 
 97
-00:05:53,890 --> 00:05:58,060
+00:05:01,470 --> 00:05:05,640
 For example, lots of celebrities post about themselves drinking and smoking.
 
 98
-00:05:58,810 --> 00:06:03,280
+00:05:06,390 --> 00:05:10,860
 Well, Georgie, I've decided to try to give up alcohol for a whole year,
 
 99
-00:06:03,300 --> 00:06:06,340
+00:05:10,880 --> 00:05:13,920
 but I don't think everybody should do that if they don't want to.
 
 100
-00:06:06,360 --> 00:06:08,130
+00:05:13,940 --> 00:05:15,710
 It's really up to the individual.
 
 101
-00:06:08,150 --> 00:06:11,480
+00:05:15,730 --> 00:05:19,060
 Yeah, I still enjoy having a few drinks with my friends.
 
 102
-00:06:11,530 --> 00:06:13,500
+00:05:19,110 --> 00:05:21,080
 I think it's just all about balance, really.
 
 103
-00:06:13,750 --> 00:06:17,680
+00:05:21,330 --> 00:05:25,260
 OK. Neil, it's time to reveal the answer to this week's question.
 
 104
-00:06:18,050 --> 00:06:23,180
+00:05:25,630 --> 00:05:30,760
 I asked, "What was the name given for when people give up alcohol in January?"
 
 105
-00:06:23,810 --> 00:06:26,800
+00:05:31,390 --> 00:05:34,380
 Yes. And the answer is Dry January.
 
 106
-00:06:27,090 --> 00:06:28,460
+00:05:34,670 --> 00:05:36,040
 That is correct. Well done!
 
 107
-00:06:28,650 --> 00:06:32,960
+00:05:36,230 --> 00:05:40,540
 Let's recap the vocabulary we learned in this programme, starting with sober,
 
 108
-00:06:33,190 --> 00:06:37,960
+00:05:40,770 --> 00:05:45,540
 which describes someone who doesn't drink alcohol or take recreational drugs.
 
 109
-00:06:38,670 --> 00:06:41,700
+00:05:46,250 --> 00:05:49,280
 Societal pressure is the feeling that you should do something
 
 110
-00:06:41,720 --> 00:06:44,540
+00:05:49,300 --> 00:05:52,120
 because lots of other people expect you to.
 
 111
-00:06:44,850 --> 00:06:49,180
+00:05:52,430 --> 00:05:56,760
 Saying something is the norm is a way to say it's usual or common.
 
 112
-00:06:49,970 --> 00:06:54,160
+00:05:57,550 --> 00:06:01,740
 Self-optimisation content means videos and posts about being fit,
 
 113
-00:06:54,310 --> 00:06:56,880
+00:06:01,890 --> 00:06:04,460
 healthy and achieving big goals.
 
 114
-00:06:57,210 --> 00:06:59,930
+00:06:04,790 --> 00:06:07,510
 If somebody touts an idea or lifestyle,
 
 115
-00:06:59,950 --> 00:07:03,560
+00:06:07,530 --> 00:06:11,140
 they talk about it a lot and try to convince people to do it.
 
 116
-00:07:03,580 --> 00:07:09,120
+00:06:11,160 --> 00:06:16,700
 And pushback is strong criticism of a trend, and people doing the opposite.
 
 117
-00:07:09,790 --> 00:07:12,870
+00:06:17,370 --> 00:06:20,450
 Once again, our six minutes are up, but don't forget to test
 
 118
-00:07:12,890 --> 00:07:17,570
+00:06:20,470 --> 00:06:25,150
 what you've learned with the worksheet on our website, bbclearningenglish.com.
 
 119
-00:07:17,590 --> 00:07:19,160
+00:06:25,170 --> 00:06:26,740
 Thank you for joining us and goodbye.
 
 120
-00:07:19,350 --> 00:07:19,860
+00:06:26,930 --> 00:06:27,440
 Goodbye!
 
 121
-00:07:20,230 --> 00:07:21,520
+00:06:27,810 --> 00:06:29,100
 Got another six minutes?
 
 122
-00:07:21,730 --> 00:07:24,400
+00:06:29,310 --> 00:06:31,980
 We have lots more to help you with your English.
 
 123
-00:07:24,770 --> 00:07:28,870
+00:06:32,350 --> 00:06:36,450
 Try Real Easy English to learn from natural English conversations,
 
 124
-00:07:28,890 --> 00:07:33,520
+00:06:36,470 --> 00:06:41,100
 or learn some English from the biggest news stories from around the world.
 
 125
-00:07:33,990 --> 00:07:38,030
+00:06:41,570 --> 00:06:45,610
 Search BBC Learning English in your podcast app to find our other programmes,
 
 126
-00:07:38,040 --> 00:07:41,860
+00:06:45,620 --> 00:06:49,440
 or find much more at bbclearningenglish.com.

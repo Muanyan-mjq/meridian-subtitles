@@ -1,435 +1,435 @@
 1
-00:01:58,020 --> 00:01:58,760
+00:00:00,000 --> 00:00:00,740
 Hi Neil.
 
 2
-00:01:58,910 --> 00:01:59,600
+00:00:00,890 --> 00:00:01,580
 Hi Georgie.
 
 3
-00:02:00,130 --> 00:02:01,660
+00:00:02,110 --> 00:00:03,640
 Neil, from our time in the office,
 
 4
-00:02:01,810 --> 00:02:05,660
+00:00:03,790 --> 00:00:07,640
 I know you're a big coffee drinker, but could you live without it?
 
 5
-00:02:05,810 --> 00:02:07,220
+00:00:07,790 --> 00:00:09,200
 Ooh, that's hard.
 
 6
-00:02:07,710 --> 00:02:11,060
+00:00:09,690 --> 00:00:13,040
 I could of course live without it, but I don't want to.
 
 7
-00:02:11,090 --> 00:02:12,520
+00:00:13,070 --> 00:00:14,500
 My life would be worse.
 
 8
-00:02:12,630 --> 00:02:14,680
+00:00:14,610 --> 00:00:16,660
 I need two cups a day.
 
 9
-00:02:15,030 --> 00:02:19,160
+00:00:17,010 --> 00:00:21,140
 Me too. Two cups a day... sometimes three if I really need it.
 
 10
-00:02:19,610 --> 00:02:23,460
+00:00:21,590 --> 00:00:25,440
 Well, today on 6 Minute English, we're talking about Vietnamese coffee.
 
 11
-00:02:23,830 --> 00:02:26,340
+00:00:25,810 --> 00:00:28,320
 Vietnam is a nation that likes to drink coffee,
 
 12
-00:02:26,360 --> 00:02:29,220
+00:00:28,340 --> 00:00:31,200
 and it also exports coffee around the world.
 
 13
-00:02:29,240 --> 00:02:31,870
+00:00:31,220 --> 00:00:33,850
 But climate change is impacting coffee growers
 
 14
-00:02:31,890 --> 00:02:34,580
+00:00:33,870 --> 00:00:36,560
 and could change the global coffee industry.
 
 15
-00:02:35,210 --> 00:02:38,530
+00:00:37,190 --> 00:00:40,510
 Today on 6 Minute English, we'll be talking about this and asking,
 
 16
-00:02:38,550 --> 00:02:41,540
+00:00:40,530 --> 00:00:43,520
 'Will Vietnamese coffee beat climate change?'
 
 17
-00:02:45,010 --> 00:02:47,240
+00:00:46,990 --> 00:00:49,220
 OK. Neil, let's start with a quiz question.
 
 18
-00:02:47,530 --> 00:02:50,790
+00:00:49,510 --> 00:00:52,770
 Vietnam is a big exporter of coffee, as we've mentioned,
 
 19
-00:02:50,810 --> 00:02:55,880
+00:00:52,790 --> 00:00:57,860
 but how many people in Vietnam are estimated to work in the coffee industry?
 
 20
-00:02:56,230 --> 00:03:01,980
+00:00:58,210 --> 00:01:03,960
 Is it: a) 500,000, b) 1 million, or c) 2.5 million?
 
 21
-00:03:02,290 --> 00:03:08,080
+00:01:04,270 --> 00:01:10,060
 Well, Vietnam has quite a big population, I think, so I'll say b) a million.
 
 22
-00:03:08,390 --> 00:03:11,440
+00:01:10,370 --> 00:01:13,420
 OK. Well, we'll find out the answer at the end of the programme.
 
 23
-00:03:11,590 --> 00:03:15,400
+00:01:13,570 --> 00:01:17,380
 So, Georgie, how important is coffee to Vietnam?
 
 24
-00:03:15,790 --> 00:03:18,140
+00:01:17,770 --> 00:01:20,120
 Well, it is a big part of the economy.
 
 25
-00:03:18,490 --> 00:03:23,820
+00:01:20,470 --> 00:01:25,800
 Vietnamese coffee is exported around the world, but it's also part of daily lives.
 
 26
-00:03:23,990 --> 00:03:26,300
+00:01:25,970 --> 00:01:28,280
 Anyone who's been to Vietnam will have seen
 
 27
-00:03:26,430 --> 00:03:29,560
+00:01:28,410 --> 00:01:31,540
 that coffee shops are very common in Vietnam cities.
 
 28
-00:03:29,950 --> 00:03:32,400
+00:01:31,930 --> 00:01:34,380
 And Vietnamese people drink a lot of coffee
 
 29
-00:03:32,410 --> 00:03:34,840
+00:01:34,390 --> 00:01:36,820
 as well as exporting it to other countries.
 
 30
-00:03:35,450 --> 00:03:38,060
+00:01:37,430 --> 00:01:40,040
 Sen Nguyen is a BBC journalist from Vietnam.
 
 31
-00:03:38,450 --> 00:03:41,220
+00:01:40,430 --> 00:01:43,200
 She shared her own coffee habit with Mariko Oi,
 
 32
-00:03:41,310 --> 00:03:44,300
+00:01:43,290 --> 00:01:46,280
 host of BBC World Service podcast Asia Specific.
 
 33
-00:03:45,490 --> 00:03:49,450
+00:01:47,470 --> 00:01:51,430
 Sen, you told me before that you can't function without coffee, so fess up.
 
 34
-00:03:49,470 --> 00:03:50,860
+00:01:51,450 --> 00:01:52,840
 How many cups have you had today?
 
 35
-00:03:50,880 --> 00:03:55,100
+00:01:52,860 --> 00:01:57,080
 Busted. This is my third one today.
 
 36
-00:03:56,030 --> 00:03:59,520
+00:01:58,010 --> 00:02:01,500
 I love... I love that's our Asia Specific mug though.
 
 37
-00:04:00,370 --> 00:04:04,380
+00:02:02,350 --> 00:02:06,360
 Mariko says that Sen admits she can't function without coffee,
 
 38
-00:04:04,410 --> 00:04:07,520
+00:02:06,390 --> 00:02:09,500
 meaning she can't work effectively without the drink.
 
 39
-00:04:08,110 --> 00:04:08,640
+00:02:10,090 --> 00:02:10,620
 Yes.
 
 40
-00:04:08,670 --> 00:04:13,100
+00:02:10,650 --> 00:02:15,080
 Mariko asks Sen to fess up about how many cups of coffee she's had to drink.
 
 41
-00:04:13,630 --> 00:04:17,830
+00:02:15,610 --> 00:02:19,810
 Fess up is an informal way to ask someone to admit or confess something.
 
 42
-00:04:17,850 --> 00:04:22,670
+00:02:19,830 --> 00:02:24,650
 Sen replies, "Busted." If you're busted, you're discovered doing
 
 43
-00:04:22,690 --> 00:04:26,240
+00:02:24,670 --> 00:02:28,220
 something you shouldn't be doing or something you've tried to hide.
 
 44
-00:04:26,690 --> 00:04:27,140
+00:02:28,670 --> 00:02:29,120
 Right.
 
 45
-00:04:27,350 --> 00:04:30,140
+00:02:29,330 --> 00:02:32,120
 Sen admits she's already had three cups of coffee.
 
 46
-00:04:30,310 --> 00:04:32,040
+00:02:32,290 --> 00:02:34,020
 That's even more than you drink, Neil!
 
 47
-00:04:33,410 --> 00:04:38,440
+00:02:35,390 --> 00:02:40,420
 Three cups of coffee... I think I would never sleep again if I had three cups.
 
 48
-00:04:39,110 --> 00:04:42,520
+00:02:41,090 --> 00:02:44,500
 Now, Vietnam is the second biggest exporter of coffee
 
 49
-00:04:42,550 --> 00:04:44,340
+00:02:44,530 --> 00:02:46,320
 in the world after Brazil,
 
 50
-00:04:44,550 --> 00:04:47,670
+00:02:46,530 --> 00:02:49,650
 but they export a different kind of coffee, don't they?
 
 51
-00:04:47,690 --> 00:04:49,060
+00:02:49,670 --> 00:02:51,040
 Yes, that's right.
 
 52
-00:04:49,590 --> 00:04:51,580
+00:02:51,570 --> 00:02:53,560
 Brazil produces arabica beans,
 
 53
-00:04:51,830 --> 00:04:54,680
+00:02:53,810 --> 00:02:56,660
 whereas Vietnam is famous for robusta coffee beans.
 
 54
-00:04:55,150 --> 00:04:58,210
+00:02:57,130 --> 00:03:00,190
 Arabica coffee is often preferred in places like the UK
 
 55
-00:04:58,230 --> 00:05:01,880
+00:03:00,210 --> 00:03:03,860
 because it's sweeter and less bitter than robusta.
 
 56
-00:05:02,230 --> 00:05:06,080
+00:03:04,210 --> 00:03:08,060
 And climate change is having an impact on the production of coffee.
 
 57
-00:05:06,210 --> 00:05:10,000
+00:03:08,190 --> 00:03:11,980
 Could we see a change in the types of coffee that we drink around the world?
 
 58
-00:05:10,330 --> 00:05:10,770
+00:03:12,310 --> 00:03:12,750
 Yes.
 
 59
-00:05:10,800 --> 00:05:15,290
+00:03:12,780 --> 00:03:17,270
 So, another difference between robusta and arabica beans is the climate they prefer.
 
 60
-00:05:15,310 --> 00:05:18,330
+00:03:17,290 --> 00:03:20,310
 Arabica plants prefer to be in cooler climates
 
 61
-00:05:18,350 --> 00:05:22,110
+00:03:20,330 --> 00:03:24,090
 at higher altitudes, and as global average temperatures increase,
 
 62
-00:05:22,130 --> 00:05:25,380
+00:03:24,110 --> 00:03:27,360
 it's becoming more difficult to grow arabica coffee.
 
 63
-00:05:25,670 --> 00:05:30,200
+00:03:27,650 --> 00:03:32,180
 So, could we in the future end up drinking more Vietnamese robusta coffee?
 
 64
-00:05:30,570 --> 00:05:31,620
+00:03:32,550 --> 00:03:33,600
 Yes, perhaps.
 
 65
-00:05:32,250 --> 00:05:36,580
+00:03:34,230 --> 00:03:38,560
 As arabica becomes harder to grow, it's likely to become more expensive,
 
 66
-00:05:36,610 --> 00:05:41,600
+00:03:38,590 --> 00:03:43,580
 so robusta coffee is another option, or blends of arabica and robusta.
 
 67
-00:05:41,930 --> 00:05:44,130
+00:03:43,910 --> 00:03:46,110
 But Vietnamese coffee growers are experiencing
 
 68
-00:05:44,150 --> 00:05:46,500
+00:03:46,130 --> 00:03:48,480
 the impacts of climate change too,
 
 69
-00:05:46,630 --> 00:05:51,080
+00:03:48,610 --> 00:03:53,060
 so let's hear more from Sen Nguyen on BBC World Service podcast Asia Specific.
 
 70
-00:05:51,730 --> 00:05:56,110
+00:03:53,710 --> 00:03:58,090
 My experience interviewing and working and talking to farmers
 
 71
-00:05:56,130 --> 00:05:59,960
+00:03:58,110 --> 00:04:01,940
 in Southern Vietnam is that they don't often use that word.
 
 72
-00:06:00,090 --> 00:06:01,680
+00:04:02,070 --> 00:04:03,660
 They don't use the word climate change.
 
 73
-00:06:02,190 --> 00:06:05,720
+00:04:04,170 --> 00:04:07,700
 They would describe the weather patterns have been more erratic.
 
 74
-00:06:06,070 --> 00:06:07,360
+00:04:08,050 --> 00:04:09,340
 Rain has been come-and-go.
 
 75
-00:06:07,850 --> 00:06:10,280
+00:04:09,830 --> 00:04:12,260
 The heat has been unbearable over the years.
 
 76
-00:06:10,330 --> 00:06:14,270
+00:04:12,310 --> 00:04:16,250
 And the point I'm trying to make here is that climate change is affecting them,
 
 77
-00:06:14,280 --> 00:06:17,010
+00:04:16,260 --> 00:04:18,990
 but they might not see it as that word or through that frame of mind,
 
 78
-00:06:17,020 --> 00:06:19,040
+00:04:19,000 --> 00:04:21,020
 but they see it from their working experience.
 
 79
-00:06:19,330 --> 00:06:24,060
+00:04:21,310 --> 00:04:26,040
 Sen explains that coffee farmers report weather patterns being more erratic,
 
 80
-00:06:24,190 --> 00:06:26,520
+00:04:26,170 --> 00:04:28,500
 meaning unpredictable and changing often.
 
 81
-00:06:26,970 --> 00:06:30,420
+00:04:28,950 --> 00:04:32,400
 Coffee farmers have also been describing the heat as unbearable,
 
 82
-00:06:30,690 --> 00:06:33,800
+00:04:32,670 --> 00:04:35,780
 meaning extremely difficult or painful to experience.
 
 83
-00:06:34,150 --> 00:06:38,250
+00:04:36,130 --> 00:04:40,230
 Despite this extreme weather, Sen says farmers don't see these difficulties
 
 84
-00:06:38,270 --> 00:06:40,660
+00:04:40,250 --> 00:04:42,640
 with a climate change frame of mind.
 
 85
-00:06:40,680 --> 00:06:44,560
+00:04:42,660 --> 00:04:46,540
 A frame of mind is a perspective, way of thinking, or a mood.
 
 86
-00:06:45,010 --> 00:06:49,480
+00:04:46,990 --> 00:04:51,460
 So, climate change and extreme weather are impacting Vietnamese coffee farmers,
 
 87
-00:06:49,530 --> 00:06:52,060
+00:04:51,510 --> 00:04:54,040
 but they're focussed more on the specific weather they're
 
 88
-00:06:52,080 --> 00:06:55,280
+00:04:54,060 --> 00:04:57,260
 experiencing rather than the global change in temperatures.
 
 89
-00:06:55,790 --> 00:06:59,180
+00:04:57,770 --> 00:05:01,160
 Whilst climate change is a bigger worry for arabica coffee growers,
 
 90
-00:06:59,330 --> 00:07:03,080
+00:05:01,310 --> 00:05:05,060
 it's impacting farmers growing robusta coffee in Vietnam too.
 
 91
-00:07:04,070 --> 00:07:06,350
+00:05:06,050 --> 00:05:08,330
 I think, Georgie, it's time now for the answer
 
 92
-00:07:06,370 --> 00:07:08,250
+00:05:08,350 --> 00:05:10,230
 to the quiz question you asked earlier.
 
 93
-00:07:08,270 --> 00:07:12,600
+00:05:10,250 --> 00:05:14,580
 Yes, I asked you how many people work in the coffee industry in Vietnam?
 
 94
-00:07:13,250 --> 00:07:17,120
+00:05:15,230 --> 00:05:19,100
 Yeah, and I guessed b) a million people.
 
 95
-00:07:17,140 --> 00:07:17,720
+00:05:19,120 --> 00:05:19,700
 Was I right?
 
 96
-00:07:18,230 --> 00:07:19,720
+00:05:20,210 --> 00:05:21,700
 Unfortunately not, Neil.
 
 97
-00:07:19,750 --> 00:07:23,140
+00:05:21,730 --> 00:05:25,120
 No, the correct answer was c) 2.5 million.
 
 98
-00:07:23,430 --> 00:07:24,460
+00:05:25,410 --> 00:05:26,440
 Wow, that's loads!
 
 99
-00:07:25,090 --> 00:07:29,300
+00:05:27,070 --> 00:05:31,280
 OK. It's time to recap the vocabulary we learned in this programme,
 
 100
-00:07:29,590 --> 00:07:33,120
+00:05:31,570 --> 00:05:35,100
 starting with the verb function, which means work effectively.
 
 101
-00:07:33,650 --> 00:07:37,730
+00:05:35,630 --> 00:05:39,710
 Fess up is an informal expression meaning admit or confess something.
 
 102
-00:07:37,750 --> 00:07:42,380
+00:05:39,730 --> 00:05:44,360
 Busted means discovered doing something you shouldn't be or that you were hiding.
 
 103
-00:07:43,050 --> 00:07:46,140
+00:05:45,030 --> 00:05:48,120
 Erratic means unpredictable and changing often.
 
 104
-00:07:46,710 --> 00:07:50,480
+00:05:48,690 --> 00:05:52,460
 Unbearable means extremely difficult or painful to experience.
 
 105
-00:07:50,650 --> 00:07:54,760
+00:05:52,630 --> 00:05:56,740
 And a frame of mind is a way of thinking, perspective, or mood.
 
 106
-00:07:55,350 --> 00:07:58,280
+00:05:57,330 --> 00:06:00,260
 Once again, our six minutes are up, but you can test yourself
 
 107
-00:07:58,300 --> 00:08:02,340
+00:06:00,280 --> 00:06:04,320
 with the worksheet on our website, bbclearningenglish.com.
 
 108
-00:08:02,390 --> 00:08:04,260
+00:06:04,370 --> 00:06:06,240
 Thanks for joining us and goodbye.
 
 109
-00:08:04,290 --> 00:08:04,800
+00:06:06,270 --> 00:06:06,780
 Goodbye.
