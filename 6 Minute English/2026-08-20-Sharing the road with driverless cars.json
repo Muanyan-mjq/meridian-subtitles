@@ -1,0 +1,522 @@
+[
+ {
+  "start": 124.75,
+  "end": 132.14,
+  "text": "Hello, this is 6 Minute English from BBC Learning English."
+ },
+ {
+  "start": 132.21,
+  "end": 132.76,
+  "text": "I'm Phil."
+ },
+ {
+  "start": 133.09,
+  "end": 134.1,
+  "text": "And I'm Pippa."
+ },
+ {
+  "start": 134.25,
+  "end": 138.2,
+  "text": "Here at 6 Minute English, we love discussing new tech."
+ },
+ {
+  "start": 138.35,
+  "end": 143.52,
+  "text": "One of the most controversial technologies of recent years is driverless cars,"
+ },
+ {
+  "start": 143.93,
+  "end": 149.52,
+  "text": "also known as self-driving cars, autonomous cars or robotaxis."
+ },
+ {
+  "start": 149.54,
+  "end": 153.9,
+  "text": "Many people say they wouldn't feel safe in a car without a human driver,"
+ },
+ {
+  "start": 153.97,
+  "end": 157.24,
+  "text": "but there are concerns from other road users too –"
+ },
+ {
+  "start": 157.69,
+  "end": 159.96,
+  "text": "pedestrians, runners and cyclists."
+ },
+ {
+  "start": 160.31,
+  "end": 162.78,
+  "text": "How will driverless cars interact with them?"
+ },
+ {
+  "start": 163.17,
+  "end": 165.51,
+  "text": "It's a problem Professor Stephen Brewster,"
+ },
+ {
+  "start": 165.53,
+  "end": 168.38,
+  "text": "from Glasgow University, has been working on."
+ },
+ {
+  "start": 168.69,
+  "end": 172.36,
+  "text": "He explained more to BBC World Service programme Tech Life."
+ },
+ {
+  "start": 172.67,
+  "end": 175.63,
+  "text": "If you're outside a vehicle right now, you can see the driver inside the vehicle,"
+ },
+ {
+  "start": 175.65,
+  "end": 178.55,
+  "text": "you can wave to them, they can see you, you can make eye contact."
+ },
+ {
+  "start": 178.57,
+  "end": 180.68,
+  "text": "But when you come to an autonomous vehicle,"
+ },
+ {
+  "start": 180.85,
+  "end": 182.92,
+  "text": "there's no person in the driving seat,"
+ },
+ {
+  "start": 183.13,
+  "end": 186.89,
+  "text": "so how do you negotiate whether they're going to go,"
+ },
+ {
+  "start": 186.91,
+  "end": 188.42,
+  "text": "whether they're going to let you go?"
+ },
+ {
+  "start": 188.53,
+  "end": 191.08,
+  "text": "On my walk to work, I need to cross the road."
+ },
+ {
+  "start": 191.45,
+  "end": 194.14,
+  "text": "Usually, a driver makes eye contact with me."
+ },
+ {
+  "start": 194.16,
+  "end": 197.58,
+  "text": "They look directly into my eyes and then wave me across."
+ },
+ {
+  "start": 198.19,
+  "end": 202.34,
+  "text": "To wave means to raise your hand and move it from side to side."
+ },
+ {
+  "start": 202.63,
+  "end": 207.08,
+  "text": "It's a gesture for saying hello, or a way of telling a person to do something."
+ },
+ {
+  "start": 207.65,
+  "end": 210.68,
+  "text": "Luckily, Phil, you usually arrive safely at work"
+ },
+ {
+  "start": 210.7,
+  "end": 214.26,
+  "text": "and as yet there are no driverless cars in London."
+ },
+ {
+  "start": 214.79,
+  "end": 220.06,
+  "text": "But, Phil, how would you feel about crossing that road in front of a robotaxi?"
+ },
+ {
+  "start": 220.09,
+  "end": 221.92,
+  "text": "Well, maybe a little bit nervous."
+ },
+ {
+  "start": 221.97,
+  "end": 224.62,
+  "text": "I might wait for it to go and go behind it or something."
+ },
+ {
+  "start": 224.64,
+  "end": 226.67,
+  "text": "Mmm... yeah, I get that."
+ },
+ {
+  "start": 226.69,
+  "end": 230.24,
+  "text": "I think maybe as we get more used to these technologies,"
+ },
+ {
+  "start": 230.26,
+  "end": 234.22,
+  "text": "we'll get more used to how to deal with them and when to cross."
+ },
+ {
+  "start": 234.83,
+  "end": 236.02,
+  "text": "But in this episode,"
+ },
+ {
+  "start": 236.04,
+  "end": 240.52,
+  "text": "we investigate the tech helping driverless cars communicate on the roads."
+ },
+ {
+  "start": 240.89,
+  "end": 243.27,
+  "text": "We'll learn some useful new words and phrases,"
+ },
+ {
+  "start": 243.28,
+  "end": 247.39,
+  "text": "and as usual you'll find all the vocabulary on our website,"
+ },
+ {
+  "start": 247.41,
+  "end": 249.81,
+  "text": "bbclearningenglish.com."
+ },
+ {
+  "start": 249.83,
+  "end": 253.12,
+  "text": "But first, I have a question for you, Pippa."
+ },
+ {
+  "start": 253.15,
+  "end": 257.38,
+  "text": "As you mentioned, we don't have self-driving cars here in London yet."
+ },
+ {
+  "start": 258.11,
+  "end": 263.78,
+  "text": "So, which was the first city to have fully driverless robotaxis on the streets?"
+ },
+ {
+  "start": 264.39,
+  "end": 269.56,
+  "text": "Was it: a) Philadelphia, b) Phoenix, or c) San Francisco?"
+ },
+ {
+  "start": 270.03,
+  "end": 276.16,
+  "text": "I'm going to say b) Phoenix because I think it's quite a car-friendly city."
+ },
+ {
+  "start": 276.45,
+  "end": 280.53,
+  "text": "OK. Well, we will find out the answer, but at the end of the programme."
+ },
+ {
+  "start": 280.55,
+  "end": 285.32,
+  "text": "Because accidents are often caused by not seeing the oncoming danger,"
+ },
+ {
+  "start": 285.87,
+  "end": 289.36,
+  "text": "Professor Brewster wants to make driverless cars more visible."
+ },
+ {
+  "start": 289.77,
+  "end": 294.6,
+  "text": "He discussed his work with BBC Tech Life's presenter Chris Vallance."
+ },
+ {
+  "start": 294.83,
+  "end": 299.44,
+  "text": "What kind of signals worked in terms of alerting pedestrians"
+ },
+ {
+  "start": 299.47,
+  "end": 303.56,
+  "text": "and runners and cyclists to the intentions of the vehicle?"
+ },
+ {
+  "start": 303.77,
+  "end": 304.74,
+  "text": "We tested two things."
+ },
+ {
+  "start": 304.76,
+  "end": 308.43,
+  "text": "We tested animations and fixed, coloured light rings."
+ },
+ {
+  "start": 308.45,
+  "end": 311.04,
+  "text": "The animations – they work well for pedestrians,"
+ },
+ {
+  "start": 311.21,
+  "end": 313.32,
+  "text": "but when it came to runners and cyclists,"
+ },
+ {
+  "start": 313.63,
+  "end": 315.56,
+  "text": "they have much less time to make their decisions,"
+ },
+ {
+  "start": 315.58,
+  "end": 319.02,
+  "text": "so if you do a quick glance at a vehicle, you don't really see the animation."
+ },
+ {
+  "start": 319.63,
+  "end": 323.18,
+  "text": "It's important to alert people to driverless cars."
+ },
+ {
+  "start": 323.57,
+  "end": 327.58,
+  "text": "To alert somebody means to warn them about a potential danger."
+ },
+ {
+  "start": 327.81,
+  "end": 331.74,
+  "text": "Some cars do this with animations – displays of moving images."
+ },
+ {
+  "start": 332.05,
+  "end": 335.71,
+  "text": "For example, a green man walking to signal it's safe to cross."
+ },
+ {
+  "start": 335.73,
+  "end": 341.33,
+  "text": "Animations alert pedestrians but are not suitable for runners and cyclists,"
+ },
+ {
+  "start": 341.35,
+  "end": 343.18,
+  "text": "who are travelling too fast to react."
+ },
+ {
+  "start": 343.71,
+  "end": 345.78,
+  "text": "They only have time for a glance."
+ },
+ {
+  "start": 346.15,
+  "end": 349.02,
+  "text": "A glance at something means a quick look."
+ },
+ {
+  "start": 349.51,
+  "end": 352.94,
+  "text": "So, instead Stephen's team used coloured light rings,"
+ },
+ {
+  "start": 352.97,
+  "end": 356.34,
+  "text": "similar to traffic lights, to warn cyclists and runners."
+ },
+ {
+  "start": 356.93,
+  "end": 358.76,
+  "text": "Culture is another problem."
+ },
+ {
+  "start": 359.11,
+  "end": 361.28,
+  "text": "The meaning of body language can change."
+ },
+ {
+  "start": 361.31,
+  "end": 365.94,
+  "text": "For example, hand waving can mean 'please proceed' in one culture,"
+ },
+ {
+  "start": 366.01,
+  "end": 367.76,
+  "text": "but 'thank you' in another."
+ },
+ {
+  "start": 368.07,
+  "end": 371.93,
+  "text": "Ammar Al-Taie is a researcher at the Advanced Institute of Science"
+ },
+ {
+  "start": 371.95,
+  "end": 373.74,
+  "text": "and Technology in South Korea."
+ },
+ {
+  "start": 373.93,
+  "end": 377.71,
+  "text": "Here, Ammar tells BBC World Service's Tech Life"
+ },
+ {
+  "start": 377.73,
+  "end": 382.72,
+  "text": "why Korean culture is especially suited to self-driving cars."
+ },
+ {
+  "start": 382.87,
+  "end": 385.56,
+  "text": "In South Korea, for example, jaywalking is illegal,"
+ },
+ {
+  "start": 385.65,
+  "end": 388.38,
+  "text": "whereas in the UK, you know, we tend to jaywalk a lot."
+ },
+ {
+  "start": 388.4,
+  "end": 391.38,
+  "text": "Jaywalking is an American English word."
+ },
+ {
+  "start": 391.65,
+  "end": 393.78,
+  "text": "It means crossing the road at a place"
+ },
+ {
+  "start": 393.8,
+  "end": 396.9,
+  "text": "where crossing is not allowed or without taking care."
+ },
+ {
+  "start": 397.13,
+  "end": 400.56,
+  "text": "Unlike Britain, jaywalking is rare in South Korea,"
+ },
+ {
+  "start": 400.71,
+  "end": 403.42,
+  "text": "making the country safer for autonomous cars."
+ },
+ {
+  "start": 403.73,
+  "end": 408.57,
+  "text": "We've heard a lot about making driverless cars safer, and with plans"
+ },
+ {
+  "start": 408.59,
+  "end": 410.96,
+  "text": "to introduce them to London later this year,"
+ },
+ {
+  "start": 411.35,
+  "end": 414.14,
+  "text": "we'll soon see how safe they really are."
+ },
+ {
+  "start": 414.25,
+  "end": 417.57,
+  "text": "Now, isn't it time to reveal the answer to your question, Phil?"
+ },
+ {
+  "start": 417.59,
+  "end": 422.47,
+  "text": "I asked you which city was the first to have self-driving cars on the road,"
+ },
+ {
+  "start": 422.49,
+  "end": 427.06,
+  "text": "and you said it was Phoenix... and that is the correct answer."
+ },
+ {
+  "start": 427.45,
+  "end": 428.42,
+  "text": "Phoenix, Arizona,"
+ },
+ {
+  "start": 428.44,
+  "end": 432.61,
+  "text": "was the first city in the world to have self-driving cars operating"
+ },
+ {
+  "start": 432.62,
+  "end": 436.78,
+  "text": "on public roads without a human safety driver, and that was in 2017."
+ },
+ {
+  "start": 437.21,
+  "end": 439.4,
+  "text": "Let's recap the vocabulary we've learned,"
+ },
+ {
+  "start": 439.51,
+  "end": 444.3,
+  "text": "starting with eye contact – looking directly into someone's eyes."
+ },
+ {
+  "start": 444.32,
+  "end": 447.62,
+  "text": "To wave at someone is a way of saying hi,"
+ },
+ {
+  "start": 447.64,
+  "end": 450.78,
+  "text": "by raising your hand and waving it from side to side."
+ },
+ {
+  "start": 450.89,
+  "end": 454.26,
+  "text": "If you alert someone, you warn them of potential danger."
+ },
+ {
+  "start": 454.47,
+  "end": 458.14,
+  "text": "An animation is a display made up of moving images."
+ },
+ {
+  "start": 458.37,
+  "end": 461.24,
+  "text": "A glance is a quick, brief look at something."
+ },
+ {
+  "start": 461.59,
+  "end": 466.4,
+  "text": "And finally, the American English term jaywalking means crossing the road"
+ },
+ {
+  "start": 466.42,
+  "end": 467.76,
+  "text": "where you're not supposed to."
+ },
+ {
+  "start": 468.01,
+  "end": 470.1,
+  "text": "Once again, our six minutes are up."
+ },
+ {
+  "start": 470.17,
+  "end": 472.74,
+  "text": "If you'd like to hear more programmes about technology,"
+ },
+ {
+  "start": 472.93,
+  "end": 477.06,
+  "text": "you'll find plenty on our tech topic page, all on our website."
+ },
+ {
+  "start": 477.13,
+  "end": 480.86,
+  "text": "And there you'll also find a quiz and worksheet for this episode."
+ },
+ {
+  "start": 481.39,
+  "end": 483.52,
+  "text": "Visit bbclearningenglish.com."
+ },
+ {
+  "start": 483.91,
+  "end": 486.44,
+  "text": "We'll see you again soon, but for now it's goodbye."
+ },
+ {
+  "start": 486.81,
+  "end": 487.5,
+  "text": "Goodbye!"
+ }
+]

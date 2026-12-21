@@ -1,0 +1,562 @@
+[
+ {
+  "start": 120.0,
+  "end": 122.8,
+  "text": "Phil, have you had many vaccines in your life?"
+ },
+ {
+  "start": 122.89,
+  "end": 125.82,
+  "text": "So, these are injections to protect you from diseases."
+ },
+ {
+  "start": 126.45,
+  "end": 127.8,
+  "text": "Oh, I've had loads."
+ },
+ {
+  "start": 128.41,
+  "end": 130.62,
+  "text": "I had all the ones you have when you’re a child,"
+ },
+ {
+  "start": 130.67,
+  "end": 134.8,
+  "text": "but I've also had some for travelling and working abroad so… yeah, I've had lots."
+ },
+ {
+  "start": 134.82,
+  "end": 135.92,
+  "text": "OK."
+ },
+ {
+  "start": 135.94,
+  "end": 140.46,
+  "text": "Well, many of us will have had vaccines to stop us getting common diseases such"
+ },
+ {
+  "start": 140.48,
+  "end": 142.38,
+  "text": "as flu or Covid 19,"
+ },
+ {
+  "start": 142.73,
+  "end": 146.3,
+  "text": "but could injections help us fight more complicated diseases too?"
+ },
+ {
+  "start": 146.71,
+  "end": 150.62,
+  "text": "In this episode of 6 Minute English, we'll be looking at some new research"
+ },
+ {
+  "start": 150.64,
+  "end": 153.16,
+  "text": "that has scientists very excited,"
+ },
+ {
+  "start": 153.19,
+  "end": 156.98,
+  "text": "and we'll be asking the question, 'Could vaccines cure cancer?'"
+ },
+ {
+  "start": 158.33,
+  "end": 161.29,
+  "text": "OK. Let's start with a quiz question, Phil."
+ },
+ {
+  "start": 161.31,
+  "end": 165.3,
+  "text": "There are lots of different types of cancer affecting many parts of the body,"
+ },
+ {
+  "start": 165.33,
+  "end": 167.65,
+  "text": "but according to the World Health Organisation,"
+ },
+ {
+  "start": 167.67,
+  "end": 170.76,
+  "text": "what is the most common cancer worldwide?"
+ },
+ {
+  "start": 170.85,
+  "end": 176.23,
+  "text": "Is it: a) lung cancer, b) skin cancer, or c) stomach cancer?"
+ },
+ {
+  "start": 176.26,
+  "end": 177.64,
+  "text": "Well, I don't know."
+ },
+ {
+  "start": 178.63,
+  "end": 181.18,
+  "text": "I'm going to guess b) skin cancer."
+ },
+ {
+  "start": 181.63,
+  "end": 184.26,
+  "text": "Well, we'll find out the answer at the end of the programme."
+ },
+ {
+  "start": 184.95,
+  "end": 185.33,
+  "text": "Right."
+ },
+ {
+  "start": 185.34,
+  "end": 190.6,
+  "text": "Now, this idea of a vaccine that could cure cancer sounds really interesting."
+ },
+ {
+  "start": 190.63,
+  "end": 192.6,
+  "text": "Could you tell us a bit more about it, Georgie?"
+ },
+ {
+  "start": 192.75,
+  "end": 194.27,
+  "text": "Well, scientists have been trying"
+ },
+ {
+  "start": 194.28,
+  "end": 196.98,
+  "text": "to develop a cancer vaccine for quite a long time."
+ },
+ {
+  "start": 197.09,
+  "end": 199.6,
+  "text": "If you think about many existing cancer treatments,"
+ },
+ {
+  "start": 199.63,
+  "end": 204.04,
+  "text": "such as radiotherapy and chemotherapy, these have quite a few side effects."
+ },
+ {
+  "start": 204.49,
+  "end": 206.45,
+  "text": "But the idea is that a cancer vaccine"
+ },
+ {
+  "start": 206.47,
+  "end": 208.89,
+  "text": "would help the body's natural immune system help"
+ },
+ {
+  "start": 208.91,
+  "end": 213.3,
+  "text": "fight the disease, which could have fewer side effects and also be more effective."
+ },
+ {
+  "start": 214.07,
+  "end": 215.42,
+  "text": "Scientists are particularly hopeful"
+ },
+ {
+  "start": 215.44,
+  "end": 218.66,
+  "text": "about a new vaccine developed to treat skin cancer."
+ },
+ {
+  "start": 219.57,
+  "end": 224.32,
+  "text": "BBC Radio 4 programme Inside Science has been hearing about the latest research."
+ },
+ {
+  "start": 224.89,
+  "end": 228.66,
+  "text": "Cancer cell biologist Anne Willis spoke to presenter Tom Whipple."
+ },
+ {
+  "start": 229.23,
+  "end": 233.0,
+  "text": "I guess this moment has been quite a long time coming, hasn't it?"
+ },
+ {
+  "start": 233.02,
+  "end": 235.36,
+  "text": "There's been some false dawns in cancer vaccines."
+ },
+ {
+  "start": 236.07,
+  "end": 238.23,
+  "text": "I mean, there's been a lot of work in this space,"
+ },
+ {
+  "start": 238.25,
+  "end": 241.79,
+  "text": "and it's all been very encouraging, particularly in the animal models,"
+ },
+ {
+  "start": 241.81,
+  "end": 245.52,
+  "text": "but getting this to translate into humans can be a much harder,"
+ },
+ {
+  "start": 245.54,
+  "end": 249.18,
+  "text": "longer process, so it's very exciting that there's this breakthrough –"
+ },
+ {
+  "start": 249.2,
+  "end": 251.18,
+  "text": "apparent breakthrough – that's come through today."
+ },
+ {
+  "start": 251.83,
+  "end": 254.19,
+  "text": "Tom says that the development of the cancer"
+ },
+ {
+  "start": 254.21,
+  "end": 257.49,
+  "text": "vaccine has been a long time coming,"
+ },
+ {
+  "start": 257.51,
+  "end": 261.21,
+  "text": "and this means that it's taken a lot of time to achieve."
+ },
+ {
+  "start": 261.23,
+  "end": 262.18,
+  "text": "Yes."
+ },
+ {
+  "start": 262.45,
+  "end": 266.28,
+  "text": "Tom also says there have been some false dawns, an expression meaning"
+ },
+ {
+  "start": 266.31,
+  "end": 269.86,
+  "text": "that something looks like it's improving when it's actually not."
+ },
+ {
+  "start": 270.71,
+  "end": 274.34,
+  "text": "Anne says there's been a lot of work in this space."
+ },
+ {
+  "start": 275.17,
+  "end": 277.88,
+  "text": "Space here means field of research –"
+ },
+ {
+  "start": 277.97,
+  "end": 281.72,
+  "text": "so, in this context, research into cancer vaccines."
+ },
+ {
+  "start": 282.45,
+  "end": 284.96,
+  "text": "Scientists think they might have made a breakthrough."
+ },
+ {
+  "start": 285.27,
+  "end": 287.44,
+  "text": "That means they've made significant progress."
+ },
+ {
+  "start": 287.47,
+  "end": 291.1,
+  "text": "And Georgie, these vaccines that we're talking about,"
+ },
+ {
+  "start": 291.57,
+  "end": 295.04,
+  "text": "they aren't quite like the ones that we're all familiar with, are they?"
+ },
+ {
+  "start": 295.06,
+  "end": 299.26,
+  "text": "This isn't a vaccine to prevent you from getting skin cancer, is it?"
+ },
+ {
+  "start": 299.31,
+  "end": 299.68,
+  "text": "No."
+ },
+ {
+  "start": 299.7,
+  "end": 304.36,
+  "text": "The vaccine being tested is used to treat people after they've had a tumour removed."
+ },
+ {
+  "start": 304.73,
+  "end": 308.16,
+  "text": "It's used to target any cancer cells that have been spread around the body,"
+ },
+ {
+  "start": 308.19,
+  "end": 310.32,
+  "text": "to stop the cancer from coming back,"
+ },
+ {
+  "start": 310.61,
+  "end": 314.11,
+  "text": "and the vaccine is made specially for each patient by looking"
+ },
+ {
+  "start": 314.13,
+  "end": 317.22,
+  "text": "at the cancerous cells in the tumour that's been removed."
+ },
+ {
+  "start": 318.27,
+  "end": 321.96,
+  "text": "Anne Willis explained more to BBC Radio 4's Inside Science."
+ },
+ {
+  "start": 322.39,
+  "end": 324.59,
+  "text": "So, cancer cells are very different from normal cells."
+ },
+ {
+  "start": 324.61,
+  "end": 325.94,
+  "text": "They contain lots of mutations."
+ },
+ {
+  "start": 326.27,
+  "end": 328.81,
+  "text": "So, you sequence the DNA of the cancer cell"
+ },
+ {
+  "start": 328.83,
+  "end": 330.84,
+  "text": "to work out how it's different from a normal cell."
+ },
+ {
+  "start": 330.87,
+  "end": 334.84,
+  "text": "And then, particularly for the bits of the cancer that's different"
+ },
+ {
+  "start": 334.87,
+  "end": 338.22,
+  "text": "on the surface of the cell, you take those bits of DNA"
+ },
+ {
+  "start": 338.25,
+  "end": 341.15,
+  "text": "and then you put them into the RNA vaccine,"
+ },
+ {
+  "start": 341.17,
+  "end": 343.53,
+  "text": "and then they'll make these bits of proteins"
+ },
+ {
+  "start": 343.55,
+  "end": 345.31,
+  "text": "that get recognised by the immune system."
+ },
+ {
+  "start": 345.33,
+  "end": 349.14,
+  "text": "So, it's a way of priming the immune system to the cancer."
+ },
+ {
+  "start": 349.29,
+  "end": 352.59,
+  "text": "Anne is saying that the scientists work out what"
+ },
+ {
+  "start": 352.61,
+  "end": 357.38,
+  "text": "in the cancer cells is different and put these bits into the vaccine."
+ },
+ {
+  "start": 357.75,
+  "end": 358.24,
+  "text": "Right."
+ },
+ {
+  "start": 358.37,
+  "end": 362.4,
+  "text": "The vaccine then becomes a way of priming the immune system to cancer."
+ },
+ {
+  "start": 362.71,
+  "end": 365.12,
+  "text": "If you prime something, you get it ready."
+ },
+ {
+  "start": 365.35,
+  "end": 368.27,
+  "text": "The vaccine basically helps the immune system get better"
+ },
+ {
+  "start": 368.29,
+  "end": 371.6,
+  "text": "at recognising and fighting cancer cells in the body."
+ },
+ {
+  "start": 372.55,
+  "end": 376.2,
+  "text": "Now, that sounds like some really clever science here."
+ },
+ {
+  "start": 377.09,
+  "end": 379.24,
+  "text": "Could it make a big difference, Georgie?"
+ },
+ {
+  "start": 379.59,
+  "end": 382.94,
+  "text": "Well, more trials are needed, but scientists are hopeful."
+ },
+ {
+  "start": 383.19,
+  "end": 387.68,
+  "text": "Here's Anne Willis again talking to Tom Whipple, presenter of Inside Science."
+ },
+ {
+  "start": 388.17,
+  "end": 389.14,
+  "text": "Are you excited?"
+ },
+ {
+  "start": 389.63,
+  "end": 390.56,
+  "text": "Oh, I mean, very!"
+ },
+ {
+  "start": 390.61,
+  "end": 391.64,
+  "text": "I'm just, you know… anything"
+ },
+ {
+  "start": 391.66,
+  "end": 395.33,
+  "text": "that will improve lives of cancer patients is always wonderful."
+ },
+ {
+  "start": 395.35,
+  "end": 396.71,
+  "text": "And actually, seeing"
+ },
+ {
+  "start": 396.73,
+  "end": 399.38,
+  "text": "that this extraordinary technology is, sort of, starting"
+ },
+ {
+  "start": 399.4,
+  "end": 402.0,
+  "text": "to reach its promise – this is very exciting for everybody."
+ },
+ {
+  "start": 402.63,
+  "end": 404.32,
+  "text": "So, Anne is excited."
+ },
+ {
+  "start": 404.75,
+  "end": 408.14,
+  "text": "She says that after a long time working on this technology,"
+ },
+ {
+  "start": 408.16,
+  "end": 410.76,
+  "text": "it's starting to reach its promise."
+ },
+ {
+  "start": 410.78,
+  "end": 414.44,
+  "text": "And promise here means positive potential."
+ },
+ {
+  "start": 415.79,
+  "end": 419.18,
+  "text": "OK. Phil, I think it's time I revealed the answer to my question."
+ },
+ {
+  "start": 419.45,
+  "end": 421.24,
+  "text": "I asked you, \"What is the most common"
+ },
+ {
+  "start": 421.25,
+  "end": 425.21,
+  "text": "form of cancer worldwide?\" You said skin cancer,"
+ },
+ {
+  "start": 425.26,
+  "end": 427.89,
+  "text": "but the answer is actually lung cancer."
+ },
+ {
+  "start": 428.3,
+  "end": 433.22,
+  "text": "In 2024, there were an estimated 2.4 million cases worldwide,"
+ },
+ {
+  "start": 433.24,
+  "end": 435.21,
+  "text": "according to the World Health Organisation."
+ },
+ {
+  "start": 435.68,
+  "end": 436.27,
+  "text": "OK."
+ },
+ {
+  "start": 436.66,
+  "end": 439.87,
+  "text": "Let's recap the vocabulary we learned in this programme,"
+ },
+ {
+  "start": 440.54,
+  "end": 441.91,
+  "text": "starting with the expression"
+ },
+ {
+  "start": 441.93,
+  "end": 448.08,
+  "text": "a long time coming, which means something has taken a long time to achieve."
+ },
+ {
+  "start": 448.1,
+  "end": 453.29,
+  "text": "A false dawn is when something appears to be improving, when it actually isn't."
+ },
+ {
+  "start": 454.08,
+  "end": 456.99,
+  "text": "Space can mean field of research."
+ },
+ {
+  "start": 457.62,
+  "end": 461.35,
+  "text": "A breakthrough refers to making significant progress with something."
+ },
+ {
+  "start": 461.64,
+  "end": 464.85,
+  "text": "If you prime something, you get it ready."
+ },
+ {
+  "start": 465.32,
+  "end": 468.21,
+  "text": "And promise can mean positive potential."
+ },
+ {
+  "start": 468.78,
+  "end": 471.25,
+  "text": "Once again, our six minutes are up."
+ },
+ {
+  "start": 471.38,
+  "end": 474.6,
+  "text": "Test what you've learned with the worksheet on our website."
+ },
+ {
+  "start": 474.62,
+  "end": 477.91,
+  "text": "And that's bbclearningenglish.com."
+ }
+]

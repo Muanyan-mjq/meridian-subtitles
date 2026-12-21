@@ -1,0 +1,562 @@
+[
+ {
+  "start": 120.0,
+  "end": 124.02,
+  "text": "Hello. Welcome to 6 Minute English from BBC Learning English. I'm Neil."
+ },
+ {
+  "start": 124.15,
+  "end": 125.22,
+  "text": "And I'm Georgie."
+ },
+ {
+  "start": 125.35,
+  "end": 128.36,
+  "text": "Did you know you can now watch this podcast with subtitles?"
+ },
+ {
+  "start": 128.71,
+  "end": 131.69,
+  "text": "Find it at bbclearningenglish.com."
+ },
+ {
+  "start": 131.71,
+  "end": 132.74,
+  "text": "Hi Georgie."
+ },
+ {
+  "start": 132.76,
+  "end": 133.51,
+  "text": "Hi Neil."
+ },
+ {
+  "start": 133.53,
+  "end": 138.06,
+  "text": "Now, I want you to think back to the last time you had your heart broken."
+ },
+ {
+  "start": 138.17,
+  "end": 139.16,
+  "text": "How did it feel?"
+ },
+ {
+  "start": 139.25,
+  "end": 140.76,
+  "text": "It was a couple of years ago."
+ },
+ {
+  "start": 140.89,
+  "end": 144.5,
+  "text": "And I just remember a really intense, sad emotion."
+ },
+ {
+  "start": 144.61,
+  "end": 148.76,
+  "text": "But it also sometimes feels like a physical pain in your stomach, doesn't it?"
+ },
+ {
+  "start": 148.78,
+  "end": 151.08,
+  "text": "It does. It's like real pain, isn't it?"
+ },
+ {
+  "start": 151.37,
+  "end": 154.4,
+  "text": "And today, in 6 Minute English, we're talking about heartbreak."
+ },
+ {
+  "start": 154.87,
+  "end": 159.4,
+  "text": "Now, heartbreak is the feeling of sadness we get when we lose someone we love."
+ },
+ {
+  "start": 159.57,
+  "end": 162.72,
+  "text": "And that pain you feel, it's not just imaginary."
+ },
+ {
+  "start": 163.23,
+  "end": 167.6,
+  "text": "In this podcast, we'll be understanding how our brains change when we fall"
+ },
+ {
+  "start": 167.62,
+  "end": 172.0,
+  "text": "in love and asking the question, why does heartbreak hurt so much?"
+ },
+ {
+  "start": 172.29,
+  "end": 175.74,
+  "text": "And as usual, we'll be learning some useful new vocabulary."
+ },
+ {
+  "start": 176.09,
+  "end": 181.2,
+  "text": "You can find the full list and the definitions at bbclearningenglish.com."
+ },
+ {
+  "start": 181.47,
+  "end": 183.56,
+  "text": "Georgie, we're going to start with a quiz question."
+ },
+ {
+  "start": 183.69,
+  "end": 184.22,
+  "text": "Are you ready?"
+ },
+ {
+  "start": 184.31,
+  "end": 185.82,
+  "text": "I am very ready."
+ },
+ {
+  "start": 186.09,
+  "end": 191.92,
+  "text": "So, in the 1950s, psychologists noticed a link between children's early bonds"
+ },
+ {
+  "start": 191.94,
+  "end": 195.82,
+  "text": "with their parents and their romantic relationships as adults,"
+ },
+ {
+  "start": 196.15,
+  "end": 198.2,
+  "text": "but what is this theory called?"
+ },
+ {
+  "start": 198.45,
+  "end": 200.84,
+  "text": "Is it: a) contraction theory,"
+ },
+ {
+  "start": 201.07,
+  "end": 205.05,
+  "text": "b) attachment theory, or c) superstition theory?"
+ },
+ {
+  "start": 205.06,
+  "end": 207.68,
+  "text": "I think it's b) attachment theory."
+ },
+ {
+  "start": 207.75,
+  "end": 210.6,
+  "text": "OK. Well, we will find out at the end of the programme."
+ },
+ {
+  "start": 211.23,
+  "end": 214.32,
+  "text": "What's going on in our brains when we fall in love?"
+ },
+ {
+  "start": 214.63,
+  "end": 217.17,
+  "text": "Well, scientists have scanned people's brains"
+ },
+ {
+  "start": 217.19,
+  "end": 220.48,
+  "text": "while they're looking at a photo of their romantic partner."
+ },
+ {
+  "start": 220.51,
+  "end": 223.48,
+  "text": "And they found that looking at someone you're in love"
+ },
+ {
+  "start": 223.5,
+  "end": 228.92,
+  "text": "with activates a part of the brain that also reminds us to eat and drink."
+ },
+ {
+  "start": 228.97,
+  "end": 233.42,
+  "text": "And do scientists know why being in love impacts our brain in this way?"
+ },
+ {
+  "start": 233.44,
+  "end": 235.3,
+  "text": "So, it's all about survival."
+ },
+ {
+  "start": 235.47,
+  "end": 237.78,
+  "text": "Our brains have evolved to be this way."
+ },
+ {
+  "start": 238.51,
+  "end": 241.78,
+  "text": "Dr Lucy Brown explains more to the BBC World Service."
+ },
+ {
+  "start": 242.53,
+  "end": 244.24,
+  "text": "This is a survival system."
+ },
+ {
+  "start": 244.33,
+  "end": 249.04,
+  "text": "Nature gave us these systems to be addicted to each other –"
+ },
+ {
+  "start": 249.35,
+  "end": 252.44,
+  "text": "for reproduction, for protection."
+ },
+ {
+  "start": 252.55,
+  "end": 256.14,
+  "text": "You're oriented completely toward the other person."
+ },
+ {
+  "start": 256.21,
+  "end": 258.39,
+  "text": "It's like hunger or thirst."
+ },
+ {
+  "start": 258.41,
+  "end": 263.04,
+  "text": "Lucy says our brains make us addicted to our romantic partners."
+ },
+ {
+  "start": 263.35,
+  "end": 266.1,
+  "text": "If you're addicted to something, you want more of it."
+ },
+ {
+  "start": 266.17,
+  "end": 269.82,
+  "text": "You can literally be addicted to things like drugs or alcohol,"
+ },
+ {
+  "start": 270.15,
+  "end": 273.94,
+  "text": "but we also use it metaphorically to talk about things we love."
+ },
+ {
+  "start": 274.07,
+  "end": 278.5,
+  "text": "She says that romantic partners are oriented to each other, which in British"
+ },
+ {
+  "start": 278.53,
+  "end": 283.16,
+  "text": "English we say orientated, and it means they are pointed towards each other."
+ },
+ {
+  "start": 283.41,
+  "end": 285.61,
+  "text": "They think of each other before other people."
+ },
+ {
+  "start": 285.63,
+  "end": 288.81,
+  "text": "Neil, is there anything else scientists have discovered"
+ },
+ {
+  "start": 288.83,
+  "end": 291.28,
+  "text": "from scanning the brains of people in love?"
+ },
+ {
+  "start": 291.85,
+  "end": 294.98,
+  "text": "Well, being in love doesn't just change the way we think."
+ },
+ {
+  "start": 295.11,
+  "end": 297.5,
+  "text": "It changes our whole identity."
+ },
+ {
+  "start": 298.25,
+  "end": 301.4,
+  "text": "A 2013 study showed us more about this."
+ },
+ {
+  "start": 301.85,
+  "end": 306.44,
+  "text": "People were shown statements about themselves – for example, Neil is kind –"
+ },
+ {
+  "start": 306.67,
+  "end": 310.87,
+  "text": "and the part of the brain we use to think about ourselves lit up."
+ },
+ {
+  "start": 310.89,
+  "end": 316.06,
+  "text": "When showing the same statements about their partner, the same part of the brain"
+ },
+ {
+  "start": 316.09,
+  "end": 321.1,
+  "text": "was active – not the part of the brain we generally use to think about others."
+ },
+ {
+  "start": 321.69,
+  "end": 324.05,
+  "text": "So, Neil, are all of these brain changes"
+ },
+ {
+  "start": 324.07,
+  "end": 326.92,
+  "text": "that come with being in love actually good for us?"
+ },
+ {
+  "start": 327.03,
+  "end": 331.27,
+  "text": "Well, studies suggest that good social connections help manage stress"
+ },
+ {
+  "start": 331.29,
+  "end": 333.24,
+  "text": "and support our immune system."
+ },
+ {
+  "start": 334.11,
+  "end": 337.28,
+  "text": "Professor Zoe Donaldson explained more to the BBC World Service."
+ },
+ {
+  "start": 337.73,
+  "end": 341.12,
+  "text": "Having really strong social bonds increases your likelihood"
+ },
+ {
+  "start": 341.15,
+  "end": 341.78,
+  "text": "that you'll survive"
+ },
+ {
+  "start": 341.81,
+  "end": 345.49,
+  "text": "from just about anything, whether that be cancer, depression, etc."
+ },
+ {
+  "start": 345.51,
+  "end": 349.75,
+  "text": "And it overall is the number one predictor of longevity."
+ },
+ {
+  "start": 349.77,
+  "end": 355.37,
+  "text": "So, if you are lonely and you don't have bonds, then your mortality risk goes up"
+ },
+ {
+  "start": 355.39,
+  "end": 358.15,
+  "text": "in a way that's equivalent to being obese or smoking."
+ },
+ {
+  "start": 358.17,
+  "end": 361.87,
+  "text": "So, having strong social bonds or close relationships"
+ },
+ {
+  "start": 361.89,
+  "end": 366.62,
+  "text": "with other people makes you more likely to survive disease, according to Zoe."
+ },
+ {
+  "start": 366.65,
+  "end": 371.36,
+  "text": "Yes, it's an important factor in our longevity, which means how long we live."
+ },
+ {
+  "start": 371.75,
+  "end": 376.25,
+  "text": "In fact, Zoe says, being lonely and not having good social bonds increases"
+ },
+ {
+  "start": 376.26,
+  "end": 381.76,
+  "text": "your mortality risk, your risk of dying, by as much as being obese or smoking."
+ },
+ {
+  "start": 382.09,
+  "end": 386.34,
+  "text": "OK. So, what happens when these bonds are broken, when we experience heartbreak?"
+ },
+ {
+  "start": 386.53,
+  "end": 390.16,
+  "text": "Well, scientists have been looking at this by asking people to look"
+ },
+ {
+  "start": 390.18,
+  "end": 394.62,
+  "text": "at photos of their exes, their former partners, and scanning their brains."
+ },
+ {
+  "start": 394.64,
+  "end": 398.69,
+  "text": "They found that heartbreak activates parts of the brain we use"
+ },
+ {
+  "start": 398.71,
+  "end": 400.82,
+  "text": "when we're in danger or in pain."
+ },
+ {
+  "start": 401.71,
+  "end": 403.82,
+  "text": "Professor Zoe Donaldson explains more."
+ },
+ {
+  "start": 404.11,
+  "end": 406.22,
+  "text": "It's literal pain in your brain."
+ },
+ {
+  "start": 406.27,
+  "end": 408.75,
+  "text": "So, if you look at the parts of the brain that light up,"
+ },
+ {
+  "start": 408.77,
+  "end": 412.4,
+  "text": "they overlap with the same brain regions that are activated"
+ },
+ {
+  "start": 412.42,
+  "end": 415.28,
+  "text": "when you feel visceral pain – when you feel actual,"
+ },
+ {
+  "start": 415.3,
+  "end": 418.24,
+  "text": "you know... like you get a burn, or you break a... you break a bone."
+ },
+ {
+  "start": 418.55,
+  "end": 419.06,
+  "text": "OK."
+ },
+ {
+  "start": 419.08,
+  "end": 423.04,
+  "text": "So, now it's time for the answer to the quiz question I asked you."
+ },
+ {
+  "start": 423.06,
+  "end": 428.16,
+  "text": "It was about a theory developed by psychologists in the 1950s, which says"
+ },
+ {
+  "start": 428.18,
+  "end": 430.07,
+  "text": "that children's early relationships"
+ },
+ {
+  "start": 430.09,
+  "end": 434.08,
+  "text": "with their parents impact their relationships as adults."
+ },
+ {
+  "start": 434.85,
+  "end": 436.12,
+  "text": "What's the name of the theory?"
+ },
+ {
+  "start": 436.67,
+  "end": 438.92,
+  "text": "I was quite confident about this, wasn't I, Neil?"
+ },
+ {
+  "start": 438.95,
+  "end": 440.48,
+  "text": "I said attachment theory."
+ },
+ {
+  "start": 440.77,
+  "end": 444.28,
+  "text": "Well, you had a reason to be confident because you are correct."
+ },
+ {
+  "start": 444.43,
+  "end": 444.84,
+  "text": "Yay!"
+ },
+ {
+  "start": 445.09,
+  "end": 445.6,
+  "text": "OK."
+ },
+ {
+  "start": 445.62,
+  "end": 450.0,
+  "text": "Let's recap the vocabulary we learnt in this programme, starting with heartbreak,"
+ },
+ {
+  "start": 450.02,
+  "end": 454.0,
+  "text": "which is the feeling you experience after you lose someone you love."
+ },
+ {
+  "start": 454.25,
+  "end": 456.24,
+  "text": "If you're addicted to someone or something,"
+ },
+ {
+  "start": 456.25,
+  "end": 458.28,
+  "text": "you want more of it all the time."
+ },
+ {
+  "start": 458.71,
+  "end": 462.71,
+  "text": "Oriented or orientated towards is used metaphorically"
+ },
+ {
+  "start": 462.73,
+  "end": 466.2,
+  "text": "to mean that someone or something is your main focus."
+ },
+ {
+  "start": 467.31,
+  "end": 470.27,
+  "text": "Social bonds are the close relationships we have with family,"
+ },
+ {
+  "start": 470.29,
+  "end": 472.08,
+  "text": "friends and romantic partners."
+ },
+ {
+  "start": 472.69,
+  "end": 474.73,
+  "text": "Longevity means how long you'll live."
+ },
+ {
+  "start": 474.75,
+  "end": 480.48,
+  "text": "And an ex is a past romantic partner that you are no longer in a relationship with."
+ },
+ {
+  "start": 480.71,
+  "end": 482.53,
+  "text": "Once again, our six minutes are up,"
+ },
+ {
+  "start": 482.55,
+  "end": 485.72,
+  "text": "but you can test what you've learned with the worksheet on our website."
+ },
+ {
+  "start": 485.79,
+  "end": 488.26,
+  "text": "Go to bbclearningenglish.com."
+ },
+ {
+  "start": 488.43,
+  "end": 490.18,
+  "text": "Thanks for joining us and goodbye."
+ },
+ {
+  "start": 490.45,
+  "end": 491.0,
+  "text": "Goodbye."
+ }
+]

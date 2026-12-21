@@ -1,0 +1,491 @@
+1
+00:02:04,750 --> 00:02:12,140
+Hello, this is 6 Minute English
+from BBC Learning English.
+
+2
+00:02:12,210 --> 00:02:12,760
+I'm Phil.
+
+3
+00:02:13,090 --> 00:02:14,100
+And I'm Pippa.
+
+4
+00:02:14,250 --> 00:02:18,200
+Here at 6 Minute English,
+we love discussing new tech.
+
+5
+00:02:18,350 --> 00:02:23,520
+One of the most controversial technologies
+of recent years is driverless cars,
+
+6
+00:02:23,930 --> 00:02:29,520
+also known as self-driving cars,
+autonomous cars or robotaxis.
+
+7
+00:02:29,540 --> 00:02:33,900
+Many people say they wouldn't feel
+safe in a car without a human driver,
+
+8
+00:02:33,970 --> 00:02:37,240
+but there are concerns
+from other road users too –
+
+9
+00:02:37,690 --> 00:02:39,960
+pedestrians, runners and cyclists.
+
+10
+00:02:40,310 --> 00:02:42,780
+How will driverless
+cars interact with them?
+
+11
+00:02:43,170 --> 00:02:45,510
+It's a problem Professor Stephen Brewster,
+
+12
+00:02:45,530 --> 00:02:48,380
+from Glasgow University,
+has been working on.
+
+13
+00:02:48,690 --> 00:02:52,360
+He explained more to BBC World
+Service programme Tech Life.
+
+14
+00:02:52,670 --> 00:02:55,630
+If you're outside a vehicle right now,
+you can see the driver inside the vehicle,
+
+15
+00:02:55,650 --> 00:02:58,550
+you can wave to them, they can see you,
+you can make eye contact.
+
+16
+00:02:58,570 --> 00:03:00,680
+But when you come
+to an autonomous vehicle,
+
+17
+00:03:00,850 --> 00:03:02,920
+there's no person in the driving seat,
+
+18
+00:03:03,130 --> 00:03:06,890
+so how do you negotiate
+whether they're going to go,
+
+19
+00:03:06,910 --> 00:03:08,420
+whether they're going to let you go?
+
+20
+00:03:08,530 --> 00:03:11,080
+On my walk to work, I
+need to cross the road.
+
+21
+00:03:11,450 --> 00:03:14,140
+Usually, a driver makes
+eye contact with me.
+
+22
+00:03:14,160 --> 00:03:17,580
+They look directly into my eyes
+and then wave me across.
+
+23
+00:03:18,190 --> 00:03:22,340
+To wave means to raise your hand
+and move it from side to side.
+
+24
+00:03:22,630 --> 00:03:27,080
+It's a gesture for saying hello, or a way
+of telling a person to do something.
+
+25
+00:03:27,650 --> 00:03:30,680
+Luckily, Phil, you usually
+arrive safely at work
+
+26
+00:03:30,700 --> 00:03:34,260
+and as yet there are no
+driverless cars in London.
+
+27
+00:03:34,790 --> 00:03:40,060
+But, Phil, how would you feel about
+crossing that road in front of a robotaxi?
+
+28
+00:03:40,090 --> 00:03:41,920
+Well, maybe a little bit nervous.
+
+29
+00:03:41,970 --> 00:03:44,620
+I might wait for it to go
+and go behind it or something.
+
+30
+00:03:44,640 --> 00:03:46,670
+Mmm... yeah, I get that.
+
+31
+00:03:46,690 --> 00:03:50,240
+I think maybe as we get
+more used to these technologies,
+
+32
+00:03:50,260 --> 00:03:54,220
+we'll get more used to how to deal
+with them and when to cross.
+
+33
+00:03:54,830 --> 00:03:56,020
+But in this episode,
+
+34
+00:03:56,040 --> 00:04:00,520
+we investigate the tech helping
+driverless cars communicate on the roads.
+
+35
+00:04:00,890 --> 00:04:03,270
+We'll learn some useful
+new words and phrases,
+
+36
+00:04:03,280 --> 00:04:07,390
+and as usual you'll find all
+the vocabulary on our website,
+
+37
+00:04:07,410 --> 00:04:09,810
+bbclearningenglish.com.
+
+38
+00:04:09,830 --> 00:04:13,120
+But first, I have a question
+for you, Pippa.
+
+39
+00:04:13,150 --> 00:04:17,380
+As you mentioned, we don't
+have self-driving cars here in London yet.
+
+40
+00:04:18,110 --> 00:04:23,780
+So, which was the first city to have fully
+driverless robotaxis on the streets?
+
+41
+00:04:24,390 --> 00:04:29,560
+Was it: a) Philadelphia,
+b) Phoenix, or c) San Francisco?
+
+42
+00:04:30,030 --> 00:04:36,160
+I'm going to say b) Phoenix because I
+think it's quite a car-friendly city.
+
+43
+00:04:36,450 --> 00:04:40,530
+OK. Well, we will find out the answer,
+but at the end of the programme.
+
+44
+00:04:40,550 --> 00:04:45,320
+Because accidents are often caused
+by not seeing the oncoming danger,
+
+45
+00:04:45,870 --> 00:04:49,360
+Professor Brewster wants to make
+driverless cars more visible.
+
+46
+00:04:49,770 --> 00:04:54,600
+He discussed his work with BBC Tech
+Life's presenter Chris Vallance.
+
+47
+00:04:54,830 --> 00:04:59,440
+What kind of signals worked
+in terms of alerting pedestrians
+
+48
+00:04:59,470 --> 00:05:03,560
+and runners and cyclists
+to the intentions of the vehicle?
+
+49
+00:05:03,770 --> 00:05:04,740
+We tested two things.
+
+50
+00:05:04,760 --> 00:05:08,430
+We tested animations and fixed,
+coloured light rings.
+
+51
+00:05:08,450 --> 00:05:11,040
+The animations – they work
+well for pedestrians,
+
+52
+00:05:11,210 --> 00:05:13,320
+but when it came to runners and cyclists,
+
+53
+00:05:13,630 --> 00:05:15,560
+they have much less time
+to make their decisions,
+
+54
+00:05:15,580 --> 00:05:19,020
+so if you do a quick glance at a vehicle,
+you don't really see the animation.
+
+55
+00:05:19,630 --> 00:05:23,180
+It's important to alert
+people to driverless cars.
+
+56
+00:05:23,570 --> 00:05:27,580
+To alert somebody means to warn
+them about a potential danger.
+
+57
+00:05:27,810 --> 00:05:31,740
+Some cars do this with animations –
+displays of moving images.
+
+58
+00:05:32,050 --> 00:05:35,710
+For example, a green man walking
+to signal it's safe to cross.
+
+59
+00:05:35,730 --> 00:05:41,330
+Animations alert pedestrians but are
+not suitable for runners and cyclists,
+
+60
+00:05:41,350 --> 00:05:43,180
+who are travelling too fast to react.
+
+61
+00:05:43,710 --> 00:05:45,780
+They only have time for a glance.
+
+62
+00:05:46,150 --> 00:05:49,020
+A glance at something means a quick look.
+
+63
+00:05:49,510 --> 00:05:52,940
+So, instead Stephen's team
+used coloured light rings,
+
+64
+00:05:52,970 --> 00:05:56,340
+similar to traffic lights,
+to warn cyclists and runners.
+
+65
+00:05:56,930 --> 00:05:58,760
+Culture is another problem.
+
+66
+00:05:59,110 --> 00:06:01,280
+The meaning of body language can change.
+
+67
+00:06:01,310 --> 00:06:05,940
+For example, hand waving can mean
+'please proceed' in one culture,
+
+68
+00:06:06,010 --> 00:06:07,760
+but 'thank you' in another.
+
+69
+00:06:08,070 --> 00:06:11,930
+Ammar Al-Taie is a researcher
+at the Advanced Institute of Science
+
+70
+00:06:11,950 --> 00:06:13,740
+and Technology in South Korea.
+
+71
+00:06:13,930 --> 00:06:17,710
+Here, Ammar tells BBC
+World Service's Tech Life
+
+72
+00:06:17,730 --> 00:06:22,720
+why Korean culture is especially
+suited to self-driving cars.
+
+73
+00:06:22,870 --> 00:06:25,560
+In South Korea, for example,
+jaywalking is illegal,
+
+74
+00:06:25,650 --> 00:06:28,380
+whereas in the UK, you know,
+we tend to jaywalk a lot.
+
+75
+00:06:28,400 --> 00:06:31,380
+Jaywalking is an American English word.
+
+76
+00:06:31,650 --> 00:06:33,780
+It means crossing the road at a place
+
+77
+00:06:33,800 --> 00:06:36,900
+where crossing is not allowed
+or without taking care.
+
+78
+00:06:37,130 --> 00:06:40,560
+Unlike Britain, jaywalking
+is rare in South Korea,
+
+79
+00:06:40,710 --> 00:06:43,420
+making the country safer
+for autonomous cars.
+
+80
+00:06:43,730 --> 00:06:48,570
+We've heard a lot about making
+driverless cars safer, and with plans
+
+81
+00:06:48,590 --> 00:06:50,960
+to introduce them
+to London later this year,
+
+82
+00:06:51,350 --> 00:06:54,140
+we'll soon see how safe they really are.
+
+83
+00:06:54,250 --> 00:06:57,570
+Now, isn't it time to reveal
+the answer to your question, Phil?
+
+84
+00:06:57,590 --> 00:07:02,470
+I asked you which city was the first
+to have self-driving cars on the road,
+
+85
+00:07:02,490 --> 00:07:07,060
+and you said it was Phoenix...
+and that is the correct answer.
+
+86
+00:07:07,450 --> 00:07:08,420
+Phoenix, Arizona,
+
+87
+00:07:08,440 --> 00:07:12,610
+was the first city in the world
+to have self-driving cars operating
+
+88
+00:07:12,620 --> 00:07:16,780
+on public roads without a human
+safety driver, and that was in 2017.
+
+89
+00:07:17,210 --> 00:07:19,400
+Let's recap the vocabulary we've learned,
+
+90
+00:07:19,510 --> 00:07:24,300
+starting with eye contact –
+looking directly into someone's eyes.
+
+91
+00:07:24,320 --> 00:07:27,620
+To wave at someone is a way of saying hi,
+
+92
+00:07:27,640 --> 00:07:30,780
+by raising your hand and waving
+it from side to side.
+
+93
+00:07:30,890 --> 00:07:34,260
+If you alert someone,
+you warn them of potential danger.
+
+94
+00:07:34,470 --> 00:07:38,140
+An animation is a display
+made up of moving images.
+
+95
+00:07:38,370 --> 00:07:41,240
+A glance is a quick,
+brief look at something.
+
+96
+00:07:41,590 --> 00:07:46,400
+And finally, the American English term
+jaywalking means crossing the road
+
+97
+00:07:46,420 --> 00:07:47,760
+where you're not supposed to.
+
+98
+00:07:48,010 --> 00:07:50,100
+Once again, our six minutes are up.
+
+99
+00:07:50,170 --> 00:07:52,740
+If you'd like to hear
+more programmes about technology,
+
+100
+00:07:52,930 --> 00:07:57,060
+you'll find plenty on our tech
+topic page, all on our website.
+
+101
+00:07:57,130 --> 00:08:00,860
+And there you'll also find a quiz
+and worksheet for this episode.
+
+102
+00:08:01,390 --> 00:08:03,520
+Visit bbclearningenglish.com.
+
+103
+00:08:03,910 --> 00:08:06,440
+We'll see you again soon,
+but for now it's goodbye.
+
+104
+00:08:06,810 --> 00:08:07,500
+Goodbye!
+

@@ -1,0 +1,513 @@
+1
+00:02:04,690 --> 00:02:11,220
+Hello, this is 6 Minute English
+from BBC Learning English.
+
+2
+00:02:11,310 --> 00:02:12,060
+I'm Georgie.
+
+3
+00:02:12,080 --> 00:02:12,800
+And I'm Neil.
+
+4
+00:02:13,050 --> 00:02:16,790
+Neil, I'm not a huge fan of football,
+but I know you are.
+
+5
+00:02:16,810 --> 00:02:18,290
+So, why do you love it so much?
+
+6
+00:02:18,310 --> 00:02:19,800
+Oh, where can I start?
+
+7
+00:02:19,850 --> 00:02:22,790
+I think it's
+the combination of the passion
+
+8
+00:02:22,800 --> 00:02:28,440
+and also the skill
+and athleticism of the players.
+
+9
+00:02:29,590 --> 00:02:31,920
+They call it 'the beautiful
+game' for a reason.
+
+10
+00:02:32,910 --> 00:02:35,840
+Now, football players
+are faster than ever before,
+
+11
+00:02:35,860 --> 00:02:39,180
+but the game is also about
+making very quick decisions.
+
+12
+00:02:39,390 --> 00:02:41,300
+Yes. To be the best of the best,
+
+13
+00:02:41,320 --> 00:02:45,460
+some football clubs have started
+looking beyond the body, to the brain.
+
+14
+00:02:46,070 --> 00:02:50,300
+Here's Tom Cooke, Academy Psychologist
+for Nottingham Forest Football Club,
+
+15
+00:02:50,490 --> 00:02:52,410
+talking to the BBC World Service.
+
+16
+00:02:52,430 --> 00:02:56,770
+We're watching these athletes
+make decisions in split instincts,
+
+17
+00:02:56,790 --> 00:02:59,340
+under the highest pressures
+and the highest intensities.
+
+18
+00:02:59,650 --> 00:03:01,240
+It made a lot of sense to go, well,
+
+19
+00:03:01,260 --> 00:03:04,610
+neurologically or cognitively,
+there's something going on.
+
+20
+00:03:04,620 --> 00:03:06,520
+There's something going on in the brain
+
+21
+00:03:06,540 --> 00:03:08,680
+when the athletes
+are making quick decisions.
+
+22
+00:03:09,210 --> 00:03:13,460
+If there's something going on, something
+unknown and interesting is happening.
+
+23
+00:03:13,990 --> 00:03:17,180
+So, what's happening inside
+the brains of football players?
+
+24
+00:03:17,510 --> 00:03:20,290
+And could brain training
+help win more games?
+
+25
+00:03:20,310 --> 00:03:23,180
+That's what we'll be hearing
+about in this programme.
+
+26
+00:03:23,510 --> 00:03:27,820
+And don't forget to find a free
+transcript at bbclearningenglish.com.
+
+27
+00:03:27,850 --> 00:03:29,440
+But first, Neil.
+
+28
+00:03:29,450 --> 00:03:30,980
+I have a quiz question for you.
+
+29
+00:03:31,110 --> 00:03:33,700
+As we've heard, football
+players have to make decisions
+
+30
+00:03:33,720 --> 00:03:35,460
+in high-pressure situations,
+
+31
+00:03:35,480 --> 00:03:40,240
+and their performance may be influenced by
+their emotional state and fear response.
+
+32
+00:03:40,690 --> 00:03:42,920
+But which part of the brain is best known
+
+33
+00:03:42,940 --> 00:03:47,160
+for its role in processing fear
+and detecting threats? Is it:
+
+34
+00:03:52,390 --> 00:03:53,660
+Well, I don't know,
+
+35
+00:03:53,730 --> 00:03:57,720
+but I'm going to guess b) the amygdala
+because I like the sound of the word.
+
+36
+00:03:57,770 --> 00:04:01,240
+OK, well I'll reveal the answer
+later in the programme.
+
+37
+00:04:01,910 --> 00:04:05,010
+In 2014, a group of Japanesescientists
+studied
+
+38
+00:04:05,030 --> 00:04:07,620
+the brain of Brazilian
+football star Neymar.
+
+39
+00:04:07,990 --> 00:04:11,990
+They found that his brain was a lot
+less active than the brains of his peers
+
+40
+00:04:12,010 --> 00:04:14,110
+when he rotated his right ankle.
+
+41
+00:04:14,130 --> 00:04:16,720
+Here's Holly Bridge,
+Professor of Neuroscience
+
+42
+00:04:16,750 --> 00:04:22,040
+at the University of Oxford talking about
+this research to the BBC World Service.
+
+43
+00:04:22,310 --> 00:04:25,990
+That reduction in activity
+in Neymar's cortex reflects
+
+44
+00:04:26,010 --> 00:04:29,040
+that he has absolute
+expertise in moving his feet.
+
+45
+00:04:29,250 --> 00:04:32,580
+And it's essentially done with very,
+very little conscious effort.
+
+46
+00:04:33,090 --> 00:04:37,420
+Holly said Neymar has absolute
+expertise in moving his feet.
+
+47
+00:04:38,190 --> 00:04:41,930
+Expertise means a high level of skill
+or knowledge gained with experience.
+
+48
+00:04:41,950 --> 00:04:46,440
+Neymar's expertise is shown
+without much conscious effort.
+
+49
+00:04:46,930 --> 00:04:50,420
+Conscious describes something done
+with awareness, not by accident.
+
+50
+00:04:50,970 --> 00:04:54,260
+So, if Neymar kicks the ball
+without much conscious effort,
+
+51
+00:04:54,290 --> 00:04:56,420
+he plays without thinking too much.
+
+52
+00:04:56,930 --> 00:05:00,490
+Decades after this research, football
+clubs are becoming more interested
+
+53
+00:05:00,510 --> 00:05:05,400
+in brain data technology, even exploring
+whether a player's brain can be trained.
+
+54
+00:05:05,690 --> 00:05:09,970
+Here's Tom Cooke, Academy Psychologist
+for Nottingham Forest Football Club.
+
+55
+00:05:09,990 --> 00:05:12,940
+What we're doing is trying
+to design sessions
+
+56
+00:05:12,970 --> 00:05:16,430
+but with cognition or neuroscience
+at the centre of it.
+
+57
+00:05:16,450 --> 00:05:20,310
+So it could be something like they're
+not great at storing lots of information,
+
+58
+00:05:20,330 --> 00:05:24,100
+so we're trying to overwhelm them,
+in a safe environment like training,
+
+59
+00:05:24,450 --> 00:05:26,690
+that's where the development
+and improvement can happen
+
+60
+00:05:26,710 --> 00:05:30,140
+to hopefully affect when they go
+out into games or cup competitions.
+
+61
+00:05:31,170 --> 00:05:33,960
+Training can help players deal
+with the pressures of the game.
+
+62
+00:05:39,310 --> 00:05:41,800
+Here's Holly Bridge again, talking about
+how emotions can affect a player's game.
+
+63
+00:05:41,820 --> 00:05:44,050
+A lot of performance is also
+driven by your emotional state.
+
+64
+00:05:44,070 --> 00:05:47,380
+And that is something
+you can learn to control.
+
+65
+00:05:48,030 --> 00:05:51,880
+How well a player performs
+is driven by their emotional state.
+
+66
+00:05:52,030 --> 00:05:56,020
+Here, driven by means influenced
+by or pushed forward by.
+
+67
+00:05:56,690 --> 00:06:00,800
+Holly says that too many emotions
+can lead to a lack of precision and focus.
+
+68
+00:06:01,290 --> 00:06:04,380
+In a football match,
+high-pressure scenarios like penalties,
+
+69
+00:06:04,450 --> 00:06:08,260
+corners and free kicks offer
+rare moments of stillness.
+
+70
+00:06:08,730 --> 00:06:12,750
+Here's Niklas Häusler,
+founder and CEO of Neuro 11,
+
+71
+00:06:12,770 --> 00:06:14,600
+talking to the BBC World Service.
+
+72
+00:06:14,970 --> 00:06:18,450
+He measures player's brainwaves
+before these important kicks
+
+73
+00:06:18,470 --> 00:06:20,720
+and teaches them how to stay relaxed.
+
+74
+00:06:21,650 --> 00:06:23,440
+If you don't focus right in those moments,
+
+75
+00:06:23,550 --> 00:06:25,400
+and let's say mentally
+you're all over the place,
+
+76
+00:06:25,710 --> 00:06:26,880
+then it becomes more difficult
+
+77
+00:06:26,900 --> 00:06:29,450
+to, to have an accurate corner
+and to try to win the game.
+
+78
+00:06:29,470 --> 00:06:30,580
+And when we talk about margins,
+
+79
+00:06:30,730 --> 00:06:32,780
+those are the little margins
+that can make all the difference.
+
+80
+00:06:33,230 --> 00:06:35,750
+If you're mentally all over the place,
+
+81
+00:06:35,760 --> 00:06:38,140
+it's more difficult to kick
+the ball accurately.
+
+82
+00:06:38,670 --> 00:06:42,660
+When we describe something as 'all over
+the place' we mean that it's chaotic,
+
+83
+00:06:42,910 --> 00:06:44,600
+disorganised or confused.
+
+84
+00:06:45,050 --> 00:06:48,980
+Niklas said that small margins
+can make all the difference to a game.
+
+85
+00:06:49,150 --> 00:06:49,600
+Yes.
+
+86
+00:06:49,770 --> 00:06:51,980
+A margin is a measure of difference.
+
+87
+00:06:52,270 --> 00:06:54,230
+Here, we're talking about small details
+
+88
+00:06:54,250 --> 00:06:57,580
+that can affect a player's
+performance or outcome of a match.
+
+89
+00:06:57,730 --> 00:07:00,440
+Now, speaking of how emotions
+can affect performance,
+
+90
+00:07:00,670 --> 00:07:04,140
+I think it's time for the answer
+to your quiz question Georgie.
+
+91
+00:07:04,390 --> 00:07:07,230
+Yes. I asked you which part
+of the brain is best known
+
+92
+00:07:07,250 --> 00:07:09,120
+for its role in processing fear.
+
+93
+00:07:09,310 --> 00:07:11,860
+And I guessed b) the amygdala.
+
+94
+00:07:12,430 --> 00:07:15,120
+Which was the correct answer! Well done.
+
+95
+00:07:15,430 --> 00:07:19,400
+The amygdala is associated
+with our processing of fear and anxiety.
+
+96
+00:07:19,790 --> 00:07:21,720
+OK, time for a vocabulary recap.
+
+97
+00:07:22,310 --> 00:07:26,560
+If there is something going on, something
+interesting or important is happening.
+
+98
+00:07:27,490 --> 00:07:31,760
+Expertise is specialised knowledge or
+skill gained through study or experience.
+
+99
+00:07:31,780 --> 00:07:35,240
+Conscious means involving
+active thought or attention.
+
+100
+00:07:35,590 --> 00:07:37,500
+If something is driven by something,
+
+101
+00:07:37,510 --> 00:07:40,460
+it is influenced
+by it and pushed forward by it.
+
+102
+00:07:40,850 --> 00:07:43,900
+All over the place describes
+a situation or mental state
+
+103
+00:07:43,920 --> 00:07:46,480
+which is disorganised,
+chaotic or confused.
+
+104
+00:07:46,810 --> 00:07:49,540
+And finally, a margin
+is a measure of difference,
+
+105
+00:07:49,730 --> 00:07:52,320
+small details of which can affect
+an outcome.
+
+106
+00:07:52,630 --> 00:07:56,700
+Once again, our six minutes are up, but
+remember you can find a free transcript,
+
+107
+00:07:56,730 --> 00:08:00,760
+worksheet and quiz, on our website
+at bbclearningenglish.com.
+
+108
+00:08:00,780 --> 00:08:01,690
+Goodbye for now.
+
+109
+00:08:01,710 --> 00:08:02,030
+Goodbye!
+

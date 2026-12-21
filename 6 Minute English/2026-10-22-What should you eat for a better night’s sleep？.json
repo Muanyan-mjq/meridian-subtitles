@@ -1,0 +1,552 @@
+[
+ {
+  "start": 120.0,
+  "end": 120.64,
+  "text": "Hi Georgie."
+ },
+ {
+  "start": 120.69,
+  "end": 121.5,
+  "text": "Hi Phil."
+ },
+ {
+  "start": 121.99,
+  "end": 125.04,
+  "text": "Now, Phil, do you ever struggle to get a good night's sleep?"
+ },
+ {
+  "start": 125.47,
+  "end": 126.64,
+  "text": "You know, I do sometimes."
+ },
+ {
+  "start": 126.85,
+  "end": 131.38,
+  "text": "If I've been thinking about something a lot, or even worse,"
+ },
+ {
+  "start": 131.39,
+  "end": 133.06,
+  "text": "if I've had a cup of coffee later"
+ },
+ {
+  "start": 133.08,
+  "end": 136.22,
+  "text": "than I should, sometimes I can lie there for hours."
+ },
+ {
+  "start": 136.89,
+  "end": 141.01,
+  "text": "Yes. Well, many of us will be familiar with that feeling of lying in bed,"
+ },
+ {
+  "start": 141.03,
+  "end": 144.74,
+  "text": "feeling really tired, but just not being able to go to sleep,"
+ },
+ {
+  "start": 145.13,
+  "end": 149.58,
+  "text": "but what causes us to struggle to sleep and is there anything we can do about it?"
+ },
+ {
+  "start": 149.6,
+  "end": 152.41,
+  "text": "Well, researchers have for a while been interested"
+ },
+ {
+  "start": 152.43,
+  "end": 155.68,
+  "text": "in the link between what we eat and how we sleep."
+ },
+ {
+  "start": 156.11,
+  "end": 159.49,
+  "text": "Today on 6 Minute English, we'll be talking about this and asking,"
+ },
+ {
+  "start": 159.51,
+  "end": 162.3,
+  "text": "\"What should you eat for a better night's sleep?\""
+ },
+ {
+  "start": 165.35,
+  "end": 168.28,
+  "text": "OK. Phil, let's start with a quiz question."
+ },
+ {
+  "start": 168.63,
+  "end": 173.6,
+  "text": "So, adults need between 7–9 hours sleep a night to stay healthy, according"
+ },
+ {
+  "start": 173.62,
+  "end": 178.77,
+  "text": "to experts, but what percentage of people in the UK say they get less than this?"
+ },
+ {
+  "start": 178.79,
+  "end": 184.52,
+  "text": "Is it: a) 15%, b) 25%, or c) 35%?"
+ },
+ {
+  "start": 185.15,
+  "end": 185.6,
+  "text": "OK."
+ },
+ {
+  "start": 185.63,
+  "end": 192.02,
+  "text": "I think people find sleeping hard, so I think it's going to be c) 35%."
+ },
+ {
+  "start": 192.04,
+  "end": 195.06,
+  "text": "OK. Well, we'll find out the answer later in the programme."
+ },
+ {
+  "start": 195.33,
+  "end": 197.78,
+  "text": "Georgie, you've been looking at the research on this."
+ },
+ {
+  "start": 198.45,
+  "end": 202.44,
+  "text": "Do scientists think that what we eat affects how we sleep?"
+ },
+ {
+  "start": 202.59,
+  "end": 203.72,
+  "text": "Yes, they do."
+ },
+ {
+  "start": 203.87,
+  "end": 205.84,
+  "text": "Scientists have done some long-term studies."
+ },
+ {
+  "start": 205.86,
+  "end": 209.7,
+  "text": "So, looking at large groups of people over a long period of time,"
+ },
+ {
+  "start": 209.72,
+  "end": 214.67,
+  "text": "and they found that a healthier diet is associated with better quality sleep."
+ },
+ {
+  "start": 214.69,
+  "end": 218.83,
+  "text": "They've also done some smaller studies looking in more detail at exactly"
+ },
+ {
+  "start": 218.84,
+  "end": 222.7,
+  "text": "what people are eating and then studying how they sleep in a laboratory."
+ },
+ {
+  "start": 222.72,
+  "end": 225.3,
+  "text": "OK. And in these studies,"
+ },
+ {
+  "start": 225.32,
+  "end": 230.51,
+  "text": "have they found that particular foods are better for our sleep than others?"
+ },
+ {
+  "start": 230.53,
+  "end": 235.18,
+  "text": "Well, it's less about particular foods and more about particular nutrients."
+ },
+ {
+  "start": 235.2,
+  "end": 240.12,
+  "text": "So, nutrients means important things your body needs to survive and be healthy."
+ },
+ {
+  "start": 240.39,
+  "end": 242.4,
+  "text": "For example, protein is a nutrient."
+ },
+ {
+  "start": 242.71,
+  "end": 246.45,
+  "text": "BBC World Service programme The Food Chain has been speaking to researcher"
+ },
+ {
+  "start": 246.47,
+  "end": 251.4,
+  "text": "Professor Marie-Pierre St-Onge about which nutrients are important for sleep."
+ },
+ {
+  "start": 251.95,
+  "end": 257.15,
+  "text": "So, diets that look more like a Mediterranean pattern – higher in fruits"
+ },
+ {
+  "start": 257.17,
+  "end": 263.27,
+  "text": "and vegetables, whole grains, lower in animal-based foods, lower in sugar."
+ },
+ {
+  "start": 263.29,
+  "end": 269.44,
+  "text": "But then from our own research, where we evaluate food intakes in the lab,"
+ },
+ {
+  "start": 269.47,
+  "end": 272.31,
+  "text": "we see different... similar patterns, really."
+ },
+ {
+  "start": 272.33,
+  "end": 276.78,
+  "text": "But when we talk about nutrients, diets that are higher in fibre,"
+ },
+ {
+  "start": 276.81,
+  "end": 279.43,
+  "text": "which we find in fruits and vegetables and whole grains,"
+ },
+ {
+  "start": 279.45,
+  "end": 284.5,
+  "text": "and lower in saturated fats, which we find in more plant-based types of foods,"
+ },
+ {
+  "start": 284.53,
+  "end": 287.48,
+  "text": "are associated with more deep sleep at night."
+ },
+ {
+  "start": 288.05,
+  "end": 292.7,
+  "text": "Marie-Pierre says that Mediterranean-style diets are associated with good sleep."
+ },
+ {
+  "start": 293.03,
+  "end": 295.69,
+  "text": "A Mediterranean diet includes lots of vegetables"
+ },
+ {
+  "start": 295.71,
+  "end": 298.92,
+  "text": "and less animal-based foods such as meat and dairy."
+ },
+ {
+  "start": 299.43,
+  "end": 304.16,
+  "text": "Yes, and Marie-Pierre's own research shows that some nutrients, such as fibre,"
+ },
+ {
+  "start": 304.19,
+  "end": 309.52,
+  "text": "are important for sleep and others, such as saturated fats, are less important."
+ },
+ {
+  "start": 310.23,
+  "end": 313.31,
+  "text": "Saturated fat is a type of fat mainly found in meat"
+ },
+ {
+  "start": 313.33,
+  "end": 316.0,
+  "text": "and dairy that's thought to be bad for your health."
+ },
+ {
+  "start": 316.35,
+  "end": 320.27,
+  "text": "Right. And according to Marie-Pierre, eating less saturated fat"
+ },
+ {
+  "start": 320.29,
+  "end": 325.22,
+  "text": "and more nutrients like fibre is associated with more deep sleep at night."
+ },
+ {
+  "start": 325.57,
+  "end": 330.04,
+  "text": "A deep sleep is when you are more fully asleep and your body is able to rest."
+ },
+ {
+  "start": 331.05,
+  "end": 333.53,
+  "text": "So, Georgie, it sounds like thinking"
+ },
+ {
+  "start": 333.55,
+  "end": 337.53,
+  "text": "about our diets is important if we want to improve our sleep."
+ },
+ {
+  "start": 337.55,
+  "end": 341.87,
+  "text": "And now I've heard that certain foods have a lot of nutrients"
+ },
+ {
+  "start": 341.89,
+  "end": 343.48,
+  "text": "that can be helpful for sleep."
+ },
+ {
+  "start": 343.5,
+  "end": 344.1,
+  "text": "Is that true?"
+ },
+ {
+  "start": 344.47,
+  "end": 349.18,
+  "text": "Well, there is some limited research on specific foods and their impact on sleep."
+ },
+ {
+  "start": 349.45,
+  "end": 350.16,
+  "text": "So, for example,"
+ },
+ {
+  "start": 350.27,
+  "end": 354.22,
+  "text": "scientists have been studying kiwi fruits and also tart cherry juice."
+ },
+ {
+  "start": 354.75,
+  "end": 358.3,
+  "text": "And you may also see adverts for supplements that claim to improve sleep."
+ },
+ {
+  "start": 358.65,
+  "end": 360.15,
+  "text": "Supplements are tablets you take,"
+ },
+ {
+  "start": 360.17,
+  "end": 364.62,
+  "text": "which contain particular nutrients that you might not get in your everyday diet."
+ },
+ {
+  "start": 364.97,
+  "end": 367.78,
+  "text": "But experts say that focusing on our whole diet,"
+ },
+ {
+  "start": 367.81,
+  "end": 370.43,
+  "text": "rather than one particular fruit or supplement,"
+ },
+ {
+  "start": 370.45,
+  "end": 372.55,
+  "text": "is going to be the most effective."
+ },
+ {
+  "start": 372.57,
+  "end": 375.16,
+  "text": "Here's sleep doctor Allie Hare explaining"
+ },
+ {
+  "start": 375.19,
+  "end": 378.12,
+  "text": "more to BBC World Service programme The Food Chain."
+ },
+ {
+  "start": 378.71,
+  "end": 383.5,
+  "text": "I think people are looking for the one supplement often or the... you know,"
+ },
+ {
+  "start": 383.51,
+  "end": 385.96,
+  "text": "we're fed a lot of these things, aren't we, on social media?"
+ },
+ {
+  "start": 386.05,
+  "end": 392.1,
+  "text": "This magical powder or this magical tablet that you can take that will, you know,"
+ },
+ {
+  "start": 392.57,
+  "end": 395.1,
+  "text": "help you sleep better immediately from tonight."
+ },
+ {
+  "start": 395.12,
+  "end": 397.97,
+  "text": "And of course, you know, Marie-Pierre and I know"
+ },
+ {
+  "start": 397.99,
+  "end": 400.68,
+  "text": "that there is no such magic bullet, unfortunately."
+ },
+ {
+  "start": 400.99,
+  "end": 403.61,
+  "text": "And if there was, I'm sure, you know,"
+ },
+ {
+  "start": 403.62,
+  "end": 406.26,
+  "text": "we would be... we would be doing very well for ourselves."
+ },
+ {
+  "start": 407.51,
+  "end": 411.6,
+  "text": "Allie says people are looking for a supplement that can help them sleep."
+ },
+ {
+  "start": 411.99,
+  "end": 412.44,
+  "text": "Yes."
+ },
+ {
+  "start": 412.59,
+  "end": 417.1,
+  "text": "She says we are fed information on social media about magical tablets."
+ },
+ {
+  "start": 417.43,
+  "end": 421.6,
+  "text": "If you are fed information, you are given lots of it in a continuous way."
+ },
+ {
+  "start": 421.85,
+  "end": 427.54,
+  "text": "But Allie argues that experts know there's no magic bullet to help you sleep,"
+ },
+ {
+  "start": 427.56,
+  "end": 431.33,
+  "text": "and a magic bullet refers to a simple and effective solution"
+ },
+ {
+  "start": 431.35,
+  "end": 434.82,
+  "text": "to a problem that's usually one that doesn't exist."
+ },
+ {
+  "start": 435.19,
+  "end": 435.56,
+  "text": "OK."
+ },
+ {
+  "start": 435.57,
+  "end": 440.36,
+  "text": "Well, now I think it's time to find out the answer to your quiz question, Georgie."
+ },
+ {
+  "start": 440.55,
+  "end": 441.01,
+  "text": "Yes."
+ },
+ {
+  "start": 441.03,
+  "end": 443.97,
+  "text": "I asked you what percentage of UK adults say"
+ },
+ {
+  "start": 443.99,
+  "end": 446.4,
+  "text": "they get less than seven hours sleep a night."
+ },
+ {
+  "start": 446.49,
+  "end": 450.42,
+  "text": "And I said I thought it was c) 35%."
+ },
+ {
+  "start": 450.44,
+  "end": 452.06,
+  "text": "You are correct, Phil."
+ },
+ {
+  "start": 452.19,
+  "end": 456.85,
+  "text": "Yes, 35% of adults say they get six hours or less sleep a night,"
+ },
+ {
+  "start": 456.87,
+  "end": 458.8,
+  "text": "according to a study by YouGov."
+ },
+ {
+  "start": 459.15,
+  "end": 459.59,
+  "text": "OK."
+ },
+ {
+  "start": 459.61,
+  "end": 463.98,
+  "text": "Let's recap the vocabulary we learned in this programme, starting with nutrients,"
+ },
+ {
+  "start": 464.17,
+  "end": 467.92,
+  "text": "which are important things your body needs to survive and be healthy."
+ },
+ {
+  "start": 468.63,
+  "end": 471.66,
+  "text": "Saturated fats are fats mainly found in meat"
+ },
+ {
+  "start": 471.68,
+  "end": 475.02,
+  "text": "and dairy products that are thought to be bad for our health."
+ },
+ {
+  "start": 475.53,
+  "end": 479.2,
+  "text": "A deep sleep is when your body is fully asleep and able to rest."
+ },
+ {
+  "start": 479.95,
+  "end": 481.97,
+  "text": "Supplements are tablets or other things"
+ },
+ {
+  "start": 481.99,
+  "end": 486.14,
+  "text": "which contain particular nutrients you might not get in your everyday diet."
+ },
+ {
+  "start": 486.16,
+  "end": 490.26,
+  "text": "To feed information means to give lots of it in a continuous way."
+ },
+ {
+  "start": 490.49,
+  "end": 493.86,
+  "text": "And a magic bullet is a simple and effective solution,"
+ },
+ {
+  "start": 494.07,
+  "end": 496.42,
+  "text": "and it's often one that doesn't exist."
+ },
+ {
+  "start": 496.95,
+  "end": 498.59,
+  "text": "Once again, our six minutes are up,"
+ },
+ {
+  "start": 498.61,
+  "end": 502.52,
+  "text": "but don't forget you can test what you've learned with the worksheet on our website."
+ },
+ {
+  "start": 502.61,
+  "end": 504.88,
+  "text": "Go to bbclearningenglish.com."
+ },
+ {
+  "start": 505.27,
+  "end": 507.26,
+  "text": "Thanks for joining us and goodbye."
+ },
+ {
+  "start": 507.53,
+  "end": 508.08,
+  "text": "Goodbye!"
+ }
+]
