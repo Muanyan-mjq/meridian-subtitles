@@ -1,520 +1,439 @@
 1
-00:02:00,000 --> 00:02:00,640
+00:01:19,620 --> 00:01:20,260
 Hi Georgie.
 
 2
-00:02:00,690 --> 00:02:01,500
+00:01:20,310 --> 00:01:21,120
 Hi Phil.
 
 3
-00:02:01,990 --> 00:02:05,040
-Now, Phil, do you ever struggle
-to get a good night's sleep?
+00:01:21,610 --> 00:01:24,660
+Now, Phil, do you ever struggle to get a good night's sleep?
 
 4
-00:02:05,470 --> 00:02:06,640
+00:01:25,090 --> 00:01:26,260
 You know, I do sometimes.
 
 5
-00:02:06,850 --> 00:02:11,380
-If I've been thinking about
-something a lot, or even worse,
+00:01:26,470 --> 00:01:31,000
+If I've been thinking about something a lot, or even worse,
 
 6
-00:02:11,390 --> 00:02:13,060
+00:01:31,010 --> 00:01:32,680
 if I've had a cup of coffee later
 
 7
-00:02:13,080 --> 00:02:16,220
-than I should, sometimes
-I can lie there for hours.
+00:01:32,700 --> 00:01:35,840
+than I should, sometimes I can lie there for hours.
 
 8
-00:02:16,890 --> 00:02:21,010
-Yes. Well, many of us will be familiar
-with that feeling of lying in bed,
+00:01:36,510 --> 00:01:40,630
+Yes. Well, many of us will be familiar with that feeling of lying in bed,
 
 9
-00:02:21,030 --> 00:02:24,740
-feeling really tired, but just
-not being able to go to sleep,
+00:01:40,650 --> 00:01:44,360
+feeling really tired, but just not being able to go to sleep,
 
 10
-00:02:25,130 --> 00:02:29,580
-but what causes us to struggle to sleep
-and is there anything we can do about it?
+00:01:44,750 --> 00:01:49,200
+but what causes us to struggle to sleep and is there anything we can do about it?
 
 11
-00:02:29,600 --> 00:02:32,410
-Well, researchers
-have for a while been interested
+00:01:49,220 --> 00:01:52,030
+Well, researchers have for a while been interested
 
 12
-00:02:32,430 --> 00:02:35,680
-in the link between what
-we eat and how we sleep.
+00:01:52,050 --> 00:01:55,300
+in the link between what we eat and how we sleep.
 
 13
-00:02:36,110 --> 00:02:39,490
-Today on 6 Minute English,
-we'll be talking about this and asking,
+00:01:55,730 --> 00:01:59,110
+Today on 6 Minute English, we'll be talking about this and asking,
 
 14
-00:02:39,510 --> 00:02:42,300
-"What should you eat
-for a better night's sleep?"
+00:01:59,130 --> 00:02:01,920
+"What should you eat for a better night's sleep?"
 
 15
-00:02:45,350 --> 00:02:48,280
-OK. Phil, let's start
-with a quiz question.
+00:02:04,970 --> 00:02:07,900
+OK. Phil, let's start with a quiz question.
 
 16
-00:02:48,630 --> 00:02:53,600
-So, adults need between 7–9 hours sleep
-a night to stay healthy, according
+00:02:08,250 --> 00:02:13,220
+So, adults need between 7–9 hours sleep a night to stay healthy, according
 
 17
-00:02:53,620 --> 00:02:58,770
-to experts, but what percentage of people
-in the UK say they get less than this?
+00:02:13,240 --> 00:02:18,390
+to experts, but what percentage of people in the UK say they get less than this?
 
 18
-00:02:58,790 --> 00:03:04,520
+00:02:18,410 --> 00:02:24,140
 Is it: a) 15%, b) 25%, or c) 35%?
 
 19
-00:03:05,150 --> 00:03:05,600
+00:02:24,770 --> 00:02:25,220
 OK.
 
 20
-00:03:05,630 --> 00:03:12,020
-I think people find sleeping hard,
-so I think it's going to be c) 35%.
+00:02:25,250 --> 00:02:31,640
+I think people find sleeping hard, so I think it's going to be c) 35%.
 
 21
-00:03:12,040 --> 00:03:15,060
-OK. Well, we'll find out
-the answer later in the programme.
+00:02:31,660 --> 00:02:34,680
+OK. Well, we'll find out the answer later in the programme.
 
 22
-00:03:15,330 --> 00:03:17,780
-Georgie, you've been looking
-at the research on this.
+00:02:34,950 --> 00:02:37,400
+Georgie, you've been looking at the research on this.
 
 23
-00:03:18,450 --> 00:03:22,440
-Do scientists think that what
-we eat affects how we sleep?
+00:02:38,070 --> 00:02:42,060
+Do scientists think that what we eat affects how we sleep?
 
 24
-00:03:22,590 --> 00:03:23,720
+00:02:42,210 --> 00:02:43,340
 Yes, they do.
 
 25
-00:03:23,870 --> 00:03:25,840
-Scientists have done
-some long-term studies.
+00:02:43,490 --> 00:02:45,460
+Scientists have done some long-term studies.
 
 26
-00:03:25,860 --> 00:03:29,700
-So, looking at large groups of people
-over a long period of time,
+00:02:45,480 --> 00:02:49,320
+So, looking at large groups of people over a long period of time,
 
 27
-00:03:29,720 --> 00:03:34,670
-and they found that a healthier diet
-is associated with better quality sleep.
+00:02:49,340 --> 00:02:54,290
+and they found that a healthier diet is associated with better quality sleep.
 
 28
-00:03:34,690 --> 00:03:38,830
-They've also done some smaller studies
-looking in more detail at exactly
+00:02:54,310 --> 00:02:58,450
+They've also done some smaller studies looking in more detail at exactly
 
 29
-00:03:38,840 --> 00:03:42,700
-what people are eating and then
-studying how they sleep in a laboratory.
+00:02:58,460 --> 00:03:02,320
+what people are eating and then studying how they sleep in a laboratory.
 
 30
-00:03:42,720 --> 00:03:45,300
+00:03:02,340 --> 00:03:04,920
 OK. And in these studies,
 
 31
-00:03:45,320 --> 00:03:50,510
-have they found that particular foods
-are better for our sleep than others?
+00:03:04,940 --> 00:03:10,130
+have they found that particular foods are better for our sleep than others?
 
 32
-00:03:50,530 --> 00:03:55,180
-Well, it's less about particular foods
-and more about particular nutrients.
+00:03:10,150 --> 00:03:14,800
+Well, it's less about particular foods and more about particular nutrients.
 
 33
-00:03:55,200 --> 00:04:00,120
-So, nutrients means important things
-your body needs to survive and be healthy.
+00:03:14,820 --> 00:03:19,740
+So, nutrients means important things your body needs to survive and be healthy.
 
 34
-00:04:00,390 --> 00:04:02,400
+00:03:20,010 --> 00:03:22,020
 For example, protein is a nutrient.
 
 35
-00:04:02,710 --> 00:04:06,450
-BBC World Service programme The Food
-Chain has been speaking to researcher
+00:03:22,330 --> 00:03:26,070
+BBC World Service programme The Food Chain has been speaking to researcher
 
 36
-00:04:06,470 --> 00:04:11,400
-Professor Marie-Pierre St-Onge about
-which nutrients are important for sleep.
+00:03:26,090 --> 00:03:31,020
+Professor Marie-Pierre St-Onge about which nutrients are important for sleep.
 
 37
-00:04:11,950 --> 00:04:17,150
-So, diets that look more like
-a Mediterranean pattern – higher in fruits
+00:03:31,570 --> 00:03:36,770
+So, diets that look more like a Mediterranean pattern – higher in fruits
 
 38
-00:04:17,170 --> 00:04:23,270
-and vegetables, whole grains, lower
-in animal-based foods, lower in sugar.
+00:03:36,790 --> 00:03:42,890
+and vegetables, whole grains, lower in animal-based foods, lower in sugar.
 
 39
-00:04:23,290 --> 00:04:29,440
-But then from our own research,
-where we evaluate food intakes in the lab,
+00:03:42,910 --> 00:03:49,060
+But then from our own research, where we evaluate food intakes in the lab,
 
 40
-00:04:29,470 --> 00:04:32,310
-we see different...
-similar patterns, really.
+00:03:49,090 --> 00:03:51,930
+we see different... similar patterns, really.
 
 41
-00:04:32,330 --> 00:04:36,780
-But when we talk about nutrients,
-diets that are higher in fibre,
+00:03:51,950 --> 00:03:56,400
+But when we talk about nutrients, diets that are higher in fibre,
 
 42
-00:04:36,810 --> 00:04:39,430
-which we find in fruits
-and vegetables and whole grains,
+00:03:56,430 --> 00:03:59,050
+which we find in fruits and vegetables and whole grains,
 
 43
-00:04:39,450 --> 00:04:44,500
-and lower in saturated fats, which we find
-in more plant-based types of foods,
+00:03:59,070 --> 00:04:04,120
+and lower in saturated fats, which we find in more plant-based types of foods,
 
 44
-00:04:44,530 --> 00:04:47,480
-are associated with more deep
-sleep at night.
+00:04:04,150 --> 00:04:07,100
+are associated with more deep sleep at night.
 
 45
-00:04:48,050 --> 00:04:52,700
-Marie-Pierre says that Mediterranean-style
-diets are associated with good sleep.
+00:04:07,670 --> 00:04:12,320
+Marie-Pierre says that Mediterranean-style diets are associated with good sleep.
 
 46
-00:04:53,030 --> 00:04:55,690
-A Mediterranean diet
-includes lots of vegetables
+00:04:12,650 --> 00:04:15,310
+A Mediterranean diet includes lots of vegetables
 
 47
-00:04:55,710 --> 00:04:58,920
-and less animal-based foods
-such as meat and dairy.
+00:04:15,330 --> 00:04:18,540
+and less animal-based foods such as meat and dairy.
 
 48
-00:04:59,430 --> 00:05:04,160
-Yes, and Marie-Pierre's own research
-shows that some nutrients, such as fibre,
+00:04:19,050 --> 00:04:23,780
+Yes, and Marie-Pierre's own research shows that some nutrients, such as fibre,
 
 49
-00:05:04,190 --> 00:05:09,520
-are important for sleep and others, such
-as saturated fats, are less important.
+00:04:23,810 --> 00:04:29,140
+are important for sleep and others, such as saturated fats, are less important.
 
 50
-00:05:10,230 --> 00:05:13,310
-Saturated fat is a type of fat
-mainly found in meat
+00:04:29,850 --> 00:04:32,930
+Saturated fat is a type of fat mainly found in meat
 
 51
-00:05:13,330 --> 00:05:16,000
-and dairy that's thought
-to be bad for your health.
+00:04:32,950 --> 00:04:35,620
+and dairy that's thought to be bad for your health.
 
 52
-00:05:16,350 --> 00:05:20,270
-Right. And according to Marie-Pierre,
-eating less saturated fat
+00:04:35,970 --> 00:04:39,890
+Right. And according to Marie-Pierre, eating less saturated fat
 
 53
-00:05:20,290 --> 00:05:25,220
-and more nutrients like fibre is
-associated with more deep sleep at night.
+00:04:39,910 --> 00:04:44,840
+and more nutrients like fibre is associated with more deep sleep at night.
 
 54
-00:05:25,570 --> 00:05:30,040
-A deep sleep is when you are more fully
-asleep and your body is able to rest.
+00:04:45,190 --> 00:04:49,660
+A deep sleep is when you are more fully asleep and your body is able to rest.
 
 55
-00:05:31,050 --> 00:05:33,530
+00:04:50,670 --> 00:04:53,150
 So, Georgie, it sounds like thinking
 
 56
-00:05:33,550 --> 00:05:37,530
-about our diets is important
-if we want to improve our sleep.
+00:04:53,170 --> 00:04:57,150
+about our diets is important if we want to improve our sleep.
 
 57
-00:05:37,550 --> 00:05:41,870
-And now I've heard that certain
-foods have a lot of nutrients
+00:04:57,170 --> 00:05:01,490
+And now I've heard that certain foods have a lot of nutrients
 
 58
-00:05:41,890 --> 00:05:43,480
+00:05:01,510 --> 00:05:03,100
 that can be helpful for sleep.
 
 59
-00:05:43,500 --> 00:05:44,100
+00:05:03,120 --> 00:05:03,720
 Is that true?
 
 60
-00:05:44,470 --> 00:05:49,180
-Well, there is some limited research on
-specific foods and their impact on sleep.
+00:05:04,090 --> 00:05:08,800
+Well, there is some limited research on specific foods and their impact on sleep.
 
 61
-00:05:49,450 --> 00:05:50,160
+00:05:09,070 --> 00:05:09,780
 So, for example,
 
 62
-00:05:50,270 --> 00:05:54,220
-scientists have been studying kiwi
-fruits and also tart cherry juice.
+00:05:09,890 --> 00:05:13,840
+scientists have been studying kiwi fruits and also tart cherry juice.
 
 63
-00:05:54,750 --> 00:05:58,300
-And you may also see adverts for
-supplements that claim to improve sleep.
+00:05:14,370 --> 00:05:17,920
+And you may also see adverts for supplements that claim to improve sleep.
 
 64
-00:05:58,650 --> 00:06:00,150
+00:05:18,270 --> 00:05:19,770
 Supplements are tablets you take,
 
 65
-00:06:00,170 --> 00:06:04,620
-which contain particular nutrients that
-you might not get in your everyday diet.
+00:05:19,790 --> 00:05:24,240
+which contain particular nutrients that you might not get in your everyday diet.
 
 66
-00:06:04,970 --> 00:06:07,780
-But experts say that focusing
-on our whole diet,
+00:05:24,590 --> 00:05:27,400
+But experts say that focusing on our whole diet,
 
 67
-00:06:07,810 --> 00:06:10,430
-rather than one particular
-fruit or supplement,
+00:05:27,430 --> 00:05:30,050
+rather than one particular fruit or supplement,
 
 68
-00:06:10,450 --> 00:06:12,550
+00:05:30,070 --> 00:05:32,170
 is going to be the most effective.
 
 69
-00:06:12,570 --> 00:06:15,160
+00:05:32,190 --> 00:05:34,780
 Here's sleep doctor Allie Hare explaining
 
 70
-00:06:15,190 --> 00:06:18,120
-more to BBC World Service
-programme The Food Chain.
+00:05:34,810 --> 00:05:37,740
+more to BBC World Service programme The Food Chain.
 
 71
-00:06:18,710 --> 00:06:23,500
-I think people are looking for the one
-supplement often or the... you know,
+00:05:38,330 --> 00:05:43,120
+I think people are looking for the one supplement often or the... you know,
 
 72
-00:06:23,510 --> 00:06:25,960
-we're fed a lot of these things,
-aren't we, on social media?
+00:05:43,130 --> 00:05:45,580
+we're fed a lot of these things, aren't we, on social media?
 
 73
-00:06:26,050 --> 00:06:32,100
-This magical powder or this magical tablet
-that you can take that will, you know,
+00:05:45,670 --> 00:05:51,720
+This magical powder or this magical tablet that you can take that will, you know,
 
 74
-00:06:32,570 --> 00:06:35,100
-help you sleep better
-immediately from tonight.
+00:05:52,190 --> 00:05:54,720
+help you sleep better immediately from tonight.
 
 75
-00:06:35,120 --> 00:06:37,970
-And of course, you know,
-Marie-Pierre and I know
+00:05:54,740 --> 00:05:57,590
+And of course, you know, Marie-Pierre and I know
 
 76
-00:06:37,990 --> 00:06:40,680
-that there is no such magic
-bullet, unfortunately.
+00:05:57,610 --> 00:06:00,300
+that there is no such magic bullet, unfortunately.
 
 77
-00:06:40,990 --> 00:06:43,610
+00:06:00,610 --> 00:06:03,230
 And if there was, I'm sure, you know,
 
 78
-00:06:43,620 --> 00:06:46,260
-we would be... we would be doing
-very well for ourselves.
+00:06:03,240 --> 00:06:05,880
+we would be... we would be doing very well for ourselves.
 
 79
-00:06:47,510 --> 00:06:51,600
-Allie says people are looking
-for a supplement that can help them sleep.
+00:06:07,130 --> 00:06:11,220
+Allie says people are looking for a supplement that can help them sleep.
 
 80
-00:06:51,990 --> 00:06:52,440
+00:06:11,610 --> 00:06:12,060
 Yes.
 
 81
-00:06:52,590 --> 00:06:57,100
-She says we are fed information
-on social media about magical tablets.
+00:06:12,210 --> 00:06:16,720
+She says we are fed information on social media about magical tablets.
 
 82
-00:06:57,430 --> 00:07:01,600
-If you are fed information, you are given
-lots of it in a continuous way.
+00:06:17,050 --> 00:06:21,220
+If you are fed information, you are given lots of it in a continuous way.
 
 83
-00:07:01,850 --> 00:07:07,540
-But Allie argues that experts know
-there's no magic bullet to help you sleep,
+00:06:21,470 --> 00:06:27,160
+But Allie argues that experts know there's no magic bullet to help you sleep,
 
 84
-00:07:07,560 --> 00:07:11,330
-and a magic bullet refers
-to a simple and effective solution
+00:06:27,180 --> 00:06:30,950
+and a magic bullet refers to a simple and effective solution
 
 85
-00:07:11,350 --> 00:07:14,820
-to a problem that's usually
-one that doesn't exist.
+00:06:30,970 --> 00:06:34,440
+to a problem that's usually one that doesn't exist.
 
 86
-00:07:15,190 --> 00:07:15,560
+00:06:34,810 --> 00:06:35,180
 OK.
 
 87
-00:07:15,570 --> 00:07:20,360
-Well, now I think it's time to find out
-the answer to your quiz question, Georgie.
+00:06:35,190 --> 00:06:39,980
+Well, now I think it's time to find out the answer to your quiz question, Georgie.
 
 88
-00:07:20,550 --> 00:07:21,010
+00:06:40,170 --> 00:06:40,630
 Yes.
 
 89
-00:07:21,030 --> 00:07:23,970
-I asked you what
-percentage of UK adults say
+00:06:40,650 --> 00:06:43,590
+I asked you what percentage of UK adults say
 
 90
-00:07:23,990 --> 00:07:26,400
-they get less than seven
-hours sleep a night.
+00:06:43,610 --> 00:06:46,020
+they get less than seven hours sleep a night.
 
 91
-00:07:26,490 --> 00:07:30,420
+00:06:46,110 --> 00:06:50,040
 And I said I thought it was c) 35%.
 
 92
-00:07:30,440 --> 00:07:32,060
+00:06:50,060 --> 00:06:51,680
 You are correct, Phil.
 
 93
-00:07:32,190 --> 00:07:36,850
-Yes, 35% of adults say they get
-six hours or less sleep a night,
+00:06:51,810 --> 00:06:56,470
+Yes, 35% of adults say they get six hours or less sleep a night,
 
 94
-00:07:36,870 --> 00:07:38,800
+00:06:56,490 --> 00:06:58,420
 according to a study by YouGov.
 
 95
-00:07:39,150 --> 00:07:39,590
+00:06:58,770 --> 00:06:59,210
 OK.
 
 96
-00:07:39,610 --> 00:07:43,980
-Let's recap the vocabulary we learned in
-this programme, starting with nutrients,
+00:06:59,230 --> 00:07:03,600
+Let's recap the vocabulary we learned in this programme, starting with nutrients,
 
 97
-00:07:44,170 --> 00:07:47,920
-which are important things your body
-needs to survive and be healthy.
+00:07:03,790 --> 00:07:07,540
+which are important things your body needs to survive and be healthy.
 
 98
-00:07:48,630 --> 00:07:51,660
-Saturated fats are fats
-mainly found in meat
+00:07:08,250 --> 00:07:11,280
+Saturated fats are fats mainly found in meat
 
 99
-00:07:51,680 --> 00:07:55,020
-and dairy products that are thought
-to be bad for our health.
+00:07:11,300 --> 00:07:14,640
+and dairy products that are thought to be bad for our health.
 
 100
-00:07:55,530 --> 00:07:59,200
-A deep sleep is when your body
-is fully asleep and able to rest.
+00:07:15,150 --> 00:07:18,820
+A deep sleep is when your body is fully asleep and able to rest.
 
 101
-00:07:59,950 --> 00:08:01,970
+00:07:19,570 --> 00:07:21,590
 Supplements are tablets or other things
 
 102
-00:08:01,990 --> 00:08:06,140
-which contain particular nutrients
-you might not get in your everyday diet.
+00:07:21,610 --> 00:07:25,760
+which contain particular nutrients you might not get in your everyday diet.
 
 103
-00:08:06,160 --> 00:08:10,260
-To feed information means to give
-lots of it in a continuous way.
+00:07:25,780 --> 00:07:29,880
+To feed information means to give lots of it in a continuous way.
 
 104
-00:08:10,490 --> 00:08:13,860
-And a magic bullet is a simple
-and effective solution,
+00:07:30,110 --> 00:07:33,480
+And a magic bullet is a simple and effective solution,
 
 105
-00:08:14,070 --> 00:08:16,420
+00:07:33,690 --> 00:07:36,040
 and it's often one that doesn't exist.
 
 106
-00:08:16,950 --> 00:08:18,590
+00:07:36,570 --> 00:07:38,210
 Once again, our six minutes are up,
 
 107
-00:08:18,610 --> 00:08:22,520
-but don't forget you can test what you've
-learned with the worksheet on our website.
+00:07:38,230 --> 00:07:42,140
+but don't forget you can test what you've learned with the worksheet on our website.
 
 108
-00:08:22,610 --> 00:08:24,880
+00:07:42,230 --> 00:07:44,500
 Go to bbclearningenglish.com.
 
 109
-00:08:25,270 --> 00:08:27,260
+00:07:44,890 --> 00:07:46,880
 Thanks for joining us and goodbye.
 
 110
-00:08:27,530 --> 00:08:28,080
+00:07:47,150 --> 00:07:47,700
 Goodbye!
-

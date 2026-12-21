@@ -1,468 +1,395 @@
 1
-00:02:04,470 --> 00:02:11,760
-Hello, this is 6 Minute English
-from BBC Learning English.
+00:01:35,830 --> 00:01:43,120
+Hello, this is 6 Minute English from BBC Learning English.
 
 2
-00:02:11,870 --> 00:02:12,480
+00:01:43,230 --> 00:01:43,840
 I'm Phil.
 
 3
-00:02:12,730 --> 00:02:13,680
+00:01:44,090 --> 00:01:45,040
 And I'm Pippa.
 
 4
-00:02:13,930 --> 00:02:19,500
-This summer is becoming one of the hottest
-ever with heatwaves across Europe.
+00:01:45,290 --> 00:01:50,860
+This summer is becoming one of the hottest ever with heatwaves across Europe.
 
 5
-00:02:20,030 --> 00:02:21,880
+00:01:51,390 --> 00:01:53,240
 Here in the UK, a new record
 
 6
-00:02:21,900 --> 00:02:29,620
-for the highest June temperature
-was set at a sweltering 37.7°C.
+00:01:53,260 --> 00:02:00,980
+for the highest June temperature was set at a sweltering 37.7°C.
 
 7
-00:02:29,640 --> 00:02:33,960
-It seems that year after year,
-temperatures are going up.
+00:02:01,000 --> 00:02:05,320
+It seems that year after year, temperatures are going up.
 
 8
-00:02:34,270 --> 00:02:41,630
-In 2015, the COP21 summit agreed
-to limit global warming to 1.5°C,
+00:02:05,630 --> 00:02:12,990
+In 2015, the COP21 summit agreed to limit global warming to 1.5°C,
 
 9
-00:02:41,650 --> 00:02:44,990
-but since then research
-shows temperatures exceeding
+00:02:13,010 --> 00:02:16,350
+but since then research shows temperatures exceeding
 
 10
-00:02:45,010 --> 00:02:50,720
-that, leading to warnings of catastrophic
-damage to Earth's life support systems.
+00:02:16,370 --> 00:02:22,080
+that, leading to warnings of catastrophic damage to Earth's life support systems.
 
 11
-00:02:51,170 --> 00:02:54,730
-In this episode, we'll be discussing
-how hot the planet could get,
+00:02:22,530 --> 00:02:26,090
+In this episode, we'll be discussing how hot the planet could get,
 
 12
-00:02:54,750 --> 00:02:57,020
+00:02:26,110 --> 00:02:28,380
 using some useful new vocabulary.
 
 13
-00:02:57,610 --> 00:03:00,010
-And remember, you'll find
-a free transcript to read along
+00:02:28,970 --> 00:02:31,370
+And remember, you'll find a free transcript to read along
 
 14
-00:03:00,030 --> 00:03:03,850
-with on our website,
-bbclearningenglish.com.
+00:02:31,390 --> 00:02:35,210
+with on our website, bbclearningenglish.com.
 
 15
-00:03:03,870 --> 00:03:06,360
-But first, I have a question
-for you, Phil.
+00:02:35,230 --> 00:02:37,720
+But first, I have a question for you, Phil.
 
 16
-00:03:07,290 --> 00:03:10,840
-Scientists monitor climate change
-using the Earth's energy imbalance –
+00:02:38,650 --> 00:02:42,200
+Scientists monitor climate change using the Earth's energy imbalance –
 
 17
-00:03:11,150 --> 00:03:14,640
-the difference between the solar
-energy entering the Earth's atmosphere
+00:02:42,510 --> 00:02:46,000
+the difference between the solar energy entering the Earth's atmosphere
 
 18
-00:03:14,660 --> 00:03:17,480
-and the radiation going
-back out into space.
+00:02:46,020 --> 00:02:48,840
+and the radiation going back out into space.
 
 19
-00:03:17,990 --> 00:03:20,580
+00:02:49,350 --> 00:02:51,940
 But which unit do scientists use for this?
 
 20
-00:03:20,890 --> 00:03:27,770
-Is it: a) Fahrenheit, b) Watts
-per square metre, or c) Joules?
+00:02:52,250 --> 00:02:59,130
+Is it: a) Fahrenheit, b) Watts per square metre, or c) Joules?
 
 21
-00:03:27,790 --> 00:03:32,720
-Ooh, I know Joules is something to do
-with energy, so I'm going to go with c).
+00:02:59,150 --> 00:03:04,080
+Ooh, I know Joules is something to do with energy, so I'm going to go with c).
 
 22
-00:03:33,470 --> 00:03:36,200
-Well, we'll find out the answer
-at the end of the programme,
+00:03:04,830 --> 00:03:07,560
+Well, we'll find out the answer at the end of the programme,
 
 23
-00:03:36,230 --> 00:03:39,860
-although careful listeners
-might hear the answer sooner.
+00:03:07,590 --> 00:03:11,220
+although careful listeners might hear the answer sooner.
 
 24
-00:03:40,170 --> 00:03:40,900
+00:03:11,530 --> 00:03:12,260
 Ooh!
 
 25
-00:03:41,190 --> 00:03:42,200
+00:03:12,550 --> 00:03:13,560
 Yes, exciting!
 
 26
-00:03:42,810 --> 00:03:46,200
-So, how do scientists calculate
-the effects of climate change
+00:03:14,170 --> 00:03:17,560
+So, how do scientists calculate the effects of climate change
 
 27
-00:03:46,220 --> 00:03:47,320
+00:03:17,580 --> 00:03:18,680
 in the first place?
 
 28
-00:03:47,590 --> 00:03:49,200
+00:03:18,950 --> 00:03:20,560
 The answer is with models.
 
 29
-00:03:49,870 --> 00:03:54,360
-Huge amounts of physical and chemical
-data are fed into supercomputers,
+00:03:21,230 --> 00:03:25,720
+Huge amounts of physical and chemical data are fed into supercomputers,
 
 30
-00:03:54,550 --> 00:03:57,520
-which then paint pictures of possible
-futures on Earth.
+00:03:25,910 --> 00:03:28,880
+which then paint pictures of possible futures on Earth.
 
 31
-00:03:57,770 --> 00:04:00,860
-But, as NASA climate scientist
-Kate Marvel explained
+00:03:29,130 --> 00:03:32,220
+But, as NASA climate scientist Kate Marvel explained
 
 32
-00:04:00,880 --> 00:04:05,440
-to BBC World Service programme The
-Climate Question, nothing is certain.
+00:03:32,240 --> 00:03:36,800
+to BBC World Service programme The Climate Question, nothing is certain.
 
 33
-00:04:05,790 --> 00:04:08,840
-Climate models don't make predictions –
-they make projections.
+00:03:37,150 --> 00:03:40,200
+Climate models don't make predictions – they make projections.
 
 34
-00:04:09,370 --> 00:04:15,160
-Predictions are saying this is what will
-happen and a projection is conditional.
+00:03:40,730 --> 00:03:46,520
+Predictions are saying this is what will happen and a projection is conditional.
 
 35
-00:04:15,230 --> 00:04:18,540
-A projection is: "If we do this,
-then this will happen."
+00:03:46,590 --> 00:03:49,900
+A projection is: "If we do this, then this will happen."
 
 36
-00:04:18,970 --> 00:04:21,020
+00:03:50,330 --> 00:03:52,380
 Climate models don't make predictions.
 
 37
-00:04:21,170 --> 00:04:23,700
-Those are statements about
-what's likely to happen.
+00:03:52,530 --> 00:03:55,060
+Those are statements about what's likely to happen.
 
 38
-00:04:23,950 --> 00:04:28,200
-Instead, they make projections
-about different possible futures,
+00:03:55,310 --> 00:03:59,560
+Instead, they make projections about different possible futures,
 
 39
-00:04:28,790 --> 00:04:30,620
+00:04:00,150 --> 00:04:01,980
 and these depend on many things.
 
 40
-00:04:30,990 --> 00:04:34,080
-In other words, climate
-models are conditional,
+00:04:02,350 --> 00:04:05,440
+In other words, climate models are conditional,
 
 41
-00:04:34,430 --> 00:04:36,740
+00:04:05,790 --> 00:04:08,100
 meaning that they depend on other factors.
 
 42
-00:04:37,270 --> 00:04:39,510
-The main factor in climate
-change, of course,
+00:04:08,630 --> 00:04:10,870
+The main factor in climate change, of course,
 
 43
-00:04:39,530 --> 00:04:43,320
-is human activity, especially
-greenhouse gas emissions.
+00:04:10,890 --> 00:04:14,680
+is human activity, especially greenhouse gas emissions.
 
 44
-00:04:43,730 --> 00:04:46,620
-Another influence
-on climate models is clouds.
+00:04:15,090 --> 00:04:17,980
+Another influence on climate models is clouds.
 
 45
-00:04:47,130 --> 00:04:52,440
-We usually associate hot summers with
-cloudless blue skies, but in fact clouds
+00:04:18,490 --> 00:04:23,800
+We usually associate hot summers with cloudless blue skies, but in fact clouds
 
 46
-00:04:52,470 --> 00:04:57,020
-play a big part in the climate, as Kate
-Marvel explained to the BBC World Service.
+00:04:23,830 --> 00:04:28,380
+play a big part in the climate, as Kate Marvel explained to the BBC World Service.
 
 47
-00:04:57,130 --> 00:05:01,180
-So, the thing about clouds
-is that they have this dual effect.
+00:04:28,490 --> 00:04:32,540
+So, the thing about clouds is that they have this dual effect.
 
 48
-00:05:01,590 --> 00:05:04,280
-They both cool the planet
-by blocking sunlight,
+00:04:32,950 --> 00:04:35,640
+They both cool the planet by blocking sunlight,
 
 49
-00:05:04,310 --> 00:05:08,500
-and they warm the planet because they
-have their own greenhouse effect.
+00:04:35,670 --> 00:04:39,860
+and they warm the planet because they have their own greenhouse effect.
 
 50
-00:05:08,970 --> 00:05:11,410
+00:04:40,330 --> 00:04:42,770
 Right now, the unit that scientists use
 
 51
-00:05:11,430 --> 00:05:14,210
-to measure the energy
-imbalance of the planet –
+00:04:42,790 --> 00:04:45,570
+to measure the energy imbalance of the planet –
 
 52
-00:05:14,230 --> 00:05:19,360
-how much it's out of whack – is Watts,
-like in a light bulb, per square metre.
+00:04:45,590 --> 00:04:50,720
+how much it's out of whack – is Watts, like in a light bulb, per square metre.
 
 53
-00:05:19,630 --> 00:05:25,390
-Kate starts by saying, "The thing about
-clouds is." She uses the expression
+00:04:50,990 --> 00:04:56,750
+Kate starts by saying, "The thing about clouds is." She uses the expression
 
 54
-00:05:25,410 --> 00:05:30,780
-the thing about to introduce
-the most important detail about something.
+00:04:56,770 --> 00:05:02,140
+the thing about to introduce the most important detail about something.
 
 55
-00:05:30,930 --> 00:05:34,780
-Here, that detail is that clouds
-both cool the planet
+00:05:02,290 --> 00:05:06,140
+Here, that detail is that clouds both cool the planet
 
 56
-00:05:34,810 --> 00:05:38,810
-by blocking sunlight but also
-warm it by trapping heat.
+00:05:06,170 --> 00:05:10,170
+by blocking sunlight but also warm it by trapping heat.
 
 57
-00:05:38,830 --> 00:05:42,560
-So, climate models monitor
-clouds to accurately measure
+00:05:10,190 --> 00:05:13,920
+So, climate models monitor clouds to accurately measure
 
 58
-00:05:42,590 --> 00:05:45,060
+00:05:13,950 --> 00:05:16,420
 how much the Earth is out of whack.
 
 59
-00:05:45,310 --> 00:05:49,660
-If something is out of whack, it's
-out of balance and not working properly.
+00:05:16,670 --> 00:05:21,020
+If something is out of whack, it's out of balance and not working properly.
 
 60
-00:05:49,910 --> 00:05:50,320
+00:05:21,270 --> 00:05:21,680
 Hmm.
 
 61
-00:05:50,990 --> 00:05:53,720
-Climate models sound
-very complicated to me, Pippa.
+00:05:22,350 --> 00:05:25,080
+Climate models sound very complicated to me, Pippa.
 
 62
-00:05:54,110 --> 00:05:59,760
-For one thing, how can you monitor clouds
-which are constantly moving and changing?
+00:05:25,470 --> 00:05:31,120
+For one thing, how can you monitor clouds which are constantly moving and changing?
 
 63
-00:05:59,790 --> 00:06:00,260
+00:05:31,150 --> 00:05:31,620
 Yeah.
 
 64
-00:06:00,280 --> 00:06:04,650
-And how much information from around
-the world would the supercomputers need
+00:05:31,640 --> 00:05:36,010
+And how much information from around the world would the supercomputers need
 
 65
-00:06:04,670 --> 00:06:06,340
+00:05:36,030 --> 00:05:37,700
 to make accurate projections?
 
 66
-00:06:07,050 --> 00:06:10,410
-It's a concern that BBC
-presenter Graihagh Jackson raised
+00:05:38,410 --> 00:05:41,770
+It's a concern that BBC presenter Graihagh Jackson raised
 
 67
-00:06:10,430 --> 00:06:14,180
-with Kate Marvel for BBC World Service
-programme The Climate Question.
+00:05:41,790 --> 00:05:45,540
+with Kate Marvel for BBC World Service programme The Climate Question.
 
 68
-00:06:14,310 --> 00:06:19,880
-Surely we need to know the trajectory
-we're heading in, in order to adapt.
+00:05:45,670 --> 00:05:51,240
+Surely we need to know the trajectory we're heading in, in order to adapt.
 
 69
-00:06:20,450 --> 00:06:21,140
+00:05:51,810 --> 00:05:52,500
 Oh absolutely.
 
 70
-00:06:21,510 --> 00:06:23,480
+00:05:52,870 --> 00:05:54,840
 You know, I am very pro-science.
 
 71
-00:06:23,650 --> 00:06:25,590
+00:05:55,010 --> 00:05:56,950
 I am very pro-doing science
 
 72
-00:06:25,610 --> 00:06:30,020
-because no climate change
-is unfortunately not on the table.
+00:05:56,970 --> 00:06:01,380
+because no climate change is unfortunately not on the table.
 
 73
-00:06:30,390 --> 00:06:32,540
+00:06:01,750 --> 00:06:03,900
 Kate is very pro-science.
 
 74
-00:06:32,560 --> 00:06:36,860
-If you're pro-something,
-it means you're in favour of it.
+00:06:03,920 --> 00:06:08,220
+If you're pro-something, it means you're in favour of it.
 
 75
-00:06:37,530 --> 00:06:42,730
-Models are complex, but they're necessary
-because unfortunately no climate change
+00:06:08,890 --> 00:06:14,090
+Models are complex, but they're necessary because unfortunately no climate change
 
 76
-00:06:42,750 --> 00:06:48,780
-at all is not on the table, and that's
-an idiom, meaning it's not an option.
+00:06:14,110 --> 00:06:20,140
+at all is not on the table, and that's an idiom, meaning it's not an option.
 
 77
-00:06:49,050 --> 00:06:51,260
+00:06:20,410 --> 00:06:22,620
 If all this sounds a bit depressing.
 
 78
-00:06:51,710 --> 00:06:53,880
+00:06:23,070 --> 00:06:25,240
 Kate's final message is more hopeful.
 
 79
-00:06:54,410 --> 00:06:58,470
-Climate models prove beyond doubt that
-the problem of global warming is created
+00:06:25,770 --> 00:06:29,830
+Climate models prove beyond doubt that the problem of global warming is created
 
 80
-00:06:58,490 --> 00:07:03,840
-by humans, so we know beyond doubt
-that the solution is also in our hands.
+00:06:29,850 --> 00:06:35,200
+by humans, so we know beyond doubt that the solution is also in our hands.
 
 81
-00:07:03,890 --> 00:07:07,080
-Now, Pippa, careful
-listeners might already know
+00:06:35,250 --> 00:06:38,440
+Now, Pippa, careful listeners might already know
 
 82
-00:07:07,150 --> 00:07:11,060
-but go ahead and reveal the correct
-answer to your question.
+00:06:38,510 --> 00:06:42,420
+but go ahead and reveal the correct answer to your question.
 
 83
-00:07:11,410 --> 00:07:14,500
-Yes. I asked you, "Which
-unit do scientists use
+00:06:42,770 --> 00:06:45,860
+Yes. I asked you, "Which unit do scientists use
 
 84
-00:07:14,520 --> 00:07:19,260
-to measure the Earth's energy imbalance?"
-And the answer was Watts per square metre.
+00:06:45,880 --> 00:06:50,620
+to measure the Earth's energy imbalance?" And the answer was Watts per square metre.
 
 85
-00:07:19,390 --> 00:07:20,480
+00:06:50,750 --> 00:06:51,840
 And I didn't know that, Phil.
 
 86
-00:07:20,750 --> 00:07:24,580
-Right, it's time to recap the vocabulary
-we heard during this programme.
+00:06:52,110 --> 00:06:55,940
+Right, it's time to recap the vocabulary we heard during this programme.
 
 87
-00:07:25,030 --> 00:07:28,850
-A prediction is a statement about what
-you think will happen in the future.
+00:06:56,390 --> 00:07:00,210
+A prediction is a statement about what you think will happen in the future.
 
 88
-00:07:28,870 --> 00:07:33,380
-The adjective conditional means
-depending on other factors.
+00:07:00,230 --> 00:07:04,740
+The adjective conditional means depending on other factors.
 
 89
-00:07:33,710 --> 00:07:36,400
-You can use the informal
-expression the thing about
+00:07:05,070 --> 00:07:07,760
+You can use the informal expression the thing about
 
 90
-00:07:36,420 --> 00:07:40,300
-to introduce the most important
-feature or detail of something.
+00:07:07,780 --> 00:07:11,660
+to introduce the most important feature or detail of something.
 
 91
-00:07:40,670 --> 00:07:45,340
-The phrase out of whack means
-out of balance and not working properly.
+00:07:12,030 --> 00:07:16,700
+The phrase out of whack means out of balance and not working properly.
 
 92
-00:07:45,610 --> 00:07:48,460
-If you're pro-something,
-you're in favour of it.
+00:07:16,970 --> 00:07:19,820
+If you're pro-something, you're in favour of it.
 
 93
-00:07:48,970 --> 00:07:53,000
-And if something is not on the table,
-it's not an option.
+00:07:20,330 --> 00:07:24,360
+And if something is not on the table, it's not an option.
 
 94
-00:07:53,110 --> 00:07:54,940
+00:07:24,470 --> 00:07:26,300
 It's not available to us.
 
 95
-00:07:55,110 --> 00:07:57,970
-That's the end of this episode of 6
-Minute English.
+00:07:26,470 --> 00:07:29,330
+That's the end of this episode of 6 Minute English.
 
 96
-00:07:57,990 --> 00:08:02,000
-Find a worksheet and quiz on our website
-to test what you've learned.
+00:07:29,350 --> 00:07:33,360
+Find a worksheet and quiz on our website to test what you've learned.
 
 97
-00:08:02,210 --> 00:08:06,160
-We'll be back next week with another
-episode, so make sure you don't miss it.
+00:07:33,570 --> 00:07:37,520
+We'll be back next week with another episode, so make sure you don't miss it.
 
 98
-00:08:06,180 --> 00:08:06,860
+00:07:37,540 --> 00:07:38,220
 Bye for now.
 
 99
-00:08:07,130 --> 00:08:07,540
+00:07:38,490 --> 00:07:38,900
 Bye!
-

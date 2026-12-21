@@ -1,533 +1,459 @@
 1
-00:02:04,470 --> 00:02:11,120
-Hello, this is 6 Minute English
-from BBC Learning English.
+00:01:34,630 --> 00:01:41,280
+Hello, this is 6 Minute English from BBC Learning English.
 
 2
-00:02:11,250 --> 00:02:11,760
+00:01:41,410 --> 00:01:41,920
 I'm Neil.
 
 3
-00:02:11,950 --> 00:02:12,860
+00:01:42,110 --> 00:01:43,020
 And I'm Georgie.
 
 4
-00:02:13,090 --> 00:02:15,740
-In English, there are many
-ways to describe smells.
+00:01:43,250 --> 00:01:45,900
+In English, there are many ways to describe smells.
 
 5
-00:02:16,250 --> 00:02:19,740
-Poet Michael Rosen wanted to find
-words describing bad smells,
+00:01:46,410 --> 00:01:49,900
+Poet Michael Rosen wanted to find words describing bad smells,
 
 6
-00:02:19,760 --> 00:02:23,740
-and asked listeners of his BBC
-Radio 4 programme Word of Mouth
+00:01:49,920 --> 00:01:53,900
+and asked listeners of his BBC Radio 4 programme Word of Mouth
 
 7
-00:02:23,760 --> 00:02:24,860
+00:01:53,920 --> 00:01:55,020
 for some suggestions.
 
 8
-00:02:24,880 --> 00:02:28,520
-Fusty, reeking, toiking,
-honking, humming, funky…
+00:01:55,040 --> 00:01:58,680
+Fusty, reeking, toiking, honking, humming, funky…
 
 9
-00:02:28,930 --> 00:02:33,600
-Smells are everywhere, whether they're bad
-smells like rotten eggs and sweaty feet,
+00:01:59,090 --> 00:02:03,760
+Smells are everywhere, whether they're bad smells like rotten eggs and sweaty feet,
 
 10
-00:02:33,830 --> 00:02:37,340
-or pleasant ones like lavender
-and freshly baked bread.
+00:02:03,990 --> 00:02:07,500
+or pleasant ones like lavender and freshly baked bread.
 
 11
-00:02:37,870 --> 00:02:41,500
-What smells do you especially
-like or dislike, Georgie?
+00:02:08,030 --> 00:02:11,660
+What smells do you especially like or dislike, Georgie?
 
 12
-00:02:41,670 --> 00:02:44,560
+00:02:11,830 --> 00:02:14,720
 Well, I really enjoy the smell of leather,
 
 13
-00:02:44,830 --> 00:02:49,650
-but something I really love
-is the smell of rain, which has a name.
+00:02:14,990 --> 00:02:19,810
+but something I really love is the smell of rain, which has a name.
 
 14
-00:02:49,670 --> 00:02:50,350
+00:02:19,830 --> 00:02:20,510
 Do you know it, Neil?
 
 15
-00:02:50,370 --> 00:02:53,020
+00:02:20,530 --> 00:02:23,180
 Erm, I don't think I do actually.
 
 16
-00:02:53,050 --> 00:02:54,730
+00:02:23,210 --> 00:02:24,890
 It's called petrichor.
 
 17
-00:02:54,750 --> 00:02:57,420
-It's that smell of the ground
-just after it's rained.
+00:02:24,910 --> 00:02:27,580
+It's that smell of the ground just after it's rained.
 
 18
-00:02:57,910 --> 00:02:58,430
+00:02:28,070 --> 00:02:28,590
 Mmm.
 
 19
-00:02:58,450 --> 00:02:59,180
+00:02:28,610 --> 00:02:29,340
 Neil, what about you?
 
 20
-00:02:59,200 --> 00:03:00,360
+00:02:29,360 --> 00:02:30,520
 Which smells do you like?
 
 21
-00:03:00,490 --> 00:03:02,270
+00:02:30,650 --> 00:02:32,430
 Well, I don't think you can beat
 
 22
-00:03:02,290 --> 00:03:05,900
-the smell of a freshly opened
-packet of ground coffee.
+00:02:32,450 --> 00:02:36,060
+the smell of a freshly opened packet of ground coffee.
 
 23
-00:03:06,030 --> 00:03:07,140
+00:02:36,190 --> 00:02:37,300
 Ooh, that's a good one.
 
 24
-00:03:07,650 --> 00:03:08,470
+00:02:37,810 --> 00:02:38,630
 In this episode,
 
 25
-00:03:08,490 --> 00:03:12,340
-we'll be learning the language of smells
-using some useful new words and phrases.
+00:02:38,650 --> 00:02:42,500
+we'll be learning the language of smells using some useful new words and phrases.
 
 26
-00:03:12,550 --> 00:03:15,640
-And remember, you can find
-all the vocabulary plus a quiz
+00:02:42,710 --> 00:02:45,800
+And remember, you can find all the vocabulary plus a quiz
 
 27
-00:03:15,660 --> 00:03:19,450
-and worksheet on our website,
-bbclearningenglish.com.
+00:02:45,820 --> 00:02:49,610
+and worksheet on our website, bbclearningenglish.com.
 
 28
-00:03:19,470 --> 00:03:22,140
-But first, I have a question
-for you, Georgie.
+00:02:49,630 --> 00:02:52,300
+But first, I have a question for you, Georgie.
 
 29
-00:03:22,290 --> 00:03:25,830
-One smell many people love
-is the smell of old books
+00:02:52,450 --> 00:02:55,990
+One smell many people love is the smell of old books
 
 30
-00:03:25,840 --> 00:03:29,660
-and the sentimental feeling it gives
-them for second-hand bookshops.
+00:02:56,000 --> 00:02:59,820
+and the sentimental feeling it gives them for second-hand bookshops.
 
 31
-00:03:29,870 --> 00:03:33,180
-In fact, there's even a word
-for it, but what is it?
+00:03:00,030 --> 00:03:03,340
+In fact, there's even a word for it, but what is it?
 
 32
-00:03:33,530 --> 00:03:38,260
-Is it: a) vellichor,
-b) petrichor, or c) nidor?
+00:03:03,690 --> 00:03:08,420
+Is it: a) vellichor, b) petrichor, or c) nidor?
 
 33
-00:03:38,490 --> 00:03:43,600
-Well, we already know that petrichor
-is the smell of the ground after rain.
+00:03:08,650 --> 00:03:13,760
+Well, we already know that petrichor is the smell of the ground after rain.
 
 34
-00:03:44,070 --> 00:03:46,220
+00:03:14,230 --> 00:03:16,380
 I'm going to go with a) vellichor.
 
 35
-00:03:46,570 --> 00:03:48,980
-Well, we'll find out
-at the end of the programme.
+00:03:16,730 --> 00:03:19,140
+Well, we'll find out at the end of the programme.
 
 36
-00:03:49,470 --> 00:03:53,160
-Listening to Michael Rosen's list –
-funky, reeking,
+00:03:19,630 --> 00:03:23,320
+Listening to Michael Rosen's list – funky, reeking,
 
 37
-00:03:53,170 --> 00:03:56,330
-humming and the rest –
-you might think English is good
+00:03:23,330 --> 00:03:26,490
+humming and the rest – you might think English is good
 
 38
-00:03:56,340 --> 00:04:01,800
-at describing smells, but in fact, all
-those words really mean is bad smelling.
+00:03:26,500 --> 00:03:31,960
+at describing smells, but in fact, all those words really mean is bad smelling.
 
 39
-00:04:02,050 --> 00:04:06,360
-In English, we often describe smells
-by comparing them to other objects.
+00:03:32,210 --> 00:03:36,520
+In English, we often describe smells by comparing them to other objects.
 
 40
-00:04:06,630 --> 00:04:09,780
-For example, something nice
-might smell like a rose,
+00:03:36,790 --> 00:03:39,940
+For example, something nice might smell like a rose,
 
 41
-00:04:09,870 --> 00:04:11,560
+00:03:40,030 --> 00:03:41,720
 while something bad might smell
 
 42
-00:04:11,590 --> 00:04:16,750
-like rotten eggs, but there are few words
-to describe the actual smell itself.
+00:03:41,750 --> 00:03:46,910
+like rotten eggs, but there are few words to describe the actual smell itself.
 
 43
-00:04:16,770 --> 00:04:19,990
+00:03:46,930 --> 00:03:50,150
 Oxford University psychologist Asifa Majid
 
 44
-00:04:20,010 --> 00:04:22,860
-has researched
-the subject of smell extensively.
+00:03:50,170 --> 00:03:53,020
+has researched the subject of smell extensively.
 
 45
-00:04:23,410 --> 00:04:26,610
-Here, she tells Michael Rosen
-a little of what she's found out
+00:03:53,570 --> 00:03:56,770
+Here, she tells Michael Rosen a little of what she's found out
 
 46
-00:04:26,630 --> 00:04:29,420
+00:03:56,790 --> 00:03:59,580
 on BBC Radio 4 programme Word of Mouth.
 
 47
-00:04:29,610 --> 00:04:32,920
-So, if we think about things
-like stinky or fragrant,
+00:03:59,770 --> 00:04:03,080
+So, if we think about things like stinky or fragrant,
 
 48
-00:04:33,330 --> 00:04:36,140
-they're definitely telling us
-that something is good or bad.
+00:04:03,490 --> 00:04:06,300
+they're definitely telling us that something is good or bad.
 
 49
-00:04:36,370 --> 00:04:38,140
+00:04:06,530 --> 00:04:08,300
 But unlike colour terms,
 
 50
-00:04:38,170 --> 00:04:41,060
-it doesn't really seem to be about
-the object it's describing.
+00:04:08,330 --> 00:04:11,220
+it doesn't really seem to be about the object it's describing.
 
 51
-00:04:41,080 --> 00:04:42,770
+00:04:11,240 --> 00:04:12,930
 It seems to be a subjective thing.
 
 52
-00:04:42,790 --> 00:04:47,680
-I could say, "Oh this perfume
-you think is really fragrant,
+00:04:12,950 --> 00:04:17,840
+I could say, "Oh this perfume you think is really fragrant,
 
 53
-00:04:47,770 --> 00:04:50,500
+00:04:17,930 --> 00:04:20,660
 I think is stinky," and both can be true.
 
 54
-00:04:50,850 --> 00:04:53,800
-Describing smell is not like
-describing other senses.
+00:04:21,010 --> 00:04:23,960
+Describing smell is not like describing other senses.
 
 55
-00:04:54,250 --> 00:04:58,360
-I might think a perfume is stinky,
-an adjective meaning bad smelling,
+00:04:24,410 --> 00:04:28,520
+I might think a perfume is stinky, an adjective meaning bad smelling,
 
 56
-00:04:58,510 --> 00:05:03,140
-while Neil might find the same perfume
-fragrant, meaning pleasant smelling.
+00:04:28,670 --> 00:04:33,300
+while Neil might find the same perfume fragrant, meaning pleasant smelling.
 
 57
-00:05:03,450 --> 00:05:04,500
+00:04:33,610 --> 00:04:34,660
 Both can be true.
 
 58
-00:05:04,710 --> 00:05:08,490
-The point is that neither stinky
-nor fragrant say anything specific
+00:04:34,870 --> 00:04:38,650
+The point is that neither stinky nor fragrant say anything specific
 
 59
-00:05:08,510 --> 00:05:10,590
+00:04:38,670 --> 00:04:40,750
 about the perfume's actual smell.
 
 60
-00:05:10,610 --> 00:05:13,240
+00:04:40,770 --> 00:04:43,400
 With our sense of taste, it's different.
 
 61
-00:05:13,470 --> 00:05:17,610
-Words like spicy, sweet
-or salty create a common idea
+00:04:43,630 --> 00:04:47,770
+Words like spicy, sweet or salty create a common idea
 
 62
-00:05:17,630 --> 00:05:20,780
-that we can all agree on,
-but that's not the case for smells.
+00:04:47,790 --> 00:04:50,940
+that we can all agree on, but that's not the case for smells.
 
 63
-00:05:21,430 --> 00:05:24,640
-Asifa thinks this is because,
-unlike tastes and colours,
+00:04:51,590 --> 00:04:54,800
+Asifa thinks this is because, unlike tastes and colours,
 
 64
-00:05:25,130 --> 00:05:26,640
+00:04:55,290 --> 00:04:56,800
 smell words are subjective –
 
 65
-00:05:26,930 --> 00:05:31,060
-they're based on personal opinions
-and feelings rather than objective truth.
+00:04:57,090 --> 00:05:01,220
+they're based on personal opinions and feelings rather than objective truth.
 
 66
-00:05:31,230 --> 00:05:35,680
-This might explain why our attitude
-to talking about smells is so different.
+00:05:01,390 --> 00:05:05,840
+This might explain why our attitude to talking about smells is so different.
 
 67
-00:05:35,970 --> 00:05:37,190
+00:05:06,130 --> 00:05:07,350
 Here's Asifa again,
 
 68
-00:05:37,210 --> 00:05:42,020
-sharing some examples of how we talk
-about smells with BBC Radio 4.
+00:05:07,370 --> 00:05:12,180
+sharing some examples of how we talk about smells with BBC Radio 4.
 
 69
-00:05:42,210 --> 00:05:45,970
-So, if we compare how often
-people talk about visual things,
+00:05:12,370 --> 00:05:16,130
+So, if we compare how often people talk about visual things,
 
 70
-00:05:45,990 --> 00:05:48,200
+00:05:16,150 --> 00:05:18,360
 or auditory things, or tastes or smells,
 
 71
-00:05:48,220 --> 00:05:51,610
-what we find is we talk
-a lot about what we see
+00:05:18,380 --> 00:05:21,770
+what we find is we talk a lot about what we see
 
 72
-00:05:51,630 --> 00:05:54,120
+00:05:21,790 --> 00:05:24,280
 and very rarely about what we smell.
 
 73
-00:05:54,350 --> 00:05:59,280
-Young children in the UK are often
-interested in the sense of smell
+00:05:24,510 --> 00:05:29,440
+Young children in the UK are often interested in the sense of smell
 
 74
-00:05:59,310 --> 00:06:02,750
-and they'll remark on it,
-and the parent will shut it down.
+00:05:29,470 --> 00:05:32,910
+and they'll remark on it, and the parent will shut it down.
 
 75
-00:06:02,780 --> 00:06:04,540
+00:05:32,940 --> 00:05:34,700
 They'll say, "That's disgusting!
 
 76
-00:06:04,610 --> 00:06:05,340
+00:05:34,770 --> 00:05:35,500
 Put it down."
 
 77
-00:06:05,370 --> 00:06:09,810
-Asifa's research shows that,
-here in the UK at least, people talk
+00:05:35,530 --> 00:05:39,970
+Asifa's research shows that, here in the UK at least, people talk
 
 78
-00:06:09,830 --> 00:06:13,680
-about visual or auditory things much
-more than they talk about smells.
+00:05:39,990 --> 00:05:43,840
+about visual or auditory things much more than they talk about smells.
 
 79
-00:06:14,070 --> 00:06:16,980
-The adjective visual
-means related to seeing,
+00:05:44,230 --> 00:05:47,140
+The adjective visual means related to seeing,
 
 80
-00:06:17,210 --> 00:06:19,600
+00:05:47,370 --> 00:05:49,760
 and auditory means related to hearing.
 
 81
-00:06:19,830 --> 00:06:23,320
-The adjective for things related
-to smelling is olfactory.
+00:05:49,990 --> 00:05:53,480
+The adjective for things related to smelling is olfactory.
 
 82
-00:06:23,970 --> 00:06:26,900
-Maybe this is because of how
-we're raised by our parents.
+00:05:54,130 --> 00:05:57,060
+Maybe this is because of how we're raised by our parents.
 
 83
-00:06:27,190 --> 00:06:31,040
-When children start talking about smells,
-especially unpleasant ones,
+00:05:57,350 --> 00:06:01,200
+When children start talking about smells, especially unpleasant ones,
 
 84
-00:06:31,230 --> 00:06:34,220
-parents often react by shutting
-the conversation down.
+00:06:01,390 --> 00:06:04,380
+parents often react by shutting the conversation down.
 
 85
-00:06:34,450 --> 00:06:37,740
-The phrase to shut something
-down means to stop it.
+00:06:04,610 --> 00:06:07,900
+The phrase to shut something down means to stop it.
 
 86
-00:06:37,930 --> 00:06:41,260
-Along with other European languages,
-English doesn't have much
+00:06:08,090 --> 00:06:11,420
+Along with other European languages, English doesn't have much
 
 87
-00:06:41,280 --> 00:06:45,160
-vocabulary dedicated to the different
-qualities of actual smells.
+00:06:11,440 --> 00:06:15,320
+vocabulary dedicated to the different qualities of actual smells.
 
 88
-00:06:45,570 --> 00:06:49,380
-There are many ways of talking about
-smells, especially unpleasant ones,
+00:06:15,730 --> 00:06:19,540
+There are many ways of talking about smells, especially unpleasant ones,
 
 89
-00:06:49,450 --> 00:06:53,020
-but only a few words which describe
-actual smells themselves.
+00:06:19,610 --> 00:06:23,180
+but only a few words which describe actual smells themselves.
 
 90
-00:06:53,330 --> 00:06:56,860
-A good example of a word
-which does this is musty –
+00:06:23,490 --> 00:06:27,020
+A good example of a word which does this is musty –
 
 91
-00:06:56,880 --> 00:07:00,620
-a damp, stale smell
-you might find in an old bookshop.
+00:06:27,040 --> 00:06:30,780
+a damp, stale smell you might find in an old bookshop.
 
 92
-00:07:00,790 --> 00:07:03,470
-And Neil, that reminds
-me of your question.
+00:06:30,950 --> 00:06:33,630
+And Neil, that reminds me of your question.
 
 93
-00:07:03,490 --> 00:07:04,380
+00:06:33,650 --> 00:06:34,540
 That's right.
 
 94
-00:07:04,400 --> 00:07:08,940
-I asked you what the word is,
-which means the smell of old books.
+00:06:34,560 --> 00:06:39,100
+I asked you what the word is, which means the smell of old books.
 
 95
-00:07:09,430 --> 00:07:11,400
+00:06:39,590 --> 00:06:41,560
 I said it was vellichor.
 
 96
-00:07:11,830 --> 00:07:14,760
+00:06:41,990 --> 00:06:44,920
 Well, Georgie, you are absolutely right.
 
 97
-00:07:14,790 --> 00:07:15,340
+00:06:44,950 --> 00:06:45,500
 Yay!
 
 98
-00:07:15,610 --> 00:07:19,500
-Petrichor, as you said earlier,
-is the smell of the earth after rain.
+00:06:45,770 --> 00:06:49,660
+Petrichor, as you said earlier, is the smell of the earth after rain.
 
 99
-00:07:19,770 --> 00:07:22,960
-And nidor is the smell of cooking
-meat and fat.
+00:06:49,930 --> 00:06:53,120
+And nidor is the smell of cooking meat and fat.
 
 100
-00:07:23,390 --> 00:07:26,460
-OK. It's time for a recap
-of the vocabulary we've learned.
+00:06:53,550 --> 00:06:56,620
+OK. It's time for a recap of the vocabulary we've learned.
 
 101
-00:07:26,870 --> 00:07:30,120
+00:06:57,030 --> 00:07:00,280
 The adjective stinky means foul smelling,
 
 102
-00:07:30,210 --> 00:07:32,880
-while the adjective fragrant
-means pleasant smelling.
+00:07:00,370 --> 00:07:03,040
+while the adjective fragrant means pleasant smelling.
 
 103
-00:07:32,900 --> 00:07:36,470
-Subjective things are based
-on your own personal opinions
+00:07:03,060 --> 00:07:06,630
+Subjective things are based on your own personal opinions
 
 104
-00:07:36,490 --> 00:07:39,200
+00:07:06,650 --> 00:07:09,360
 and feelings rather than objective facts.
 
 105
-00:07:39,630 --> 00:07:42,800
-The adjective visual describes
-things related to seeing,
+00:07:09,790 --> 00:07:12,960
+The adjective visual describes things related to seeing,
 
 106
-00:07:42,990 --> 00:07:45,320
+00:07:13,150 --> 00:07:15,480
 while auditory means related to hearing.
 
 107
-00:07:45,690 --> 00:07:48,680
-Things related to smelling
-are called olfactory.
+00:07:15,850 --> 00:07:18,840
+Things related to smelling are called olfactory.
 
 108
-00:07:49,010 --> 00:07:53,020
-And finally, the phrasal verb to shut
-something down means to stop it.
+00:07:19,170 --> 00:07:23,180
+And finally, the phrasal verb to shut something down means to stop it.
 
 109
-00:07:53,310 --> 00:07:55,120
+00:07:23,470 --> 00:07:25,280
 Once again, our six minutes are up,
 
 110
-00:07:55,130 --> 00:07:57,820
-but there's still time
-to head over to our website,
+00:07:25,290 --> 00:07:27,980
+but there's still time to head over to our website,
 
 111
-00:07:57,890 --> 00:07:59,810
+00:07:28,050 --> 00:07:29,970
 bbclearningenglish.com,
 
 112
-00:07:59,820 --> 00:08:03,900
-for a quiz and worksheet containing
-all the vocabulary we've discussed.
+00:07:29,980 --> 00:07:34,060
+for a quiz and worksheet containing all the vocabulary we've discussed.
 
 113
-00:08:04,170 --> 00:08:05,100
+00:07:34,330 --> 00:07:35,260
 See you again soon!
 
 114
-00:08:05,230 --> 00:08:06,500
+00:07:35,390 --> 00:07:36,660
 But for now, it's goodbye.
 
 115
-00:08:06,990 --> 00:08:07,540
+00:07:37,150 --> 00:07:37,700
 Goodbye!
-

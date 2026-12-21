@@ -1,508 +1,431 @@
 1
-00:02:04,570 --> 00:02:11,100
-Hello, this is 6 Minute English
-from BBC Learning English.
+00:01:33,930 --> 00:01:40,460
+Hello, this is 6 Minute English from BBC Learning English.
 
 2
-00:02:11,120 --> 00:02:11,600
+00:01:40,480 --> 00:01:40,960
 I'm Neil.
 
 3
-00:02:11,870 --> 00:02:12,820
+00:01:41,230 --> 00:01:42,180
 And I'm Pippa.
 
 4
-00:02:13,230 --> 00:02:16,500
-Sharing your Netflix password,
-lying about your age
+00:01:42,590 --> 00:01:45,860
+Sharing your Netflix password, lying about your age
 
 5
-00:02:16,520 --> 00:02:20,780
-or not paying the bus fare are a few
-examples of cheating in daily life.
+00:01:45,880 --> 00:01:50,140
+or not paying the bus fare are a few examples of cheating in daily life.
 
 6
-00:02:20,990 --> 00:02:24,560
-But there's one place where cheating
-is usually considered wrong,
+00:01:50,350 --> 00:01:53,920
+But there's one place where cheating is usually considered wrong,
 
 7
-00:02:24,590 --> 00:02:25,560
+00:01:53,950 --> 00:01:54,920
 and that's sport.
 
 8
-00:02:25,580 --> 00:02:29,540
-Cheating in sport through
-the use of performance-enhancing drugs,
+00:01:54,940 --> 00:01:58,900
+Cheating in sport through the use of performance-enhancing drugs,
 
 9
-00:02:29,730 --> 00:02:33,080
-informally called doping,
-is normally considered wrong.
+00:01:59,090 --> 00:02:02,440
+informally called doping, is normally considered wrong.
 
 10
-00:02:33,470 --> 00:02:36,520
-Just ask American cycling
-legend Lance Armstrong,
+00:02:02,830 --> 00:02:05,880
+Just ask American cycling legend Lance Armstrong,
 
 11
-00:02:36,890 --> 00:02:40,080
-who was thrown out of the sport
-for using banned substances.
+00:02:06,250 --> 00:02:09,440
+who was thrown out of the sport for using banned substances.
 
 12
-00:02:40,650 --> 00:02:43,380
-But earlier this year,
-a sporting event took place
+00:02:10,010 --> 00:02:12,740
+But earlier this year, a sporting event took place
 
 13
-00:02:43,410 --> 00:02:46,920
-which turned the debate about
-drugs in sport upside down.
+00:02:12,770 --> 00:02:16,280
+which turned the debate about drugs in sport upside down.
 
 14
-00:02:47,110 --> 00:02:51,630
-Here's Asma Khalid from BBC World
-Service's The Global Story to explain:
+00:02:16,470 --> 00:02:20,990
+Here's Asma Khalid from BBC World Service's The Global Story to explain:
 
 15
-00:02:51,650 --> 00:02:56,930
-This weekend, elite athletes from around
-the world are descending on Las Vegas,
+00:02:21,010 --> 00:02:26,290
+This weekend, elite athletes from around the world are descending on Las Vegas,
 
 16
-00:02:56,950 --> 00:03:02,420
-Nevada, for the first-of-its-kind sporting
-competition known as The Enhanced Games.
+00:02:26,310 --> 00:02:31,780
+Nevada, for the first-of-its-kind sporting competition known as The Enhanced Games.
 
 17
-00:03:02,750 --> 00:03:06,840
-It's kind of like the Olympics, but only
-for swimming, sprinting and weightlifting.
+00:02:32,110 --> 00:02:36,200
+It's kind of like the Olympics, but only for swimming, sprinting and weightlifting.
 
 18
-00:03:07,150 --> 00:03:09,400
+00:02:36,510 --> 00:02:38,760
 The aim is to break world records.
 
 19
-00:03:09,510 --> 00:03:12,300
-In fact, some of these competitors
-are former Olympians –
+00:02:38,870 --> 00:02:41,660
+In fact, some of these competitors are former Olympians –
 
 20
-00:03:12,670 --> 00:03:15,520
-medallists battling it out
-for money and glory.
+00:02:42,030 --> 00:02:44,880
+medallists battling it out for money and glory.
 
 21
-00:03:15,810 --> 00:03:18,520
+00:02:45,170 --> 00:02:47,880
 But there's one big difference...
 
 22
-00:03:18,540 --> 00:03:22,950
-The big difference is that The
-Enhanced Games allow athletes
+00:02:47,900 --> 00:02:52,310
+The big difference is that The Enhanced Games allow athletes
 
 23
-00:03:22,970 --> 00:03:27,080
-to use performance-enhancing drugs
-that are banned in professional sports.
+00:02:52,330 --> 00:02:56,440
+to use performance-enhancing drugs that are banned in professional sports.
 
 24
-00:03:27,590 --> 00:03:30,420
-In these games, nicknamed
-The Doping Olympics,
+00:02:56,950 --> 00:02:59,780
+In these games, nicknamed The Doping Olympics,
 
 25
-00:03:30,770 --> 00:03:34,400
-steroids, growth hormones
-and stimulants are all OK.
+00:03:00,130 --> 00:03:03,760
+steroids, growth hormones and stimulants are all OK.
 
 26
-00:03:34,830 --> 00:03:36,420
+00:03:04,190 --> 00:03:05,780
 You're a big sports fan, Neil.
 
 27
-00:03:36,510 --> 00:03:40,000
-Would you enjoy watching a sport
-where the athletes have taken drugs?
+00:03:05,870 --> 00:03:09,360
+Would you enjoy watching a sport where the athletes have taken drugs?
 
 28
-00:03:40,210 --> 00:03:41,600
+00:03:09,570 --> 00:03:10,960
 No, I wouldn't.
 
 29
-00:03:41,670 --> 00:03:43,440
+00:03:11,030 --> 00:03:12,800
 I really don't think that's fair.
 
 30
-00:03:43,510 --> 00:03:46,550
-I think we need to know
-that all the athletes start
+00:03:12,870 --> 00:03:15,910
+I think we need to know that all the athletes start
 
 31
-00:03:46,560 --> 00:03:48,740
+00:03:15,920 --> 00:03:18,100
 and compete from the same level.
 
 32
-00:03:49,150 --> 00:03:51,000
+00:03:18,510 --> 00:03:20,360
 Yeah, I guess that makes sense.
 
 33
-00:03:51,030 --> 00:03:55,330
-I don't really watch that many sports so I
-guess I wouldn't notice the difference,
+00:03:20,390 --> 00:03:24,690
+I don't really watch that many sports so I guess I wouldn't notice the difference,
 
 34
-00:03:55,350 --> 00:03:58,200
-but if you're really into sport
-you care about the rules, right?
+00:03:24,710 --> 00:03:27,560
+but if you're really into sport you care about the rules, right?
 
 35
-00:03:58,220 --> 00:03:59,240
+00:03:27,580 --> 00:03:28,600
 Yes, absolutely.
 
 36
-00:03:59,570 --> 00:04:04,680
-And in this episode we'll dive into the
-controversial world of The Enhanced Games,
+00:03:28,930 --> 00:03:34,040
+And in this episode we'll dive into the controversial world of The Enhanced Games,
 
 37
-00:04:04,910 --> 00:04:07,980
-learning some useful new words
-and phrases along the way.
+00:03:34,270 --> 00:03:37,340
+learning some useful new words and phrases along the way.
 
 38
-00:04:08,190 --> 00:04:10,310
-And remember, you'll
-find all the vocabulary,
+00:03:37,550 --> 00:03:39,670
+And remember, you'll find all the vocabulary,
 
 39
-00:04:10,330 --> 00:04:14,910
-plus a quiz and a worksheet,
-on our website, bbclearningenglish.com.
+00:03:39,690 --> 00:03:44,270
+plus a quiz and a worksheet, on our website, bbclearningenglish.com.
 
 40
-00:04:14,930 --> 00:04:17,460
+00:03:44,290 --> 00:03:46,820
 But now I have a question for you, Neil.
 
 41
-00:04:17,890 --> 00:04:21,280
-You mentioned the famous
-sporting cheat Lance Armstrong,
+00:03:47,250 --> 00:03:50,640
+You mentioned the famous sporting cheat Lance Armstrong,
 
 42
-00:04:21,670 --> 00:04:23,750
+00:03:51,030 --> 00:03:53,110
 but how many times did Lance
 
 43
-00:04:23,770 --> 00:04:29,060
-Armstrong win the famous race, the Tour de
-France, before he was finally caught out?
+00:03:53,130 --> 00:03:58,420
+Armstrong win the famous race, the Tour de France, before he was finally caught out?
 
 44
-00:04:29,410 --> 00:04:33,580
+00:03:58,770 --> 00:04:02,940
 Was it: a) five, b) six, or c) seven?
 
 45
-00:04:34,070 --> 00:04:39,120
-Ooh... Well, it was a lot,
-so I think I'll go for c) seven.
+00:04:03,430 --> 00:04:08,480
+Ooh... Well, it was a lot, so I think I'll go for c) seven.
 
 46
-00:04:39,230 --> 00:04:41,870
-Well, we'll find out the answer
-at the end of the programme.
+00:04:08,590 --> 00:04:11,230
+Well, we'll find out the answer at the end of the programme.
 
 47
-00:04:41,890 --> 00:04:46,980
-Now, it's no exaggeration to say that The
-Enhanced Games are controversial.
+00:04:11,250 --> 00:04:16,340
+Now, it's no exaggeration to say that The Enhanced Games are controversial.
 
 48
-00:04:47,710 --> 00:04:51,270
-After all, organisations like
-the World Anti-Doping Agency
+00:04:17,070 --> 00:04:20,630
+After all, organisations like the World Anti-Doping Agency
 
 49
-00:04:51,290 --> 00:04:55,200
-have spent decades fighting
-performance-enhancing drugs in sport.
+00:04:20,650 --> 00:04:24,560
+have spent decades fighting performance-enhancing drugs in sport.
 
 50
-00:04:55,930 --> 00:05:00,660
-Here's BBC sports editor Dan Roan on World
-Service programme The Global Story.
+00:04:25,290 --> 00:04:30,020
+Here's BBC sports editor Dan Roan on World Service programme The Global Story.
 
 51
-00:05:00,810 --> 00:05:02,550
-I think it's fair to say
-it's one of the most divisive
+00:04:30,170 --> 00:04:31,910
+I think it's fair to say it's one of the most divisive
 
 52
-00:05:02,570 --> 00:05:07,160
-and controversial events that the world
-of sport has seen for a long time.
+00:04:31,930 --> 00:04:36,520
+and controversial events that the world of sport has seen for a long time.
 
 53
-00:05:07,180 --> 00:05:10,410
-It's an event where
-performance-enhancing drugs,
+00:04:36,540 --> 00:04:39,770
+It's an event where performance-enhancing drugs,
 
 54
-00:05:10,430 --> 00:05:13,010
-banned elsewhere
-in mainstream sport of course,
+00:04:39,790 --> 00:04:42,370
+banned elsewhere in mainstream sport of course,
 
 55
-00:05:13,030 --> 00:05:18,180
-are actually allowed to be taken by the
-competitors under medical supervision.
+00:04:42,390 --> 00:04:47,540
+are actually allowed to be taken by the competitors under medical supervision.
 
 56
-00:05:18,750 --> 00:05:21,930
-Dan Roan says, "It's fair
-to say The Enhanced Games
+00:04:48,110 --> 00:04:51,290
+Dan Roan says, "It's fair to say The Enhanced Games
 
 57
-00:05:21,950 --> 00:05:25,470
-are controversial." He uses
-the phrase it's fair to say
+00:04:51,310 --> 00:04:54,830
+are controversial." He uses the phrase it's fair to say
 
 58
-00:05:25,490 --> 00:05:29,640
-to introduce a statement that he considers
-to be balanced and reasonable –
+00:04:54,850 --> 00:04:59,000
+to introduce a statement that he considers to be balanced and reasonable –
 
 59
-00:05:29,770 --> 00:05:31,400
+00:04:59,130 --> 00:05:00,760
 that the games are controversial.
 
 60
-00:05:31,890 --> 00:05:34,760
+00:05:01,250 --> 00:05:04,120
 Dan also describes the games as divisive –
 
 61
-00:05:34,950 --> 00:05:38,840
-an adjective that means causing
-a lot of disagreement between people.
+00:05:04,310 --> 00:05:08,200
+an adjective that means causing a lot of disagreement between people.
 
 62
-00:05:39,350 --> 00:05:41,060
+00:05:08,710 --> 00:05:10,420
 Much of this disagreement is about
 
 63
-00:05:41,090 --> 00:05:43,700
-the use of performance-enhancing
-drugs themselves.
+00:05:10,450 --> 00:05:13,060
+the use of performance-enhancing drugs themselves.
 
 64
-00:05:44,050 --> 00:05:47,190
-The Games' organisers point
-out that all drugs are approved
+00:05:13,410 --> 00:05:16,550
+The Games' organisers point out that all drugs are approved
 
 65
-00:05:47,210 --> 00:05:51,920
-by the US Food and Drug Agency and taken
-openly under medical supervision,
+00:05:16,570 --> 00:05:21,280
+by the US Food and Drug Agency and taken openly under medical supervision,
 
 66
-00:05:52,290 --> 00:05:55,340
-which they say makes them safer
-than when they are taken secretly
+00:05:21,650 --> 00:05:24,700
+which they say makes them safer than when they are taken secretly
 
 67
-00:05:55,370 --> 00:05:56,800
+00:05:24,730 --> 00:05:26,160
 at competitions elsewhere.
 
 68
-00:05:57,210 --> 00:05:59,100
+00:05:26,570 --> 00:05:28,460
 But there are many critics too,
 
 69
-00:05:59,190 --> 00:06:02,870
-as Dan Roan outlined to BBC
-World Service's The Global Story.
+00:05:28,550 --> 00:05:32,230
+as Dan Roan outlined to BBC World Service's The Global Story.
 
 70
-00:06:02,890 --> 00:06:07,290
-But the critics, of course,
-say that this crosses an ethical line,
+00:05:32,250 --> 00:05:36,650
+But the critics, of course, say that this crosses an ethical line,
 
 71
-00:06:07,310 --> 00:06:10,640
-that it sets a dreadful example
-because it risks normalising doping.
+00:05:36,670 --> 00:05:40,000
+that it sets a dreadful example because it risks normalising doping.
 
 72
-00:06:10,950 --> 00:06:13,060
-It could harm the integrity,
-therefore, of sport,
+00:05:40,310 --> 00:05:42,420
+It could harm the integrity, therefore, of sport,
 
 73
-00:06:13,090 --> 00:06:15,820
-and it could be dangerous
-to the health of those taking part.
+00:05:42,450 --> 00:05:45,180
+and it could be dangerous to the health of those taking part.
 
 74
-00:06:16,010 --> 00:06:19,600
-For the Games' critics,
-doping crosses an ethical line.
+00:05:45,370 --> 00:05:48,960
+For the Games' critics, doping crosses an ethical line.
 
 75
-00:06:19,870 --> 00:06:22,490
-The phrase to cross the line
-means to start behaving
+00:05:49,230 --> 00:05:51,850
+The phrase to cross the line means to start behaving
 
 76
-00:06:22,500 --> 00:06:24,860
+00:05:51,860 --> 00:05:54,220
 in a way that's not socially acceptable.
 
 77
-00:06:25,350 --> 00:06:28,120
-These critics say the Games
-set a bad example,
+00:05:54,710 --> 00:05:57,480
+These critics say the Games set a bad example,
 
 78
-00:06:28,310 --> 00:06:31,500
-meaning that they encourage
-others to behave badly as well.
+00:05:57,670 --> 00:06:00,860
+meaning that they encourage others to behave badly as well.
 
 79
-00:06:31,520 --> 00:06:32,620
+00:06:00,880 --> 00:06:01,980
 Why is that, Pippa?
 
 80
-00:06:32,640 --> 00:06:35,230
+00:06:02,000 --> 00:06:04,590
 Well, it's because critics argue the games
 
 81
-00:06:35,250 --> 00:06:38,060
-normalise the use of performance
-drugs in sport.
+00:06:04,610 --> 00:06:07,420
+normalise the use of performance drugs in sport.
 
 82
-00:06:38,350 --> 00:06:39,830
+00:06:07,710 --> 00:06:09,190
 If you normalise something,
 
 83
-00:06:39,850 --> 00:06:43,520
-you treat it as normal or acceptable
-when previously it wasn't.
+00:06:09,210 --> 00:06:12,880
+you treat it as normal or acceptable when previously it wasn't.
 
 84
-00:06:43,570 --> 00:06:48,060
-But with arguments strongly held on both
-sides, the debate is far from over.
+00:06:12,930 --> 00:06:17,420
+But with arguments strongly held on both sides, the debate is far from over.
 
 85
-00:06:48,330 --> 00:06:51,960
-So Neil, have you changed your opinion
-after hearing both sides of the story?
+00:06:17,690 --> 00:06:21,320
+So Neil, have you changed your opinion after hearing both sides of the story?
 
 86
-00:06:52,370 --> 00:06:53,780
+00:06:21,730 --> 00:06:23,140
 No, I haven't.
 
 87
-00:06:53,930 --> 00:06:56,180
+00:06:23,290 --> 00:06:25,540
 I think it's just not fair,
 
 88
-00:06:56,250 --> 00:06:58,800
-and I think if you're not fair
-in sport, what's the point?
+00:06:25,610 --> 00:06:28,160
+and I think if you're not fair in sport, what's the point?
 
 89
-00:06:58,820 --> 00:07:02,200
-Well, let's hear the answer
-to my quiz question, Neil.
+00:06:28,180 --> 00:06:31,560
+Well, let's hear the answer to my quiz question, Neil.
 
 90
-00:07:02,650 --> 00:07:07,520
-I asked you how many times Lance
-Armstrong won the Tour de France,
+00:06:32,010 --> 00:06:36,880
+I asked you how many times Lance Armstrong won the Tour de France,
 
 91
-00:07:07,950 --> 00:07:14,460
-and it was c) seven times,
-consecutively between 1999 and 2005.
+00:06:37,310 --> 00:06:43,820
+and it was c) seven times, consecutively between 1999 and 2005.
 
 92
-00:07:14,750 --> 00:07:18,400
-Of course, we now know that there
-were performance-enhancing drugs involved.
+00:06:44,110 --> 00:06:47,760
+Of course, we now know that there were performance-enhancing drugs involved.
 
 93
-00:07:18,590 --> 00:07:18,990
+00:06:47,950 --> 00:06:48,350
 OK.
 
 94
-00:07:19,000 --> 00:07:23,100
-So, now it's time to recap the vocabulary
-we've learned, starting with doping –
+00:06:48,360 --> 00:06:52,460
+So, now it's time to recap the vocabulary we've learned, starting with doping –
 
 95
-00:07:23,310 --> 00:07:27,070
-using banned drugs to perform
-better in sporting competitions.
+00:06:52,670 --> 00:06:56,430
+using banned drugs to perform better in sporting competitions.
 
 96
-00:07:27,090 --> 00:07:29,850
+00:06:56,450 --> 00:06:59,210
 You can use the phrase it's fair to say
 
 97
-00:07:29,870 --> 00:07:34,040
-to introduce a statement you consider
-to be balanced, reasonable or true.
+00:06:59,230 --> 00:07:03,400
+to introduce a statement you consider to be balanced, reasonable or true.
 
 98
-00:07:34,250 --> 00:07:37,940
-If something is divisive,
-it causes disagreement between people.
+00:07:03,610 --> 00:07:07,300
+If something is divisive, it causes disagreement between people.
 
 99
-00:07:38,430 --> 00:07:43,100
-The idiom cross the line means to start
-behaving in an unacceptable way.
+00:07:07,790 --> 00:07:12,460
+The idiom cross the line means to start behaving in an unacceptable way.
 
 100
-00:07:43,370 --> 00:07:44,920
+00:07:12,730 --> 00:07:14,280
 If you set a bad example,
 
 101
-00:07:45,010 --> 00:07:48,280
-you behave in a way that encourages
-others to behave badly.
+00:07:14,370 --> 00:07:17,640
+you behave in a way that encourages others to behave badly.
 
 102
-00:07:48,650 --> 00:07:51,350
+00:07:18,010 --> 00:07:20,710
 And finally, to normalise something means
 
 103
-00:07:51,370 --> 00:07:55,000
-to treat it as normal or acceptable
-when previously it wasn't.
+00:07:20,730 --> 00:07:24,360
+to treat it as normal or acceptable when previously it wasn't.
 
 104
-00:07:55,020 --> 00:07:58,800
-OK. Once again, our six minutes are up,
-but if you'd like to practise
+00:07:24,380 --> 00:07:28,160
+OK. Once again, our six minutes are up, but if you'd like to practise
 
 105
-00:07:58,820 --> 00:08:03,840
-more, you'll find a quiz and worksheet
-on our website, bbclearningenglish.com.
+00:07:28,180 --> 00:07:33,200
+more, you'll find a quiz and worksheet on our website, bbclearningenglish.com.
 
 106
-00:08:03,950 --> 00:08:04,840
+00:07:33,310 --> 00:07:34,200
 See you again soon.
 
 107
-00:08:05,010 --> 00:08:06,280
+00:07:34,370 --> 00:07:35,640
 But for now, it's goodbye.
 
 108
-00:08:06,530 --> 00:08:07,040
+00:07:35,890 --> 00:07:36,400
 Bye!
-

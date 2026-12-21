@@ -1,450 +1,383 @@
 1
-00:02:04,530 --> 00:02:11,900
-Hello, this is 6 Minute English
-from BBC Learning English.
+00:01:31,570 --> 00:01:38,940
+Hello, this is 6 Minute English from BBC Learning English.
 
 2
-00:02:12,010 --> 00:02:12,620
+00:01:39,050 --> 00:01:39,660
 I'm Phil.
 
 3
-00:02:12,750 --> 00:02:13,580
+00:01:39,790 --> 00:01:40,620
 And I'm Becca.
 
 4
-00:02:14,490 --> 00:02:17,420
-Sending emails is a big
-part of modern work,
+00:01:41,530 --> 00:01:44,460
+Sending emails is a big part of modern work,
 
 5
-00:02:17,440 --> 00:02:20,300
-and most people try
-to write emails politely.
+00:01:44,480 --> 00:01:47,340
+and most people try to write emails politely.
 
 6
-00:02:20,970 --> 00:02:22,820
+00:01:48,010 --> 00:01:49,860
 Most, but not all!
 
 7
-00:02:23,330 --> 00:02:28,180
-Recently, BBC Radio 4 programme
-All in the Mind asked listeners
+00:01:50,370 --> 00:01:55,220
+Recently, BBC Radio 4 programme All in the Mind asked listeners
 
 8
-00:02:28,200 --> 00:02:31,240
-to tell them what
-they find rude in emails.
+00:01:55,240 --> 00:01:58,280
+to tell them what they find rude in emails.
 
 9
-00:02:31,770 --> 00:02:33,790
+00:01:58,810 --> 00:02:00,830
 Here, presenter Claudia Hammond
 
 10
-00:02:33,810 --> 00:02:38,700
-and guest Pete Olusoga discuss
-what listeners had to say:
+00:02:00,850 --> 00:02:05,740
+and guest Pete Olusoga discuss what listeners had to say:
 
 11
-00:02:39,010 --> 00:02:43,090
-Rachel in Manchester says what annoys
-her is people who start their emails
+00:02:06,050 --> 00:02:10,130
+Rachel in Manchester says what annoys her is people who start their emails
 
 12
-00:02:43,110 --> 00:02:46,520
-with just your name and without
-a simple greeting like 'hi'.
+00:02:10,150 --> 00:02:13,560
+with just your name and without a simple greeting like 'hi'.
 
 13
-00:02:46,830 --> 00:02:49,160
+00:02:13,870 --> 00:02:16,200
 She says the unnecessary formality always
 
 14
-00:02:49,190 --> 00:02:51,740
-has the effect of putting
-her immediately on the defensive.
+00:02:16,230 --> 00:02:18,780
+has the effect of putting her immediately on the defensive.
 
 15
-00:02:51,770 --> 00:02:55,520
-We've got an anonymous one here,
-who recently received a single emoji
+00:02:18,810 --> 00:02:22,560
+We've got an anonymous one here, who recently received a single emoji
 
 16
-00:02:55,550 --> 00:02:58,300
-in response to a carefully
-considered and worded email.
+00:02:22,590 --> 00:02:25,340
+in response to a carefully considered and worded email.
 
 17
-00:02:58,330 --> 00:03:01,850
-One listener doesn't
-like emails which start
+00:02:25,370 --> 00:02:28,890
+One listener doesn't like emails which start
 
 18
-00:03:01,870 --> 00:03:05,300
-with just her name because they put
-her on the defensive.
+00:02:28,910 --> 00:02:32,340
+with just her name because they put her on the defensive.
 
 19
-00:03:05,650 --> 00:03:09,790
-The phrase to put someone
-on the defensive means to do
+00:02:32,690 --> 00:02:36,830
+The phrase to put someone on the defensive means to do
 
 20
-00:03:09,810 --> 00:03:13,500
-or say something which makes
-them feel threatened or unsure.
+00:02:36,850 --> 00:02:40,540
+or say something which makes them feel threatened or unsure.
 
 21
-00:03:14,190 --> 00:03:17,460
-Another listener found it rude
-when their email was answered
+00:02:41,230 --> 00:02:44,500
+Another listener found it rude when their email was answered
 
 22
-00:03:17,480 --> 00:03:21,390
-with a single emoji,
-and I think that would annoy me too.
+00:02:44,520 --> 00:02:48,430
+with a single emoji, and I think that would annoy me too.
 
 23
-00:03:21,410 --> 00:03:26,360
-These emails are examples
-of people being uncivil –
+00:02:48,450 --> 00:02:53,400
+These emails are examples of people being uncivil –
 
 24
-00:03:26,810 --> 00:03:29,760
+00:02:53,850 --> 00:02:56,800
 an adjective meaning rude or impolite.
 
 25
-00:03:30,430 --> 00:03:33,900
-And just to note, the noun
-that goes with this is incivility.
+00:02:57,470 --> 00:03:00,940
+And just to note, the noun that goes with this is incivility.
 
 26
-00:03:34,130 --> 00:03:39,930
-In this episode, we'll be hearing more
-about rude emails at work and, as usual,
+00:03:01,170 --> 00:03:06,970
+In this episode, we'll be hearing more about rude emails at work and, as usual,
 
 27
-00:03:39,950 --> 00:03:42,400
-we'll be learning some
-useful new vocabulary,
+00:03:06,990 --> 00:03:09,440
+we'll be learning some useful new vocabulary,
 
 28
-00:03:42,770 --> 00:03:47,770
-all of which you can find on our website,
-bbclearningenglish.com.
+00:03:09,810 --> 00:03:14,810
+all of which you can find on our website, bbclearningenglish.com.
 
 29
-00:03:47,780 --> 00:03:50,300
-But first, I have a question
-for you, Phil.
+00:03:14,820 --> 00:03:17,340
+But first, I have a question for you, Phil.
 
 30
-00:03:50,320 --> 00:03:56,340
-Last year, thousands of US government
-workers received an email requiring them
+00:03:17,360 --> 00:03:23,380
+Last year, thousands of US government workers received an email requiring them
 
 31
-00:03:56,360 --> 00:03:59,740
-to justify their job
-by listing five things
+00:03:23,400 --> 00:03:26,780
+to justify their job by listing five things
 
 32
-00:03:59,760 --> 00:04:02,950
-they had accomplished
-that week… or resign.
+00:03:26,800 --> 00:03:29,990
+they had accomplished that week… or resign.
 
 33
-00:04:02,970 --> 00:04:05,110
+00:03:30,010 --> 00:03:32,150
 But who sent this email?
 
 34
-00:04:05,120 --> 00:04:11,770
-Was it: a) Donald Trump,
-b) JD Vance, or c) Elon Musk?
+00:03:32,160 --> 00:03:38,810
+Was it: a) Donald Trump, b) JD Vance, or c) Elon Musk?
 
 35
-00:04:11,790 --> 00:04:16,220
+00:03:38,830 --> 00:03:43,260
 Ooh, I don't know... Maybe JD Vance?
 
 36
-00:04:16,250 --> 00:04:19,500
+00:03:43,290 --> 00:03:46,540
 We'll find out later in the programme.
 
 37
-00:04:19,530 --> 00:04:23,810
-Now, according to some psychologists,
-rudeness in emails is based
+00:03:46,570 --> 00:03:50,850
+Now, according to some psychologists, rudeness in emails is based
 
 38
-00:04:23,830 --> 00:04:27,640
-on a fight-or-flight response
-humans feel when stressed.
+00:03:50,870 --> 00:03:54,680
+on a fight-or-flight response humans feel when stressed.
 
 39
-00:04:28,310 --> 00:04:32,430
-Here, psychologist Dr Emma
-Russell explains these responses
+00:03:55,350 --> 00:03:59,470
+Here, psychologist Dr Emma Russell explains these responses
 
 40
-00:04:32,450 --> 00:04:35,460
+00:03:59,490 --> 00:04:02,500
 for BBC Radio 4's All in the Mind.
 
 41
-00:04:35,910 --> 00:04:42,060
-So, a fight response is usually when we
-try to dominate or belittle other people.
+00:04:02,950 --> 00:04:09,100
+So, a fight response is usually when we try to dominate or belittle other people.
 
 42
-00:04:42,150 --> 00:04:48,840
-Emails that are hostile in tone and
-language, or even cc'ing senior personnel
+00:04:09,190 --> 00:04:15,880
+Emails that are hostile in tone and language, or even cc'ing senior personnel
 
 43
-00:04:48,870 --> 00:04:52,660
-in on the message in order to elevate
-an issue and put someone in their place.
+00:04:15,910 --> 00:04:19,700
+in on the message in order to elevate an issue and put someone in their place.
 
 44
-00:04:52,730 --> 00:04:55,620
-Then the flight response
-is when people try
+00:04:19,770 --> 00:04:22,660
+Then the flight response is when people try
 
 45
-00:04:55,650 --> 00:04:58,140
-to protect themselves
-by withdrawing or avoiding.
+00:04:22,690 --> 00:04:25,180
+to protect themselves by withdrawing or avoiding.
 
 46
-00:04:58,370 --> 00:05:00,620
+00:04:25,410 --> 00:04:27,660
 They won't reply, or if they do reply,
 
 47
-00:05:00,650 --> 00:05:03,860
-maybe they don't answer
-all of the points in the email.
+00:04:27,690 --> 00:04:30,900
+maybe they don't answer all of the points in the email.
 
 48
-00:05:03,880 --> 00:05:05,800
-They're just trying
-to get it off their plate.
+00:04:30,920 --> 00:04:32,840
+They're just trying to get it off their plate.
 
 49
-00:05:06,110 --> 00:05:09,150
-The fight response can make
-us belittle someone –
+00:04:33,150 --> 00:04:36,190
+The fight response can make us belittle someone –
 
 50
-00:05:09,170 --> 00:05:12,440
+00:04:36,210 --> 00:04:39,480
 make them feel inferior or unimportant.
 
 51
-00:05:12,930 --> 00:05:15,560
+00:04:39,970 --> 00:04:42,600
 For example, a boss sends a group email
 
 52
-00:05:15,590 --> 00:05:19,640
-in which they give someone else
-the credit for the work you did.
+00:04:42,630 --> 00:04:46,680
+in which they give someone else the credit for the work you did.
 
 53
-00:05:20,130 --> 00:05:24,830
-The boss wants to put you in your place –
-an idiom meaning
+00:04:47,170 --> 00:04:51,870
+The boss wants to put you in your place – an idiom meaning
 
 54
-00:05:24,850 --> 00:05:29,440
-to show someone that they are less
-important than they think they are.
+00:04:51,890 --> 00:04:56,480
+to show someone that they are less important than they think they are.
 
 55
-00:05:29,730 --> 00:05:31,760
+00:04:56,770 --> 00:04:58,800
 The flight response, meanwhile,
 
 56
-00:05:32,070 --> 00:05:37,840
-can be seen when co-workers ignore your
-message or give a quick, unhelpful reply.
+00:04:59,110 --> 00:05:04,880
+can be seen when co-workers ignore your message or give a quick, unhelpful reply.
 
 57
-00:05:38,630 --> 00:05:43,330
-Such colleagues want to get work off
-their plate – another idiom, meaning
+00:05:05,670 --> 00:05:10,370
+Such colleagues want to get work off their plate – another idiom, meaning
 
 58
-00:05:43,350 --> 00:05:48,620
-to remove tasks from your own workload and
-give them to someone else to deal with.
+00:05:10,390 --> 00:05:15,660
+to remove tasks from your own workload and give them to someone else to deal with.
 
 59
-00:05:48,870 --> 00:05:51,940
+00:05:15,910 --> 00:05:18,980
 Unfortunately, when stressed and working
 
 60
-00:05:51,970 --> 00:05:56,400
-to a deadline it's hard to make
-sure all your emails are polite.
+00:05:19,010 --> 00:05:23,440
+to a deadline it's hard to make sure all your emails are polite.
 
 61
-00:05:56,630 --> 00:06:01,720
-That's what Emma Russell said when she
-spoke to BBC Radio 4's All in the Mind.
+00:05:23,670 --> 00:05:28,760
+That's what Emma Russell said when she spoke to BBC Radio 4's All in the Mind.
 
 62
-00:06:01,750 --> 00:06:04,500
-Because we're operating
-in these environments
+00:05:28,790 --> 00:05:31,540
+Because we're operating in these environments
 
 63
-00:06:04,530 --> 00:06:06,380
+00:05:31,570 --> 00:05:33,420
 where we are all quite frazzled,
 
 64
-00:06:06,410 --> 00:06:09,680
-we are more at risk of engaging
-in incivility.
+00:05:33,450 --> 00:05:36,720
+we are more at risk of engaging in incivility.
 
 65
-00:06:10,370 --> 00:06:13,600
-We're more likely to be uncivil
-when we're frazzled –
+00:05:37,410 --> 00:05:40,640
+We're more likely to be uncivil when we're frazzled –
 
 66
-00:06:13,830 --> 00:06:15,830
+00:05:40,870 --> 00:05:42,870
 an informal adjective describing
 
 67
-00:06:15,850 --> 00:06:21,220
-feeling tired or anxious because you're
-doing too many things at the same time.
+00:05:42,890 --> 00:05:48,260
+feeling tired or anxious because you're doing too many things at the same time.
 
 68
-00:06:21,550 --> 00:06:23,600
+00:05:48,590 --> 00:05:50,640
 Luckily, there are ways to help.
 
 69
-00:06:23,950 --> 00:06:28,690
-If you feel angry when writing an email,
-pause before you hit send.
+00:05:50,990 --> 00:05:55,730
+If you feel angry when writing an email, pause before you hit send.
 
 70
-00:06:28,710 --> 00:06:33,980
-One day it might save
-your friendship or even your job!
+00:05:55,750 --> 00:06:01,020
+One day it might save your friendship or even your job!
 
 71
-00:06:34,430 --> 00:06:34,940
+00:06:01,470 --> 00:06:01,980
 OK.
 
 72
-00:06:34,950 --> 00:06:42,100
-Becca, I'm going to politely ask you to
-please reveal the answer to your question.
+00:06:01,990 --> 00:06:09,140
+Becca, I'm going to politely ask you to please reveal the answer to your question.
 
 73
-00:06:42,250 --> 00:06:43,440
+00:06:09,290 --> 00:06:10,480
 Of course, Phil.
 
 74
-00:06:43,930 --> 00:06:48,420
-I asked you who sent
-the email requiring workers
+00:06:10,970 --> 00:06:15,460
+I asked you who sent the email requiring workers
 
 75
-00:06:48,440 --> 00:06:51,520
+00:06:15,480 --> 00:06:18,560
 to justify their employment or resign.
 
 76
-00:06:51,710 --> 00:06:55,640
-I said that I thought
-it might have been JD Vance.
+00:06:18,750 --> 00:06:22,680
+I said that I thought it might have been JD Vance.
 
 77
-00:06:55,660 --> 00:06:59,880
-Well, we're not going to fire you,
-Phil, but you are wrong.
+00:06:22,700 --> 00:06:26,920
+Well, we're not going to fire you, Phil, but you are wrong.
 
 78
-00:06:59,970 --> 00:07:02,440
+00:06:27,010 --> 00:06:29,480
 The correct answer was Elon Musk.
 
 79
-00:07:02,910 --> 00:07:03,420
+00:06:29,950 --> 00:06:30,460
 OK.
 
 80
-00:07:03,710 --> 00:07:07,700
-Let's recap the vocabulary we've
-learnt, starting with the idiom
+00:06:30,750 --> 00:06:34,740
+Let's recap the vocabulary we've learnt, starting with the idiom
 
 81
-00:07:08,050 --> 00:07:13,060
-put someone on the defensive, meaning
-to make someone feel threatened or unsure.
+00:06:35,090 --> 00:06:40,100
+put someone on the defensive, meaning to make someone feel threatened or unsure.
 
 82
-00:07:13,670 --> 00:07:20,240
-The adjective uncivil means impolite, and
-we have a similar noun that's incivility.
+00:06:40,710 --> 00:06:47,280
+The adjective uncivil means impolite, and we have a similar noun that's incivility.
 
 83
-00:07:20,630 --> 00:07:24,990
-To belittle someone means to make
-them feel inferior or unimportant.
+00:06:47,670 --> 00:06:52,030
+To belittle someone means to make them feel inferior or unimportant.
 
 84
-00:07:25,000 --> 00:07:27,460
+00:06:52,040 --> 00:06:54,500
 If you put someone in their place,
 
 85
-00:07:27,770 --> 00:07:31,680
-you show them that they're
-not as important as they think they are.
+00:06:54,810 --> 00:06:58,720
+you show them that they're not as important as they think they are.
 
 86
-00:07:31,830 --> 00:07:35,710
-To get something off your plate
-means to give someone else a task
+00:06:58,870 --> 00:07:02,750
+To get something off your plate means to give someone else a task
 
 87
-00:07:35,730 --> 00:07:38,780
-or problem instead of dealing
-with it yourself.
+00:07:02,770 --> 00:07:05,820
+or problem instead of dealing with it yourself.
 
 88
-00:07:39,450 --> 00:07:41,940
+00:07:06,490 --> 00:07:08,980
 And finally, if you're frazzled,
 
 89
-00:07:41,950 --> 00:07:45,760
-you feel tired or anxious
-because you're doing too much.
+00:07:08,990 --> 00:07:12,800
+you feel tired or anxious because you're doing too much.
 
 90
-00:07:46,370 --> 00:07:49,090
+00:07:13,410 --> 00:07:16,130
 Once again, our six minutes are up.
 
 91
-00:07:49,110 --> 00:07:52,440
-If you want to know more about
-communication at work,
+00:07:16,150 --> 00:07:19,480
+If you want to know more about communication at work,
 
 92
-00:07:52,650 --> 00:07:54,880
+00:07:19,690 --> 00:07:21,920
 check out our series Office English.
 
 93
-00:07:55,190 --> 00:08:00,280
-It's on our website, along with a quiz
-and a worksheet for this episode,
+00:07:22,230 --> 00:07:27,320
+It's on our website, along with a quiz and a worksheet for this episode,
 
 94
-00:08:00,730 --> 00:08:04,080
+00:07:27,770 --> 00:07:31,120
 and that's bbclearningenglish.com.
 
 95
-00:08:04,510 --> 00:08:05,940
+00:07:31,550 --> 00:07:32,980
 But now it's goodbye.
 
 96
-00:08:06,170 --> 00:08:06,640
+00:07:33,210 --> 00:07:33,680
 Bye!
-

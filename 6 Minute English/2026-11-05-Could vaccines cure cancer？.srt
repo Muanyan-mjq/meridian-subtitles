@@ -1,523 +1,447 @@
 1
-00:02:00,000 --> 00:02:02,800
-Phil, have you had many
-vaccines in your life?
+00:02:24,290 --> 00:02:27,090
+Phil, have you had many vaccines in your life?
 
 2
-00:02:02,890 --> 00:02:05,820
-So, these are injections
-to protect you from diseases.
+00:02:27,180 --> 00:02:30,110
+So, these are injections to protect you from diseases.
 
 3
-00:02:06,450 --> 00:02:07,800
+00:02:30,740 --> 00:02:32,090
 Oh, I've had loads.
 
 4
-00:02:08,410 --> 00:02:10,620
-I had all the ones
-you have when you’re a child,
+00:02:32,700 --> 00:02:34,910
+I had all the ones you have when you’re a child,
 
 5
-00:02:10,670 --> 00:02:14,800
-but I've also had some for travelling and
-working abroad so… yeah, I've had lots.
+00:02:34,960 --> 00:02:39,090
+but I've also had some for travelling and working abroad so… yeah, I've had lots.
 
 6
-00:02:14,820 --> 00:02:15,920
+00:02:39,110 --> 00:02:40,210
 OK.
 
 7
-00:02:15,940 --> 00:02:20,460
-Well, many of us will have had vaccines
-to stop us getting common diseases such
+00:02:40,230 --> 00:02:44,750
+Well, many of us will have had vaccines to stop us getting common diseases such
 
 8
-00:02:20,480 --> 00:02:22,380
+00:02:44,770 --> 00:02:46,670
 as flu or Covid 19,
 
 9
-00:02:22,730 --> 00:02:26,300
-but could injections help us fight
-more complicated diseases too?
+00:02:47,020 --> 00:02:50,590
+but could injections help us fight more complicated diseases too?
 
 10
-00:02:26,710 --> 00:02:30,620
-In this episode of 6 Minute English,
-we'll be looking at some new research
+00:02:51,000 --> 00:02:54,910
+In this episode of 6 Minute English, we'll be looking at some new research
 
 11
-00:02:30,640 --> 00:02:33,160
+00:02:54,930 --> 00:02:57,450
 that has scientists very excited,
 
 12
-00:02:33,190 --> 00:02:36,980
-and we'll be asking the question,
-'Could vaccines cure cancer?'
+00:02:57,480 --> 00:03:01,270
+and we'll be asking the question, 'Could vaccines cure cancer?'
 
 13
-00:02:38,330 --> 00:02:41,290
-OK. Let's start
-with a quiz question, Phil.
+00:03:02,620 --> 00:03:05,580
+OK. Let's start with a quiz question, Phil.
 
 14
-00:02:41,310 --> 00:02:45,300
-There are lots of different types of
-cancer affecting many parts of the body,
+00:03:05,600 --> 00:03:09,590
+There are lots of different types of cancer affecting many parts of the body,
 
 15
-00:02:45,330 --> 00:02:47,650
-but according to the World
-Health Organisation,
+00:03:09,620 --> 00:03:11,940
+but according to the World Health Organisation,
 
 16
-00:02:47,670 --> 00:02:50,760
+00:03:11,960 --> 00:03:15,050
 what is the most common cancer worldwide?
 
 17
-00:02:50,850 --> 00:02:56,230
-Is it: a) lung cancer,
-b) skin cancer, or c) stomach cancer?
+00:03:15,140 --> 00:03:20,520
+Is it: a) lung cancer, b) skin cancer, or c) stomach cancer?
 
 18
-00:02:56,260 --> 00:02:57,640
+00:03:20,550 --> 00:03:21,930
 Well, I don't know.
 
 19
-00:02:58,630 --> 00:03:01,180
+00:03:22,920 --> 00:03:25,470
 I'm going to guess b) skin cancer.
 
 20
-00:03:01,630 --> 00:03:04,260
-Well, we'll find out the answer
-at the end of the programme.
+00:03:25,920 --> 00:03:28,550
+Well, we'll find out the answer at the end of the programme.
 
 21
-00:03:04,950 --> 00:03:05,330
+00:03:29,240 --> 00:03:29,620
 Right.
 
 22
-00:03:05,340 --> 00:03:10,600
-Now, this idea of a vaccine that could
-cure cancer sounds really interesting.
+00:03:29,630 --> 00:03:34,890
+Now, this idea of a vaccine that could cure cancer sounds really interesting.
 
 23
-00:03:10,630 --> 00:03:12,600
-Could you tell us a bit
-more about it, Georgie?
+00:03:34,920 --> 00:03:36,890
+Could you tell us a bit more about it, Georgie?
 
 24
-00:03:12,750 --> 00:03:14,270
+00:03:37,040 --> 00:03:38,560
 Well, scientists have been trying
 
 25
-00:03:14,280 --> 00:03:16,980
-to develop a cancer vaccine
-for quite a long time.
+00:03:38,570 --> 00:03:41,270
+to develop a cancer vaccine for quite a long time.
 
 26
-00:03:17,090 --> 00:03:19,600
-If you think about many
-existing cancer treatments,
+00:03:41,380 --> 00:03:43,890
+If you think about many existing cancer treatments,
 
 27
-00:03:19,630 --> 00:03:24,040
-such as radiotherapy and chemotherapy,
-these have quite a few side effects.
+00:03:43,920 --> 00:03:48,330
+such as radiotherapy and chemotherapy, these have quite a few side effects.
 
 28
-00:03:24,490 --> 00:03:26,450
+00:03:48,780 --> 00:03:50,740
 But the idea is that a cancer vaccine
 
 29
-00:03:26,470 --> 00:03:28,890
-would help the body's
-natural immune system help
+00:03:50,760 --> 00:03:53,180
+would help the body's natural immune system help
 
 30
-00:03:28,910 --> 00:03:33,300
-fight the disease, which could have fewer
-side effects and also be more effective.
+00:03:53,200 --> 00:03:57,590
+fight the disease, which could have fewer side effects and also be more effective.
 
 31
-00:03:34,070 --> 00:03:35,420
+00:03:58,360 --> 00:03:59,710
 Scientists are particularly hopeful
 
 32
-00:03:35,440 --> 00:03:38,660
-about a new vaccine developed
-to treat skin cancer.
+00:03:59,730 --> 00:04:02,950
+about a new vaccine developed to treat skin cancer.
 
 33
-00:03:39,570 --> 00:03:44,320
-BBC Radio 4 programme Inside Science has
-been hearing about the latest research.
+00:04:03,860 --> 00:04:08,610
+BBC Radio 4 programme Inside Science has been hearing about the latest research.
 
 34
-00:03:44,890 --> 00:03:48,660
-Cancer cell biologist Anne Willis
-spoke to presenter Tom Whipple.
+00:04:09,180 --> 00:04:12,950
+Cancer cell biologist Anne Willis spoke to presenter Tom Whipple.
 
 35
-00:03:49,230 --> 00:03:53,000
-I guess this moment has been quite a long
-time coming, hasn't it?
+00:04:13,520 --> 00:04:17,290
+I guess this moment has been quite a long time coming, hasn't it?
 
 36
-00:03:53,020 --> 00:03:55,360
-There's been some false
-dawns in cancer vaccines.
+00:04:17,310 --> 00:04:19,650
+There's been some false dawns in cancer vaccines.
 
 37
-00:03:56,070 --> 00:03:58,230
-I mean, there's
-been a lot of work in this space,
+00:04:20,360 --> 00:04:22,520
+I mean, there's been a lot of work in this space,
 
 38
-00:03:58,250 --> 00:04:01,790
-and it's all been very encouraging,
-particularly in the animal models,
+00:04:22,540 --> 00:04:26,080
+and it's all been very encouraging, particularly in the animal models,
 
 39
-00:04:01,810 --> 00:04:05,520
-but getting this to translate
-into humans can be a much harder,
+00:04:26,100 --> 00:04:29,810
+but getting this to translate into humans can be a much harder,
 
 40
-00:04:05,540 --> 00:04:09,180
-longer process, so it's very exciting
-that there's this breakthrough –
+00:04:29,830 --> 00:04:33,470
+longer process, so it's very exciting that there's this breakthrough –
 
 41
-00:04:09,200 --> 00:04:11,180
-apparent breakthrough –
-that's come through today.
+00:04:33,490 --> 00:04:35,470
+apparent breakthrough – that's come through today.
 
 42
-00:04:11,830 --> 00:04:14,190
-Tom says that the development
-of the cancer
+00:04:36,120 --> 00:04:38,480
+Tom says that the development of the cancer
 
 43
-00:04:14,210 --> 00:04:17,490
+00:04:38,500 --> 00:04:41,780
 vaccine has been a long time coming,
 
 44
-00:04:17,510 --> 00:04:21,210
-and this means that it's taken
-a lot of time to achieve.
+00:04:41,800 --> 00:04:45,500
+and this means that it's taken a lot of time to achieve.
 
 45
-00:04:21,230 --> 00:04:22,180
+00:04:45,520 --> 00:04:46,470
 Yes.
 
 46
-00:04:22,450 --> 00:04:26,280
-Tom also says there have been some
-false dawns, an expression meaning
+00:04:46,740 --> 00:04:50,570
+Tom also says there have been some false dawns, an expression meaning
 
 47
-00:04:26,310 --> 00:04:29,860
-that something looks like it's
-improving when it's actually not.
+00:04:50,600 --> 00:04:54,150
+that something looks like it's improving when it's actually not.
 
 48
-00:04:30,710 --> 00:04:34,340
-Anne says there's
-been a lot of work in this space.
+00:04:55,000 --> 00:04:58,630
+Anne says there's been a lot of work in this space.
 
 49
-00:04:35,170 --> 00:04:37,880
+00:04:59,460 --> 00:05:02,170
 Space here means field of research –
 
 50
-00:04:37,970 --> 00:04:41,720
-so, in this context,
-research into cancer vaccines.
+00:05:02,260 --> 00:05:06,010
+so, in this context, research into cancer vaccines.
 
 51
-00:04:42,450 --> 00:04:44,960
-Scientists think
-they might have made a breakthrough.
+00:05:06,740 --> 00:05:09,250
+Scientists think they might have made a breakthrough.
 
 52
-00:04:45,270 --> 00:04:47,440
-That means they've made
-significant progress.
+00:05:09,560 --> 00:05:11,730
+That means they've made significant progress.
 
 53
-00:04:47,470 --> 00:04:51,100
-And Georgie, these vaccines
-that we're talking about,
+00:05:11,760 --> 00:05:15,390
+And Georgie, these vaccines that we're talking about,
 
 54
-00:04:51,570 --> 00:04:55,040
-they aren't quite like the ones
-that we're all familiar with, are they?
+00:05:15,860 --> 00:05:19,330
+they aren't quite like the ones that we're all familiar with, are they?
 
 55
-00:04:55,060 --> 00:04:59,260
-This isn't a vaccine to prevent
-you from getting skin cancer, is it?
+00:05:19,350 --> 00:05:23,550
+This isn't a vaccine to prevent you from getting skin cancer, is it?
 
 56
-00:04:59,310 --> 00:04:59,680
+00:05:23,600 --> 00:05:23,970
 No.
 
 57
-00:04:59,700 --> 00:05:04,360
-The vaccine being tested is used to treat
-people after they've had a tumour removed.
+00:05:23,990 --> 00:05:28,650
+The vaccine being tested is used to treat people after they've had a tumour removed.
 
 58
-00:05:04,730 --> 00:05:08,160
-It's used to target any cancer cells
-that have been spread around the body,
+00:05:29,020 --> 00:05:32,450
+It's used to target any cancer cells that have been spread around the body,
 
 59
-00:05:08,190 --> 00:05:10,320
+00:05:32,480 --> 00:05:34,610
 to stop the cancer from coming back,
 
 60
-00:05:10,610 --> 00:05:14,110
-and the vaccine is made specially
-for each patient by looking
+00:05:34,900 --> 00:05:38,400
+and the vaccine is made specially for each patient by looking
 
 61
-00:05:14,130 --> 00:05:17,220
-at the cancerous cells
-in the tumour that's been removed.
+00:05:38,420 --> 00:05:41,510
+at the cancerous cells in the tumour that's been removed.
 
 62
-00:05:18,270 --> 00:05:21,960
-Anne Willis explained more to BBC
-Radio 4's Inside Science.
+00:05:42,560 --> 00:05:46,250
+Anne Willis explained more to BBC Radio 4's Inside Science.
 
 63
-00:05:22,390 --> 00:05:24,590
-So, cancer cells are very different
-from normal cells.
+00:05:46,680 --> 00:05:48,880
+So, cancer cells are very different from normal cells.
 
 64
-00:05:24,610 --> 00:05:25,940
+00:05:48,900 --> 00:05:50,230
 They contain lots of mutations.
 
 65
-00:05:26,270 --> 00:05:28,810
-So, you sequence
-the DNA of the cancer cell
+00:05:50,560 --> 00:05:53,100
+So, you sequence the DNA of the cancer cell
 
 66
-00:05:28,830 --> 00:05:30,840
-to work out how it's
-different from a normal cell.
+00:05:53,120 --> 00:05:55,130
+to work out how it's different from a normal cell.
 
 67
-00:05:30,870 --> 00:05:34,840
-And then, particularly for the bits
-of the cancer that's different
+00:05:55,160 --> 00:05:59,130
+And then, particularly for the bits of the cancer that's different
 
 68
-00:05:34,870 --> 00:05:38,220
-on the surface of the cell,
-you take those bits of DNA
+00:05:59,160 --> 00:06:02,510
+on the surface of the cell, you take those bits of DNA
 
 69
-00:05:38,250 --> 00:05:41,150
-and then you put them
-into the RNA vaccine,
+00:06:02,540 --> 00:06:05,440
+and then you put them into the RNA vaccine,
 
 70
-00:05:41,170 --> 00:05:43,530
-and then they'll make
-these bits of proteins
+00:06:05,460 --> 00:06:07,820
+and then they'll make these bits of proteins
 
 71
-00:05:43,550 --> 00:05:45,310
+00:06:07,840 --> 00:06:09,600
 that get recognised by the immune system.
 
 72
-00:05:45,330 --> 00:05:49,140
-So, it's a way of priming
-the immune system to the cancer.
+00:06:09,620 --> 00:06:13,430
+So, it's a way of priming the immune system to the cancer.
 
 73
-00:05:49,290 --> 00:05:52,590
-Anne is saying
-that the scientists work out what
+00:06:13,580 --> 00:06:16,880
+Anne is saying that the scientists work out what
 
 74
-00:05:52,610 --> 00:05:57,380
-in the cancer cells is different
-and put these bits into the vaccine.
+00:06:16,900 --> 00:06:21,670
+in the cancer cells is different and put these bits into the vaccine.
 
 75
-00:05:57,750 --> 00:05:58,240
+00:06:22,040 --> 00:06:22,530
 Right.
 
 76
-00:05:58,370 --> 00:06:02,400
-The vaccine then becomes a way of priming
-the immune system to cancer.
+00:06:22,660 --> 00:06:26,690
+The vaccine then becomes a way of priming the immune system to cancer.
 
 77
-00:06:02,710 --> 00:06:05,120
+00:06:27,000 --> 00:06:29,410
 If you prime something, you get it ready.
 
 78
-00:06:05,350 --> 00:06:08,270
-The vaccine basically helps
-the immune system get better
+00:06:29,640 --> 00:06:32,560
+The vaccine basically helps the immune system get better
 
 79
-00:06:08,290 --> 00:06:11,600
-at recognising and fighting
-cancer cells in the body.
+00:06:32,580 --> 00:06:35,890
+at recognising and fighting cancer cells in the body.
 
 80
-00:06:12,550 --> 00:06:16,200
-Now, that sounds like some
-really clever science here.
+00:06:36,840 --> 00:06:40,490
+Now, that sounds like some really clever science here.
 
 81
-00:06:17,090 --> 00:06:19,240
+00:06:41,380 --> 00:06:43,530
 Could it make a big difference, Georgie?
 
 82
-00:06:19,590 --> 00:06:22,940
-Well, more trials are needed,
-but scientists are hopeful.
+00:06:43,880 --> 00:06:47,230
+Well, more trials are needed, but scientists are hopeful.
 
 83
-00:06:23,190 --> 00:06:27,680
-Here's Anne Willis again talking to Tom
-Whipple, presenter of Inside Science.
+00:06:47,480 --> 00:06:51,970
+Here's Anne Willis again talking to Tom Whipple, presenter of Inside Science.
 
 84
-00:06:28,170 --> 00:06:29,140
+00:06:52,460 --> 00:06:53,430
 Are you excited?
 
 85
-00:06:29,630 --> 00:06:30,560
+00:06:53,920 --> 00:06:54,850
 Oh, I mean, very!
 
 86
-00:06:30,610 --> 00:06:31,640
+00:06:54,900 --> 00:06:55,930
 I'm just, you know… anything
 
 87
-00:06:31,660 --> 00:06:35,330
-that will improve lives of cancer
-patients is always wonderful.
+00:06:55,950 --> 00:06:59,620
+that will improve lives of cancer patients is always wonderful.
 
 88
-00:06:35,350 --> 00:06:36,710
+00:06:59,640 --> 00:07:01,000
 And actually, seeing
 
 89
-00:06:36,730 --> 00:06:39,380
-that this extraordinary technology is,
-sort of, starting
+00:07:01,020 --> 00:07:03,670
+that this extraordinary technology is, sort of, starting
 
 90
-00:06:39,400 --> 00:06:42,000
-to reach its promise –
-this is very exciting for everybody.
+00:07:03,690 --> 00:07:06,290
+to reach its promise – this is very exciting for everybody.
 
 91
-00:06:42,630 --> 00:06:44,320
+00:07:06,920 --> 00:07:08,610
 So, Anne is excited.
 
 92
-00:06:44,750 --> 00:06:48,140
-She says that after a long time
-working on this technology,
+00:07:09,040 --> 00:07:12,430
+She says that after a long time working on this technology,
 
 93
-00:06:48,160 --> 00:06:50,760
+00:07:12,450 --> 00:07:15,050
 it's starting to reach its promise.
 
 94
-00:06:50,780 --> 00:06:54,440
+00:07:15,070 --> 00:07:18,730
 And promise here means positive potential.
 
 95
-00:06:55,790 --> 00:06:59,180
-OK. Phil, I think it's time I
-revealed the answer to my question.
+00:07:20,080 --> 00:07:23,470
+OK. Phil, I think it's time I revealed the answer to my question.
 
 96
-00:06:59,450 --> 00:07:01,240
+00:07:23,740 --> 00:07:25,530
 I asked you, "What is the most common
 
 97
-00:07:01,250 --> 00:07:05,210
-form of cancer worldwide?"
-You said skin cancer,
+00:07:25,540 --> 00:07:29,500
+form of cancer worldwide?" You said skin cancer,
 
 98
-00:07:05,260 --> 00:07:07,890
+00:07:29,550 --> 00:07:32,180
 but the answer is actually lung cancer.
 
 99
-00:07:08,300 --> 00:07:13,220
-In 2024, there were an estimated
-2.4 million cases worldwide,
+00:07:32,590 --> 00:07:37,510
+In 2024, there were an estimated 2.4 million cases worldwide,
 
 100
-00:07:13,240 --> 00:07:15,210
-according to the World
-Health Organisation.
+00:07:37,530 --> 00:07:39,500
+according to the World Health Organisation.
 
 101
-00:07:15,680 --> 00:07:16,270
+00:07:39,970 --> 00:07:40,560
 OK.
 
 102
-00:07:16,660 --> 00:07:19,870
-Let's recap the vocabulary
-we learned in this programme,
+00:07:40,950 --> 00:07:44,160
+Let's recap the vocabulary we learned in this programme,
 
 103
-00:07:20,540 --> 00:07:21,910
+00:07:44,830 --> 00:07:46,200
 starting with the expression
 
 104
-00:07:21,930 --> 00:07:28,080
-a long time coming, which means something
-has taken a long time to achieve.
+00:07:46,220 --> 00:07:52,370
+a long time coming, which means something has taken a long time to achieve.
 
 105
-00:07:28,100 --> 00:07:33,290
-A false dawn is when something appears
-to be improving, when it actually isn't.
+00:07:52,390 --> 00:07:57,580
+A false dawn is when something appears to be improving, when it actually isn't.
 
 106
-00:07:34,080 --> 00:07:36,990
+00:07:58,370 --> 00:08:01,280
 Space can mean field of research.
 
 107
-00:07:37,620 --> 00:07:41,350
-A breakthrough refers to making
-significant progress with something.
+00:08:01,910 --> 00:08:05,640
+A breakthrough refers to making significant progress with something.
 
 108
-00:07:41,640 --> 00:07:44,850
+00:08:05,930 --> 00:08:09,140
 If you prime something, you get it ready.
 
 109
-00:07:45,320 --> 00:07:48,210
+00:08:09,610 --> 00:08:12,500
 And promise can mean positive potential.
 
 110
-00:07:48,780 --> 00:07:51,250
+00:08:13,070 --> 00:08:15,540
 Once again, our six minutes are up.
 
 111
-00:07:51,380 --> 00:07:54,600
-Test what you've learned
-with the worksheet on our website.
+00:08:15,670 --> 00:08:18,890
+Test what you've learned with the worksheet on our website.
 
 112
-00:07:54,620 --> 00:07:57,910
+00:08:18,910 --> 00:08:22,200
 And that's bbclearningenglish.com.
-

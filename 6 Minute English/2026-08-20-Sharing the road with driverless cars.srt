@@ -1,491 +1,415 @@
 1
-00:02:04,750 --> 00:02:12,140
-Hello, this is 6 Minute English
-from BBC Learning English.
+00:01:34,250 --> 00:01:41,640
+Hello, this is 6 Minute English from BBC Learning English.
 
 2
-00:02:12,210 --> 00:02:12,760
+00:01:41,710 --> 00:01:42,260
 I'm Phil.
 
 3
-00:02:13,090 --> 00:02:14,100
+00:01:42,590 --> 00:01:43,600
 And I'm Pippa.
 
 4
-00:02:14,250 --> 00:02:18,200
-Here at 6 Minute English,
-we love discussing new tech.
+00:01:43,750 --> 00:01:47,700
+Here at 6 Minute English, we love discussing new tech.
 
 5
-00:02:18,350 --> 00:02:23,520
-One of the most controversial technologies
-of recent years is driverless cars,
+00:01:47,850 --> 00:01:53,020
+One of the most controversial technologies of recent years is driverless cars,
 
 6
-00:02:23,930 --> 00:02:29,520
-also known as self-driving cars,
-autonomous cars or robotaxis.
+00:01:53,430 --> 00:01:59,020
+also known as self-driving cars, autonomous cars or robotaxis.
 
 7
-00:02:29,540 --> 00:02:33,900
-Many people say they wouldn't feel
-safe in a car without a human driver,
+00:01:59,040 --> 00:02:03,400
+Many people say they wouldn't feel safe in a car without a human driver,
 
 8
-00:02:33,970 --> 00:02:37,240
-but there are concerns
-from other road users too –
+00:02:03,470 --> 00:02:06,740
+but there are concerns from other road users too –
 
 9
-00:02:37,690 --> 00:02:39,960
+00:02:07,190 --> 00:02:09,460
 pedestrians, runners and cyclists.
 
 10
-00:02:40,310 --> 00:02:42,780
-How will driverless
-cars interact with them?
+00:02:09,810 --> 00:02:12,280
+How will driverless cars interact with them?
 
 11
-00:02:43,170 --> 00:02:45,510
+00:02:12,670 --> 00:02:15,010
 It's a problem Professor Stephen Brewster,
 
 12
-00:02:45,530 --> 00:02:48,380
-from Glasgow University,
-has been working on.
+00:02:15,030 --> 00:02:17,880
+from Glasgow University, has been working on.
 
 13
-00:02:48,690 --> 00:02:52,360
-He explained more to BBC World
-Service programme Tech Life.
+00:02:18,190 --> 00:02:21,860
+He explained more to BBC World Service programme Tech Life.
 
 14
-00:02:52,670 --> 00:02:55,630
-If you're outside a vehicle right now,
-you can see the driver inside the vehicle,
+00:02:22,170 --> 00:02:25,130
+If you're outside a vehicle right now, you can see the driver inside the vehicle,
 
 15
-00:02:55,650 --> 00:02:58,550
-you can wave to them, they can see you,
-you can make eye contact.
+00:02:25,150 --> 00:02:28,050
+you can wave to them, they can see you, you can make eye contact.
 
 16
-00:02:58,570 --> 00:03:00,680
-But when you come
-to an autonomous vehicle,
+00:02:28,070 --> 00:02:30,180
+But when you come to an autonomous vehicle,
 
 17
-00:03:00,850 --> 00:03:02,920
+00:02:30,350 --> 00:02:32,420
 there's no person in the driving seat,
 
 18
-00:03:03,130 --> 00:03:06,890
-so how do you negotiate
-whether they're going to go,
+00:02:32,630 --> 00:02:36,390
+so how do you negotiate whether they're going to go,
 
 19
-00:03:06,910 --> 00:03:08,420
+00:02:36,410 --> 00:02:37,920
 whether they're going to let you go?
 
 20
-00:03:08,530 --> 00:03:11,080
-On my walk to work, I
-need to cross the road.
+00:02:38,030 --> 00:02:40,580
+On my walk to work, I need to cross the road.
 
 21
-00:03:11,450 --> 00:03:14,140
-Usually, a driver makes
-eye contact with me.
+00:02:40,950 --> 00:02:43,640
+Usually, a driver makes eye contact with me.
 
 22
-00:03:14,160 --> 00:03:17,580
-They look directly into my eyes
-and then wave me across.
+00:02:43,660 --> 00:02:47,080
+They look directly into my eyes and then wave me across.
 
 23
-00:03:18,190 --> 00:03:22,340
-To wave means to raise your hand
-and move it from side to side.
+00:02:47,690 --> 00:02:51,840
+To wave means to raise your hand and move it from side to side.
 
 24
-00:03:22,630 --> 00:03:27,080
-It's a gesture for saying hello, or a way
-of telling a person to do something.
+00:02:52,130 --> 00:02:56,580
+It's a gesture for saying hello, or a way of telling a person to do something.
 
 25
-00:03:27,650 --> 00:03:30,680
-Luckily, Phil, you usually
-arrive safely at work
+00:02:57,150 --> 00:03:00,180
+Luckily, Phil, you usually arrive safely at work
 
 26
-00:03:30,700 --> 00:03:34,260
-and as yet there are no
-driverless cars in London.
+00:03:00,200 --> 00:03:03,760
+and as yet there are no driverless cars in London.
 
 27
-00:03:34,790 --> 00:03:40,060
-But, Phil, how would you feel about
-crossing that road in front of a robotaxi?
+00:03:04,290 --> 00:03:09,560
+But, Phil, how would you feel about crossing that road in front of a robotaxi?
 
 28
-00:03:40,090 --> 00:03:41,920
+00:03:09,590 --> 00:03:11,420
 Well, maybe a little bit nervous.
 
 29
-00:03:41,970 --> 00:03:44,620
-I might wait for it to go
-and go behind it or something.
+00:03:11,470 --> 00:03:14,120
+I might wait for it to go and go behind it or something.
 
 30
-00:03:44,640 --> 00:03:46,670
+00:03:14,140 --> 00:03:16,170
 Mmm... yeah, I get that.
 
 31
-00:03:46,690 --> 00:03:50,240
-I think maybe as we get
-more used to these technologies,
+00:03:16,190 --> 00:03:19,740
+I think maybe as we get more used to these technologies,
 
 32
-00:03:50,260 --> 00:03:54,220
-we'll get more used to how to deal
-with them and when to cross.
+00:03:19,760 --> 00:03:23,720
+we'll get more used to how to deal with them and when to cross.
 
 33
-00:03:54,830 --> 00:03:56,020
+00:03:24,330 --> 00:03:25,520
 But in this episode,
 
 34
-00:03:56,040 --> 00:04:00,520
-we investigate the tech helping
-driverless cars communicate on the roads.
+00:03:25,540 --> 00:03:30,020
+we investigate the tech helping driverless cars communicate on the roads.
 
 35
-00:04:00,890 --> 00:04:03,270
-We'll learn some useful
-new words and phrases,
+00:03:30,390 --> 00:03:32,770
+We'll learn some useful new words and phrases,
 
 36
-00:04:03,280 --> 00:04:07,390
-and as usual you'll find all
-the vocabulary on our website,
+00:03:32,780 --> 00:03:36,890
+and as usual you'll find all the vocabulary on our website,
 
 37
-00:04:07,410 --> 00:04:09,810
+00:03:36,910 --> 00:03:39,310
 bbclearningenglish.com.
 
 38
-00:04:09,830 --> 00:04:13,120
-But first, I have a question
-for you, Pippa.
+00:03:39,330 --> 00:03:42,620
+But first, I have a question for you, Pippa.
 
 39
-00:04:13,150 --> 00:04:17,380
-As you mentioned, we don't
-have self-driving cars here in London yet.
+00:03:42,650 --> 00:03:46,880
+As you mentioned, we don't have self-driving cars here in London yet.
 
 40
-00:04:18,110 --> 00:04:23,780
-So, which was the first city to have fully
-driverless robotaxis on the streets?
+00:03:47,610 --> 00:03:53,280
+So, which was the first city to have fully driverless robotaxis on the streets?
 
 41
-00:04:24,390 --> 00:04:29,560
-Was it: a) Philadelphia,
-b) Phoenix, or c) San Francisco?
+00:03:53,890 --> 00:03:59,060
+Was it: a) Philadelphia, b) Phoenix, or c) San Francisco?
 
 42
-00:04:30,030 --> 00:04:36,160
-I'm going to say b) Phoenix because I
-think it's quite a car-friendly city.
+00:03:59,530 --> 00:04:05,660
+I'm going to say b) Phoenix because I think it's quite a car-friendly city.
 
 43
-00:04:36,450 --> 00:04:40,530
-OK. Well, we will find out the answer,
-but at the end of the programme.
+00:04:05,950 --> 00:04:10,030
+OK. Well, we will find out the answer, but at the end of the programme.
 
 44
-00:04:40,550 --> 00:04:45,320
-Because accidents are often caused
-by not seeing the oncoming danger,
+00:04:10,050 --> 00:04:14,820
+Because accidents are often caused by not seeing the oncoming danger,
 
 45
-00:04:45,870 --> 00:04:49,360
-Professor Brewster wants to make
-driverless cars more visible.
+00:04:15,370 --> 00:04:18,860
+Professor Brewster wants to make driverless cars more visible.
 
 46
-00:04:49,770 --> 00:04:54,600
-He discussed his work with BBC Tech
-Life's presenter Chris Vallance.
+00:04:19,270 --> 00:04:24,100
+He discussed his work with BBC Tech Life's presenter Chris Vallance.
 
 47
-00:04:54,830 --> 00:04:59,440
-What kind of signals worked
-in terms of alerting pedestrians
+00:04:24,330 --> 00:04:28,940
+What kind of signals worked in terms of alerting pedestrians
 
 48
-00:04:59,470 --> 00:05:03,560
-and runners and cyclists
-to the intentions of the vehicle?
+00:04:28,970 --> 00:04:33,060
+and runners and cyclists to the intentions of the vehicle?
 
 49
-00:05:03,770 --> 00:05:04,740
+00:04:33,270 --> 00:04:34,240
 We tested two things.
 
 50
-00:05:04,760 --> 00:05:08,430
-We tested animations and fixed,
-coloured light rings.
+00:04:34,260 --> 00:04:37,930
+We tested animations and fixed, coloured light rings.
 
 51
-00:05:08,450 --> 00:05:11,040
-The animations – they work
-well for pedestrians,
+00:04:37,950 --> 00:04:40,540
+The animations – they work well for pedestrians,
 
 52
-00:05:11,210 --> 00:05:13,320
+00:04:40,710 --> 00:04:42,820
 but when it came to runners and cyclists,
 
 53
-00:05:13,630 --> 00:05:15,560
-they have much less time
-to make their decisions,
+00:04:43,130 --> 00:04:45,060
+they have much less time to make their decisions,
 
 54
-00:05:15,580 --> 00:05:19,020
-so if you do a quick glance at a vehicle,
-you don't really see the animation.
+00:04:45,080 --> 00:04:48,520
+so if you do a quick glance at a vehicle, you don't really see the animation.
 
 55
-00:05:19,630 --> 00:05:23,180
-It's important to alert
-people to driverless cars.
+00:04:49,130 --> 00:04:52,680
+It's important to alert people to driverless cars.
 
 56
-00:05:23,570 --> 00:05:27,580
-To alert somebody means to warn
-them about a potential danger.
+00:04:53,070 --> 00:04:57,080
+To alert somebody means to warn them about a potential danger.
 
 57
-00:05:27,810 --> 00:05:31,740
-Some cars do this with animations –
-displays of moving images.
+00:04:57,310 --> 00:05:01,240
+Some cars do this with animations – displays of moving images.
 
 58
-00:05:32,050 --> 00:05:35,710
-For example, a green man walking
-to signal it's safe to cross.
+00:05:01,550 --> 00:05:05,210
+For example, a green man walking to signal it's safe to cross.
 
 59
-00:05:35,730 --> 00:05:41,330
-Animations alert pedestrians but are
-not suitable for runners and cyclists,
+00:05:05,230 --> 00:05:10,830
+Animations alert pedestrians but are not suitable for runners and cyclists,
 
 60
-00:05:41,350 --> 00:05:43,180
+00:05:10,850 --> 00:05:12,680
 who are travelling too fast to react.
 
 61
-00:05:43,710 --> 00:05:45,780
+00:05:13,210 --> 00:05:15,280
 They only have time for a glance.
 
 62
-00:05:46,150 --> 00:05:49,020
+00:05:15,650 --> 00:05:18,520
 A glance at something means a quick look.
 
 63
-00:05:49,510 --> 00:05:52,940
-So, instead Stephen's team
-used coloured light rings,
+00:05:19,010 --> 00:05:22,440
+So, instead Stephen's team used coloured light rings,
 
 64
-00:05:52,970 --> 00:05:56,340
-similar to traffic lights,
-to warn cyclists and runners.
+00:05:22,470 --> 00:05:25,840
+similar to traffic lights, to warn cyclists and runners.
 
 65
-00:05:56,930 --> 00:05:58,760
+00:05:26,430 --> 00:05:28,260
 Culture is another problem.
 
 66
-00:05:59,110 --> 00:06:01,280
+00:05:28,610 --> 00:05:30,780
 The meaning of body language can change.
 
 67
-00:06:01,310 --> 00:06:05,940
-For example, hand waving can mean
-'please proceed' in one culture,
+00:05:30,810 --> 00:05:35,440
+For example, hand waving can mean 'please proceed' in one culture,
 
 68
-00:06:06,010 --> 00:06:07,760
+00:05:35,510 --> 00:05:37,260
 but 'thank you' in another.
 
 69
-00:06:08,070 --> 00:06:11,930
-Ammar Al-Taie is a researcher
-at the Advanced Institute of Science
+00:05:37,570 --> 00:05:41,430
+Ammar Al-Taie is a researcher at the Advanced Institute of Science
 
 70
-00:06:11,950 --> 00:06:13,740
+00:05:41,450 --> 00:05:43,240
 and Technology in South Korea.
 
 71
-00:06:13,930 --> 00:06:17,710
-Here, Ammar tells BBC
-World Service's Tech Life
+00:05:43,430 --> 00:05:47,210
+Here, Ammar tells BBC World Service's Tech Life
 
 72
-00:06:17,730 --> 00:06:22,720
-why Korean culture is especially
-suited to self-driving cars.
+00:05:47,230 --> 00:05:52,220
+why Korean culture is especially suited to self-driving cars.
 
 73
-00:06:22,870 --> 00:06:25,560
-In South Korea, for example,
-jaywalking is illegal,
+00:05:52,370 --> 00:05:55,060
+In South Korea, for example, jaywalking is illegal,
 
 74
-00:06:25,650 --> 00:06:28,380
-whereas in the UK, you know,
-we tend to jaywalk a lot.
+00:05:55,150 --> 00:05:57,880
+whereas in the UK, you know, we tend to jaywalk a lot.
 
 75
-00:06:28,400 --> 00:06:31,380
+00:05:57,900 --> 00:06:00,880
 Jaywalking is an American English word.
 
 76
-00:06:31,650 --> 00:06:33,780
+00:06:01,150 --> 00:06:03,280
 It means crossing the road at a place
 
 77
-00:06:33,800 --> 00:06:36,900
-where crossing is not allowed
-or without taking care.
+00:06:03,300 --> 00:06:06,400
+where crossing is not allowed or without taking care.
 
 78
-00:06:37,130 --> 00:06:40,560
-Unlike Britain, jaywalking
-is rare in South Korea,
+00:06:06,630 --> 00:06:10,060
+Unlike Britain, jaywalking is rare in South Korea,
 
 79
-00:06:40,710 --> 00:06:43,420
-making the country safer
-for autonomous cars.
+00:06:10,210 --> 00:06:12,920
+making the country safer for autonomous cars.
 
 80
-00:06:43,730 --> 00:06:48,570
-We've heard a lot about making
-driverless cars safer, and with plans
+00:06:13,230 --> 00:06:18,070
+We've heard a lot about making driverless cars safer, and with plans
 
 81
-00:06:48,590 --> 00:06:50,960
-to introduce them
-to London later this year,
+00:06:18,090 --> 00:06:20,460
+to introduce them to London later this year,
 
 82
-00:06:51,350 --> 00:06:54,140
+00:06:20,850 --> 00:06:23,640
 we'll soon see how safe they really are.
 
 83
-00:06:54,250 --> 00:06:57,570
-Now, isn't it time to reveal
-the answer to your question, Phil?
+00:06:23,750 --> 00:06:27,070
+Now, isn't it time to reveal the answer to your question, Phil?
 
 84
-00:06:57,590 --> 00:07:02,470
-I asked you which city was the first
-to have self-driving cars on the road,
+00:06:27,090 --> 00:06:31,970
+I asked you which city was the first to have self-driving cars on the road,
 
 85
-00:07:02,490 --> 00:07:07,060
-and you said it was Phoenix...
-and that is the correct answer.
+00:06:31,990 --> 00:06:36,560
+and you said it was Phoenix... and that is the correct answer.
 
 86
-00:07:07,450 --> 00:07:08,420
+00:06:36,950 --> 00:06:37,920
 Phoenix, Arizona,
 
 87
-00:07:08,440 --> 00:07:12,610
-was the first city in the world
-to have self-driving cars operating
+00:06:37,940 --> 00:06:42,110
+was the first city in the world to have self-driving cars operating
 
 88
-00:07:12,620 --> 00:07:16,780
-on public roads without a human
-safety driver, and that was in 2017.
+00:06:42,120 --> 00:06:46,280
+on public roads without a human safety driver, and that was in 2017.
 
 89
-00:07:17,210 --> 00:07:19,400
+00:06:46,710 --> 00:06:48,900
 Let's recap the vocabulary we've learned,
 
 90
-00:07:19,510 --> 00:07:24,300
-starting with eye contact –
-looking directly into someone's eyes.
+00:06:49,010 --> 00:06:53,800
+starting with eye contact – looking directly into someone's eyes.
 
 91
-00:07:24,320 --> 00:07:27,620
+00:06:53,820 --> 00:06:57,120
 To wave at someone is a way of saying hi,
 
 92
-00:07:27,640 --> 00:07:30,780
-by raising your hand and waving
-it from side to side.
+00:06:57,140 --> 00:07:00,280
+by raising your hand and waving it from side to side.
 
 93
-00:07:30,890 --> 00:07:34,260
-If you alert someone,
-you warn them of potential danger.
+00:07:00,390 --> 00:07:03,760
+If you alert someone, you warn them of potential danger.
 
 94
-00:07:34,470 --> 00:07:38,140
-An animation is a display
-made up of moving images.
+00:07:03,970 --> 00:07:07,640
+An animation is a display made up of moving images.
 
 95
-00:07:38,370 --> 00:07:41,240
-A glance is a quick,
-brief look at something.
+00:07:07,870 --> 00:07:10,740
+A glance is a quick, brief look at something.
 
 96
-00:07:41,590 --> 00:07:46,400
-And finally, the American English term
-jaywalking means crossing the road
+00:07:11,090 --> 00:07:15,900
+And finally, the American English term jaywalking means crossing the road
 
 97
-00:07:46,420 --> 00:07:47,760
+00:07:15,920 --> 00:07:17,260
 where you're not supposed to.
 
 98
-00:07:48,010 --> 00:07:50,100
+00:07:17,510 --> 00:07:19,600
 Once again, our six minutes are up.
 
 99
-00:07:50,170 --> 00:07:52,740
-If you'd like to hear
-more programmes about technology,
+00:07:19,670 --> 00:07:22,240
+If you'd like to hear more programmes about technology,
 
 100
-00:07:52,930 --> 00:07:57,060
-you'll find plenty on our tech
-topic page, all on our website.
+00:07:22,430 --> 00:07:26,560
+you'll find plenty on our tech topic page, all on our website.
 
 101
-00:07:57,130 --> 00:08:00,860
-And there you'll also find a quiz
-and worksheet for this episode.
+00:07:26,630 --> 00:07:30,360
+And there you'll also find a quiz and worksheet for this episode.
 
 102
-00:08:01,390 --> 00:08:03,520
+00:07:30,890 --> 00:07:33,020
 Visit bbclearningenglish.com.
 
 103
-00:08:03,910 --> 00:08:06,440
-We'll see you again soon,
-but for now it's goodbye.
+00:07:33,410 --> 00:07:35,940
+We'll see you again soon, but for now it's goodbye.
 
 104
-00:08:06,810 --> 00:08:07,500
+00:07:36,310 --> 00:07:37,000
 Goodbye!
-

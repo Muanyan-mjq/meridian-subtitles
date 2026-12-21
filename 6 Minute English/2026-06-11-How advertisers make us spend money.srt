@@ -1,519 +1,439 @@
 1
-00:02:04,590 --> 00:02:11,840
-Hello, this is 6 Minute English
-from BBC Learning English.
+00:01:34,010 --> 00:01:41,260
+Hello, this is 6 Minute English from BBC Learning English.
 
 2
-00:02:12,010 --> 00:02:12,720
+00:01:41,430 --> 00:01:42,140
 I'm Pippa.
 
 3
-00:02:12,810 --> 00:02:13,840
+00:01:42,230 --> 00:01:43,260
 And I'm Phil.
 
 4
-00:02:14,370 --> 00:02:17,860
-What's the last thing you bought
-and why did you buy it?
+00:01:43,790 --> 00:01:47,280
+What's the last thing you bought and why did you buy it?
 
 5
-00:02:18,530 --> 00:02:23,460
-I bought a new pair of headphones
-recently because my old ones broke,
+00:01:47,950 --> 00:01:52,880
+I bought a new pair of headphones recently because my old ones broke,
 
 6
-00:02:23,480 --> 00:02:26,720
-and I did lots of research
-to try and find a good pair.
+00:01:52,900 --> 00:01:56,140
+and I did lots of research to try and find a good pair.
 
 7
-00:02:26,990 --> 00:02:27,720
+00:01:56,410 --> 00:01:57,140
 How about you?
 
 8
-00:02:28,470 --> 00:02:31,080
-I bought a soft drink
-on the way to work this morning.
+00:01:57,890 --> 00:02:00,500
+I bought a soft drink on the way to work this morning.
 
 9
-00:02:31,770 --> 00:02:35,440
-It might be because I saw someone
-I like promoting it in an advert.
+00:02:01,190 --> 00:02:04,860
+It might be because I saw someone I like promoting it in an advert.
 
 10
-00:02:35,710 --> 00:02:38,100
+00:02:05,130 --> 00:02:07,520
 We call this a celebrity endorsement.
 
 11
-00:02:38,250 --> 00:02:39,780
+00:02:07,670 --> 00:02:09,200
 But why do they work?
 
 12
-00:02:40,210 --> 00:02:43,510
-Let's start by hearing from Ben Jones,
-a behavioural research expert,
+00:02:09,630 --> 00:02:12,930
+Let's start by hearing from Ben Jones, a behavioural research expert,
 
 13
-00:02:43,530 --> 00:02:47,460
-speaking to BBC World Service
-programme Business Daily.
+00:02:12,950 --> 00:02:16,880
+speaking to BBC World Service programme Business Daily.
 
 14
-00:02:47,770 --> 00:02:50,240
-When we're unsure, we don't know
-what to do, it's kind of easy
+00:02:17,190 --> 00:02:19,660
+When we're unsure, we don't know what to do, it's kind of easy
 
 15
-00:02:50,270 --> 00:02:53,760
-to follow the lead of those who we think
-are credible or knowledgeable.
+00:02:19,690 --> 00:02:23,180
+to follow the lead of those who we think are credible or knowledgeable.
 
 16
-00:02:54,150 --> 00:02:55,410
+00:02:23,570 --> 00:02:24,830
 It's a mental shortcut.
 
 17
-00:02:55,440 --> 00:02:59,680
-It's something that helps us navigate
-uncertain times or make quick choices.
+00:02:24,860 --> 00:02:29,100
+It's something that helps us navigate uncertain times or make quick choices.
 
 18
-00:03:00,170 --> 00:03:02,060
+00:02:29,590 --> 00:02:31,480
 We start doing that from an early age.
 
 19
-00:03:02,110 --> 00:03:04,920
-Our parents… for some people,
-it's about our teachers – you know,
+00:02:31,530 --> 00:02:34,340
+Our parents… for some people, it's about our teachers – you know,
 
 20
-00:03:04,940 --> 00:03:07,180
-these people who help us learn
-and make sense of the world.
+00:02:34,360 --> 00:02:36,600
+these people who help us learn and make sense of the world.
 
 21
-00:03:07,200 --> 00:03:10,770
-And some businesses can draw
-on this through things like endorsements –
+00:02:36,620 --> 00:02:40,190
+And some businesses can draw on this through things like endorsements –
 
 22
-00:03:10,780 --> 00:03:15,380
-you know, dentists recommending
-toothpaste, athletes endorsing sportswear.
+00:02:40,200 --> 00:02:44,800
+you know, dentists recommending toothpaste, athletes endorsing sportswear.
 
 23
-00:03:15,750 --> 00:03:19,000
-Ben says that endorsements
-work as a mental shortcut.
+00:02:45,170 --> 00:02:48,420
+Ben says that endorsements work as a mental shortcut.
 
 24
-00:03:19,250 --> 00:03:21,800
-This is something that helps
-us make a decision quickly.
+00:02:48,670 --> 00:02:51,220
+This is something that helps us make a decision quickly.
 
 25
-00:03:22,030 --> 00:03:25,580
-If we trust the endorsement, then
-we don't need to think about it that much.
+00:02:51,450 --> 00:02:55,000
+If we trust the endorsement, then we don't need to think about it that much.
 
 26
-00:03:25,750 --> 00:03:28,290
-In this episode, we're
-going to look at the way
+00:02:55,170 --> 00:02:57,710
+In this episode, we're going to look at the way
 
 27
-00:03:28,310 --> 00:03:30,800
+00:02:57,730 --> 00:03:00,220
 that people can be convinced to do things.
 
 28
-00:03:30,830 --> 00:03:34,420
-And as usual, we'll learn some
-useful new words and phrases.
+00:03:00,250 --> 00:03:03,840
+And as usual, we'll learn some useful new words and phrases.
 
 29
-00:03:34,770 --> 00:03:36,840
-And remember, you'll
-find all the vocabulary
+00:03:04,190 --> 00:03:06,260
+And remember, you'll find all the vocabulary
 
 30
-00:03:36,860 --> 00:03:40,810
-and a quiz on our website,
-bbclearningenglish.com.
+00:03:06,280 --> 00:03:10,230
+and a quiz on our website, bbclearningenglish.com.
 
 31
-00:03:40,830 --> 00:03:44,260
-OK. But first I
-have a question for you, Pippa.
+00:03:10,250 --> 00:03:13,680
+OK. But first I have a question for you, Pippa.
 
 32
-00:03:44,690 --> 00:03:47,780
-Today we're talking about
-behavioural science.
+00:03:14,110 --> 00:03:17,200
+Today we're talking about behavioural science.
 
 33
-00:03:48,410 --> 00:03:52,550
-What's the name of the theory that says
-people respond to small prompts?
+00:03:17,830 --> 00:03:21,970
+What's the name of the theory that says people respond to small prompts?
 
 34
-00:03:52,560 --> 00:03:59,400
-Is it: a) push theory,
-b) pull theory, or c) nudge theory?
+00:03:21,980 --> 00:03:28,820
+Is it: a) push theory, b) pull theory, or c) nudge theory?
 
 35
-00:03:59,910 --> 00:04:00,940
+00:03:29,330 --> 00:03:30,360
 Oh, I'm not sure.
 
 36
-00:04:00,950 --> 00:04:03,240
+00:03:30,370 --> 00:03:32,660
 I'm going to say b) pull theory.
 
 37
-00:04:03,710 --> 00:04:06,860
-OK. Well, we'll find out the answer
-at the end of the programme.
+00:03:33,130 --> 00:03:36,280
+OK. Well, we'll find out the answer at the end of the programme.
 
 38
-00:04:07,730 --> 00:04:10,890
-In recent years, many
-fast-food chains have installed
+00:03:37,150 --> 00:03:40,310
+In recent years, many fast-food chains have installed
 
 39
-00:04:10,910 --> 00:04:13,840
-touchscreen machines
-for people to order their food.
+00:03:40,330 --> 00:03:43,260
+touchscreen machines for people to order their food.
 
 40
-00:04:14,350 --> 00:04:17,320
-They've reported taking
-more money as a result.
+00:03:43,770 --> 00:03:46,740
+They've reported taking more money as a result.
 
 41
-00:04:18,050 --> 00:04:21,220
-Could behavioural science
-tell us why this happens?
+00:03:47,470 --> 00:03:50,640
+Could behavioural science tell us why this happens?
 
 42
-00:04:21,630 --> 00:04:26,880
-Here's product designer Dean Ward speaking
-to BBC World Service's Business Daily.
+00:03:51,050 --> 00:03:56,300
+Here's product designer Dean Ward speaking to BBC World Service's Business Daily.
 
 43
-00:04:27,270 --> 00:04:30,280
-Firstly, the psychology
-of speaking to someone
+00:03:56,690 --> 00:03:59,700
+Firstly, the psychology of speaking to someone
 
 44
-00:04:30,310 --> 00:04:32,480
-and feeling judged –
-we think is a key factor.
+00:03:59,730 --> 00:04:01,900
+and feeling judged – we think is a key factor.
 
 45
-00:04:32,910 --> 00:04:34,280
+00:04:02,330 --> 00:04:03,700
 So, would you like extra fries?
 
 46
-00:04:34,310 --> 00:04:35,500
+00:04:03,730 --> 00:04:04,920
 Would you like to go large?
 
 47
-00:04:35,990 --> 00:04:39,390
-Not all people, but I think there's
-definitely a large proportion of people
+00:04:05,410 --> 00:04:08,810
+Not all people, but I think there's definitely a large proportion of people
 
 48
-00:04:39,410 --> 00:04:42,480
-who may feel judged
-in those instances and may say no.
+00:04:08,830 --> 00:04:11,900
+who may feel judged in those instances and may say no.
 
 49
-00:04:42,790 --> 00:04:44,800
-There's the fact that you've
-got more time to look.
+00:04:12,210 --> 00:04:14,220
+There's the fact that you've got more time to look.
 
 50
-00:04:45,410 --> 00:04:46,620
+00:04:14,830 --> 00:04:16,040
 You can see the product,
 
 51
-00:04:46,640 --> 00:04:49,610
-you can see what's in it, you can see
-all the products linked to it as well.
+00:04:16,060 --> 00:04:19,030
+you can see what's in it, you can see all the products linked to it as well.
 
 52
-00:04:49,630 --> 00:04:51,560
+00:04:19,050 --> 00:04:20,980
 And also around upsell as well.
 
 53
-00:04:51,630 --> 00:04:52,720
+00:04:21,050 --> 00:04:22,140
 Would you like to add this?
 
 54
-00:04:52,750 --> 00:04:53,800
+00:04:22,170 --> 00:04:23,220
 Would you like to do that?
 
 55
-00:04:53,930 --> 00:04:56,400
-Because you've got more time
-and you're not being judged,
+00:04:23,350 --> 00:04:25,820
+Because you've got more time and you're not being judged,
 
 56
-00:04:56,430 --> 00:04:59,430
-you're very much more inclined
-to actually say yes to these things.
+00:04:25,850 --> 00:04:28,850
+you're very much more inclined to actually say yes to these things.
 
 57
-00:04:59,450 --> 00:05:01,240
+00:04:28,870 --> 00:04:30,660
 And that's typically what we're seeing –
 
 58
-00:05:01,390 --> 00:05:04,490
-an increased basket
-spend of typically 25–30%.
+00:04:30,810 --> 00:04:33,910
+an increased basket spend of typically 25–30%.
 
 59
-00:05:04,510 --> 00:05:05,990
+00:04:33,930 --> 00:04:35,410
 If people feel judged,
 
 60
-00:05:06,010 --> 00:05:09,060
-then it means that they worry what
-other people will think of them.
+00:04:35,430 --> 00:04:38,480
+then it means that they worry what other people will think of them.
 
 61
-00:05:09,230 --> 00:05:13,310
-If we have to ask a human for extra fries,
-we might worry what they think of us,
+00:04:38,650 --> 00:04:42,730
+If we have to ask a human for extra fries, we might worry what they think of us,
 
 62
-00:05:13,330 --> 00:05:16,280
-but no one feels judged
-by a computer screen.
+00:04:42,750 --> 00:04:45,700
+but no one feels judged by a computer screen.
 
 63
-00:05:16,470 --> 00:05:20,640
-If you upsell something,
-then you get someone to spend more.
+00:04:45,890 --> 00:04:50,060
+If you upsell something, then you get someone to spend more.
 
 64
-00:05:20,830 --> 00:05:24,300
-For example, waiters often try
-to get people to buy larger portions,
+00:04:50,250 --> 00:04:53,720
+For example, waiters often try to get people to buy larger portions,
 
 65
-00:05:24,810 --> 00:05:26,660
+00:04:54,230 --> 00:04:56,080
 more drinks, or dessert.
 
 66
-00:05:27,070 --> 00:05:30,300
-Dean says that upselling
-can increase people's basket spend.
+00:04:56,490 --> 00:04:59,720
+Dean says that upselling can increase people's basket spend.
 
 67
-00:05:30,730 --> 00:05:34,700
-A basket spend is the total amount
-that someone spends in one transaction,
+00:05:00,150 --> 00:05:04,120
+A basket spend is the total amount that someone spends in one transaction,
 
 68
-00:05:34,770 --> 00:05:36,900
+00:05:04,190 --> 00:05:06,320
 on everything that's in their basket.
 
 69
-00:05:37,330 --> 00:05:40,780
-Now, this is an example of a business
-using behavioural science
+00:05:06,750 --> 00:05:10,200
+Now, this is an example of a business using behavioural science
 
 70
-00:05:40,810 --> 00:05:42,390
+00:05:10,230 --> 00:05:11,810
 to nudge people to do things.
 
 71
-00:05:42,410 --> 00:05:46,240
-But it's not just businesses that use
-behavioural science in this way.
+00:05:11,830 --> 00:05:15,660
+But it's not just businesses that use behavioural science in this way.
 
 72
-00:05:46,410 --> 00:05:49,970
-In Tunisia, the United Nations
-World Food Programme wanted
+00:05:15,830 --> 00:05:19,390
+In Tunisia, the United Nations World Food Programme wanted
 
 73
-00:05:49,990 --> 00:05:52,900
-to encourage people to eat
-food together more often.
+00:05:19,410 --> 00:05:22,320
+to encourage people to eat food together more often.
 
 74
-00:05:53,170 --> 00:05:55,640
+00:05:22,590 --> 00:05:25,060
 They made a TV show set in a restaurant.
 
 75
-00:05:56,210 --> 00:05:59,110
-Let's hear from Takwa Khelifi
-from the World Food Programme,
+00:05:25,630 --> 00:05:28,530
+Let's hear from Takwa Khelifi from the World Food Programme,
 
 76
-00:05:59,130 --> 00:06:01,800
-talking to BBC World
-Service's Business Daily.
+00:05:28,550 --> 00:05:31,220
+talking to BBC World Service's Business Daily.
 
 77
-00:06:02,270 --> 00:06:05,620
-So, we needed something really
-creative and really different
+00:05:31,690 --> 00:05:35,040
+So, we needed something really creative and really different
 
 78
-00:06:05,650 --> 00:06:11,310
-to think outside of the box, or to let
-people see themselves in those stories,
+00:05:35,070 --> 00:05:40,730
+to think outside of the box, or to let people see themselves in those stories,
 
 79
-00:06:11,330 --> 00:06:18,540
-because people are learning and changing
-by imitating and modelling and, like,
+00:05:40,750 --> 00:05:47,960
+because people are learning and changing by imitating and modelling and, like,
 
 80
-00:06:18,560 --> 00:06:25,600
-observing others' behaviours and others'
-actions and emotional reactions to things.
+00:05:47,980 --> 00:05:55,020
+observing others' behaviours and others' actions and emotional reactions to things.
 
 81
-00:06:25,950 --> 00:06:30,470
-So, this is why we tried this project
-or this... tried this product
+00:05:55,370 --> 00:05:59,890
+So, this is why we tried this project or this... tried this product
 
 82
-00:06:30,490 --> 00:06:34,060
-or this TV series – in order
-that you impact people.
+00:05:59,910 --> 00:06:03,480
+or this TV series – in order that you impact people.
 
 83
-00:06:34,570 --> 00:06:37,940
-Takwa says that they needed
-to think outside the box.
+00:06:03,990 --> 00:06:07,360
+Takwa says that they needed to think outside the box.
 
 84
-00:06:38,350 --> 00:06:42,800
-This means to try and think in a different
-way, to come up with something creative.
+00:06:07,770 --> 00:06:12,220
+This means to try and think in a different way, to come up with something creative.
 
 85
-00:06:43,310 --> 00:06:46,740
-The TV programme leads
-to people modelling behaviour.
+00:06:12,730 --> 00:06:16,160
+The TV programme leads to people modelling behaviour.
 
 86
-00:06:47,130 --> 00:06:51,180
-If you model behaviour, then you behave
-in a way that other people can copy.
+00:06:16,550 --> 00:06:20,600
+If you model behaviour, then you behave in a way that other people can copy.
 
 87
-00:06:51,670 --> 00:06:54,700
-Now Phil, I think it's time to hear
-the answer to your question.
+00:06:21,090 --> 00:06:24,120
+Now Phil, I think it's time to hear the answer to your question.
 
 88
-00:06:54,990 --> 00:06:55,880
+00:06:24,410 --> 00:06:25,300
 Yes, it is.
 
 89
-00:06:56,250 --> 00:06:59,000
-I asked what theory
-says that people respond
+00:06:25,670 --> 00:06:28,420
+I asked what theory says that people respond
 
 90
-00:06:59,020 --> 00:07:01,580
-to small prompts
-to change their behaviour.
+00:06:28,440 --> 00:06:31,000
+to small prompts to change their behaviour.
 
 91
-00:07:01,930 --> 00:07:03,920
+00:06:31,350 --> 00:06:33,340
 I thought it was pull theory...
 
 92
-00:07:04,710 --> 00:07:07,120
+00:06:34,130 --> 00:06:36,540
 which I'm afraid was the wrong answer.
 
 93
-00:07:07,140 --> 00:07:13,940
-Nudge theory says that people's behaviour
-can be changed by small prompts or nudges.
+00:06:36,560 --> 00:06:43,360
+Nudge theory says that people's behaviour can be changed by small prompts or nudges.
 
 94
-00:07:14,210 --> 00:07:17,300
-OK. Let's recap
-the vocabulary we've learned,
+00:06:43,630 --> 00:06:46,720
+OK. Let's recap the vocabulary we've learned,
 
 95
-00:07:17,350 --> 00:07:20,110
-starting with mental shortcut,
-which is something
+00:06:46,770 --> 00:06:49,530
+starting with mental shortcut, which is something
 
 96
-00:07:20,120 --> 00:07:22,140
+00:06:49,540 --> 00:06:51,560
 that helps us make a decision quickly,
 
 97
-00:07:22,530 --> 00:07:24,840
-usually because we don't
-need to think about it.
+00:06:51,950 --> 00:06:54,260
+usually because we don't need to think about it.
 
 98
-00:07:25,370 --> 00:07:26,960
+00:06:54,790 --> 00:06:56,380
 If someone feels judged,
 
 99
-00:07:27,190 --> 00:07:30,080
-then they're worried about what
-other people think about them.
+00:06:56,610 --> 00:06:59,500
+then they're worried about what other people think about them.
 
 100
-00:07:30,570 --> 00:07:34,080
-Upsell refers to persuading
-someone to buy something extra,
+00:06:59,990 --> 00:07:03,500
+Upsell refers to persuading someone to buy something extra,
 
 101
-00:07:34,110 --> 00:07:35,920
+00:07:03,530 --> 00:07:05,340
 like a dessert at a restaurant.
 
 102
-00:07:36,430 --> 00:07:39,500
-Basket spend is what
-you spend in one transaction
+00:07:05,850 --> 00:07:08,920
+Basket spend is what you spend in one transaction
 
 103
-00:07:39,730 --> 00:07:41,880
+00:07:09,150 --> 00:07:11,300
 on the things in your shopping basket.
 
 104
-00:07:42,370 --> 00:07:45,120
-If you think outside the box,
-then you think about something
+00:07:11,790 --> 00:07:14,540
+If you think outside the box, then you think about something
 
 105
-00:07:45,140 --> 00:07:48,100
-in a different way to come
-up with a creative solution.
+00:07:14,560 --> 00:07:17,520
+in a different way to come up with a creative solution.
 
 106
-00:07:48,710 --> 00:07:52,980
-And finally, modelling is behaving
-in a way that others can copy.
+00:07:18,130 --> 00:07:22,400
+And finally, modelling is behaving in a way that others can copy.
 
 107
-00:07:53,350 --> 00:07:57,680
-Once again, our six minutes are up,
-but why not head over to our website,
+00:07:22,770 --> 00:07:27,100
+Once again, our six minutes are up, but why not head over to our website,
 
 108
-00:07:57,910 --> 00:08:03,400
-bbclearningenglish.com, to try the quiz
-and worksheet for this episode.
+00:07:27,330 --> 00:07:32,820
+bbclearningenglish.com, to try the quiz and worksheet for this episode.
 
 109
-00:08:03,730 --> 00:08:04,640
+00:07:33,150 --> 00:07:34,060
 See you again soon!
 
 110
-00:08:04,660 --> 00:08:05,580
+00:07:34,080 --> 00:07:35,000
 Bye!
-

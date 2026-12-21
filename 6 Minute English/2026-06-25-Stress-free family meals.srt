@@ -1,506 +1,427 @@
 1
-00:02:04,550 --> 00:02:11,180
-Hello, this is 6 Minute English
-from BBC Learning English.
+00:01:42,190 --> 00:01:48,820
+Hello, this is 6 Minute English from BBC Learning English.
 
 2
-00:02:11,290 --> 00:02:11,800
+00:01:48,930 --> 00:01:49,440
 I'm Neil.
 
 3
-00:02:11,990 --> 00:02:12,860
+00:01:49,630 --> 00:01:50,500
 And I'm Georgie.
 
 4
-00:02:13,570 --> 00:02:15,960
+00:01:51,210 --> 00:01:53,600
 Some kids hate eating broccoli.
 
 5
-00:02:16,350 --> 00:02:17,700
+00:01:53,990 --> 00:01:55,340
 For others, it's mushrooms.
 
 6
-00:02:18,290 --> 00:02:21,240
-And worst of all, of course,
-are Brussels sprouts!
+00:01:55,930 --> 00:01:58,880
+And worst of all, of course, are Brussels sprouts!
 
 7
-00:02:21,910 --> 00:02:26,240
-Every parent of young children knows
-what food they will and won't eat.
+00:01:59,550 --> 00:02:03,880
+Every parent of young children knows what food they will and won't eat.
 
 8
-00:02:26,850 --> 00:02:29,640
-What food did you dislike
-as a child, Georgie?
+00:02:04,490 --> 00:02:07,280
+What food did you dislike as a child, Georgie?
 
 9
-00:02:30,010 --> 00:02:35,740
-Ooh, when I was little, I used
-to absolutely hate nuts and avocados.
+00:02:07,650 --> 00:02:13,380
+Ooh, when I was little, I used to absolutely hate nuts and avocados.
 
 10
-00:02:35,810 --> 00:02:40,000
-But now, as an adult,
-I absolutely love both of those things.
+00:02:13,450 --> 00:02:17,640
+But now, as an adult, I absolutely love both of those things.
 
 11
-00:02:40,250 --> 00:02:41,780
+00:02:17,890 --> 00:02:19,420
 I'm not surprised – they're delicious!
 
 12
-00:02:42,350 --> 00:02:43,340
+00:02:19,990 --> 00:02:20,980
 What about you, Neil?
 
 13
-00:02:43,360 --> 00:02:44,820
+00:02:21,000 --> 00:02:22,460
 Did you dislike any foods?
 
 14
-00:02:44,990 --> 00:02:45,700
+00:02:22,630 --> 00:02:23,340
 Do you know what?
 
 15
-00:02:45,720 --> 00:02:47,760
+00:02:23,360 --> 00:02:25,400
 I think I liked most things.
 
 16
-00:02:48,190 --> 00:02:51,080
-Family dinner time can be fun –
-a chance to reconnect,
+00:02:25,830 --> 00:02:28,720
+Family dinner time can be fun – a chance to reconnect,
 
 17
-00:02:51,230 --> 00:02:53,560
-hear about everyone's
-day and share a meal.
+00:02:28,870 --> 00:02:31,200
+hear about everyone's day and share a meal.
 
 18
-00:02:53,890 --> 00:02:56,860
-But when children refuse to eat
-the food that's been cooked,
+00:02:31,530 --> 00:02:34,500
+But when children refuse to eat the food that's been cooked,
 
 19
-00:02:57,030 --> 00:03:00,180
-the result is often conflict
-rather than family fun.
+00:02:34,670 --> 00:02:37,820
+the result is often conflict rather than family fun.
 
 20
-00:03:00,670 --> 00:03:05,300
-BBC Radio 4 programme The Food Chain
-asked child nutritionist and mother of two
+00:02:38,310 --> 00:02:42,940
+BBC Radio 4 programme The Food Chain asked child nutritionist and mother of two
 
 21
-00:03:05,320 --> 00:03:08,920
-Charlotte Stirling-Reed whether
-her kids eat everything she gives them.
+00:02:42,960 --> 00:02:46,560
+Charlotte Stirling-Reed whether her kids eat everything she gives them.
 
 22
-00:03:09,150 --> 00:03:10,220
+00:02:46,790 --> 00:02:47,860
 They definitely don't.
 
 23
-00:03:10,350 --> 00:03:14,700
-We go through multiple periods of ups and
-downs where their appetite is much lower,
+00:02:47,990 --> 00:02:52,340
+We go through multiple periods of ups and downs where their appetite is much lower,
 
 24
-00:03:14,720 --> 00:03:16,720
-and then all of a sudden
-it comes right back.
+00:02:52,360 --> 00:02:54,360
+and then all of a sudden it comes right back.
 
 25
-00:03:17,070 --> 00:03:20,140
-It depends on the weather,
-what they've been doing that day.
+00:02:54,710 --> 00:02:57,780
+It depends on the weather, what they've been doing that day.
 
 26
-00:03:20,230 --> 00:03:21,920
+00:02:57,870 --> 00:02:59,560
 It can depend on their mood.
 
 27
-00:03:22,350 --> 00:03:25,420
-At dinner time, Charlotte's
-children go through ups and downs,
+00:02:59,990 --> 00:03:03,060
+At dinner time, Charlotte's children go through ups and downs,
 
 28
-00:03:25,790 --> 00:03:29,260
-a phrase meaning that a mixture of good
-and bad things happen to them.
+00:03:03,430 --> 00:03:06,900
+a phrase meaning that a mixture of good and bad things happen to them.
 
 29
-00:03:29,610 --> 00:03:31,640
+00:03:07,250 --> 00:03:09,280
 Sometimes they eat everything happily.
 
 30
-00:03:32,010 --> 00:03:33,360
+00:03:09,650 --> 00:03:11,000
 Other times they don't.
 
 31
-00:03:33,710 --> 00:03:38,620
-It depends on many things, including
-their day, the weather and their mood.
+00:03:11,350 --> 00:03:16,260
+It depends on many things, including their day, the weather and their mood.
 
 32
-00:03:38,930 --> 00:03:42,420
-A person's mood is the way
-they are feeling at a particular time.
+00:03:16,570 --> 00:03:20,060
+A person's mood is the way they are feeling at a particular time.
 
 33
-00:03:42,570 --> 00:03:46,040
-So, how can parents make dinnertime
-something everyone enjoys?
+00:03:20,210 --> 00:03:23,680
+So, how can parents make dinnertime something everyone enjoys?
 
 34
-00:03:46,270 --> 00:03:50,270
-In this episode, we'll be hearing
-from three experts on young children's
+00:03:23,910 --> 00:03:27,910
+In this episode, we'll be hearing from three experts on young children's
 
 35
-00:03:50,280 --> 00:03:53,980
-eating habits and learning some
-useful new words and phrases too.
+00:03:27,920 --> 00:03:31,620
+eating habits and learning some useful new words and phrases too.
 
 36
-00:03:54,070 --> 00:03:57,010
-And remember, you'll find all
-the vocabulary from this episode,
+00:03:31,710 --> 00:03:34,650
+And remember, you'll find all the vocabulary from this episode,
 
 37
-00:03:57,030 --> 00:04:01,950
-along with a quiz and worksheet,
-on our website, bbclearningenglish.com.
+00:03:34,670 --> 00:03:39,590
+along with a quiz and worksheet, on our website, bbclearningenglish.com.
 
 38
-00:04:01,970 --> 00:04:05,140
-But first of course, Georgie,
-I have a question for you.
+00:03:39,610 --> 00:03:42,780
+But first of course, Georgie, I have a question for you.
 
 39
-00:04:05,850 --> 00:04:08,720
-Charlotte Stirling-Reed
-is a child nutritionist
+00:03:43,490 --> 00:03:46,360
+Charlotte Stirling-Reed is a child nutritionist
 
 40
-00:04:08,750 --> 00:04:12,940
-and she has some tips
-for stress-free family meals.
+00:03:46,390 --> 00:03:50,580
+and she has some tips for stress-free family meals.
 
 41
-00:04:13,310 --> 00:04:15,840
-Which of these do
-you think she recommends?
+00:03:50,950 --> 00:03:53,480
+Which of these do you think she recommends?
 
 42
-00:04:16,290 --> 00:04:21,390
-Is it: a) make sure your child eats
-five pieces of fruit and veg a day,
+00:03:53,930 --> 00:03:59,030
+Is it: a) make sure your child eats five pieces of fruit and veg a day,
 
 43
-00:04:21,410 --> 00:04:24,530
-b) don't pressure your child
-to eat everything on the plate,
+00:03:59,050 --> 00:04:02,170
+b) don't pressure your child to eat everything on the plate,
 
 44
-00:04:24,550 --> 00:04:29,160
-or c) introduce your child
-to lots of new flavours quickly?
+00:04:02,190 --> 00:04:06,800
+or c) introduce your child to lots of new flavours quickly?
 
 45
-00:04:29,790 --> 00:04:30,680
+00:04:07,430 --> 00:04:08,320
 That's quite hard.
 
 46
-00:04:30,700 --> 00:04:32,880
+00:04:08,340 --> 00:04:10,520
 They all seem like quite good tips.
 
 47
-00:04:33,230 --> 00:04:37,660
-I'm going to go with c) introduce your
-child to lots of new flavours quickly.
+00:04:10,870 --> 00:04:15,300
+I'm going to go with c) introduce your child to lots of new flavours quickly.
 
 48
-00:04:37,730 --> 00:04:40,740
-OK. We'll find out the answer
-later in the programme.
+00:04:15,370 --> 00:04:18,380
+OK. We'll find out the answer later in the programme.
 
 49
-00:04:41,450 --> 00:04:44,560
-Dr Anne Fishel is another
-expert in child nutrition.
+00:04:19,090 --> 00:04:22,200
+Dr Anne Fishel is another expert in child nutrition.
 
 50
-00:04:45,010 --> 00:04:47,280
+00:04:22,650 --> 00:04:24,920
 She co-founded the Family Dinner Project,
 
 51
-00:04:47,310 --> 00:04:51,240
-an organisation promoting
-children's healthy eating in the US.
+00:04:24,950 --> 00:04:28,880
+an organisation promoting children's healthy eating in the US.
 
 52
-00:04:51,570 --> 00:04:55,590
-Here, Anne explains one reason why
-mealtimes can become stressful,
+00:04:29,210 --> 00:04:33,230
+Here, Anne explains one reason why mealtimes can become stressful,
 
 53
-00:04:55,610 --> 00:04:59,840
-to Ruth Alexander for BBC World
-Service programme The Food Chain.
+00:04:33,250 --> 00:04:37,480
+to Ruth Alexander for BBC World Service programme The Food Chain.
 
 54
-00:05:00,010 --> 00:05:04,340
-Many parents say dinnertime
-can become a battleground,
+00:04:37,650 --> 00:04:41,980
+Many parents say dinnertime can become a battleground,
 
 55
-00:05:04,750 --> 00:05:09,100
-so why is it that what you're
-eating can trigger so much tension?
+00:04:42,390 --> 00:04:46,740
+so why is it that what you're eating can trigger so much tension?
 
 56
-00:05:09,490 --> 00:05:14,710
-I think for small children it's one of
-the few areas that they have control over.
+00:04:47,130 --> 00:04:52,350
+I think for small children it's one of the few areas that they have control over.
 
 57
-00:05:14,730 --> 00:05:19,460
-I mean, parents can cook what
-they want and serve it when they want,
+00:04:52,370 --> 00:04:57,100
+I mean, parents can cook what they want and serve it when they want,
 
 58
-00:05:19,480 --> 00:05:22,020
-but it's up to kids to decide
-whether they're going to eat it.
+00:04:57,120 --> 00:04:59,660
+but it's up to kids to decide whether they're going to eat it.
 
 59
-00:05:22,290 --> 00:05:24,420
+00:04:59,930 --> 00:05:02,060
 And for young kids, that's a big deal.
 
 60
-00:05:24,440 --> 00:05:25,530
+00:05:02,080 --> 00:05:03,170
 They have some control.
 
 61
-00:05:25,550 --> 00:05:28,040
+00:05:03,190 --> 00:05:05,680
 Dinnertime often becomes a battleground –
 
 62
-00:05:28,310 --> 00:05:30,640
-a place where argument
-or conflict happens.
+00:05:05,950 --> 00:05:08,280
+a place where argument or conflict happens.
 
 63
-00:05:31,010 --> 00:05:35,020
-Anne thinks that's because it's one of
-the few areas where children have control.
+00:05:08,650 --> 00:05:12,660
+Anne thinks that's because it's one of the few areas where children have control.
 
 64
-00:05:35,390 --> 00:05:38,900
-For kids, controlling what they're
-willing to eat is a big deal –
+00:05:13,030 --> 00:05:16,540
+For kids, controlling what they're willing to eat is a big deal –
 
 65
-00:05:39,070 --> 00:05:41,150
+00:05:16,710 --> 00:05:18,790
 something of special importance to them.
 
 66
-00:05:41,170 --> 00:05:45,340
-If experts like Charlotte
-and Anne struggle at mealtimes,
+00:05:18,810 --> 00:05:22,980
+If experts like Charlotte and Anne struggle at mealtimes,
 
 67
-00:05:45,370 --> 00:05:48,300
-imagine how hard it could be if your child
-has a food allergy –
+00:05:23,010 --> 00:05:25,940
+imagine how hard it could be if your child has a food allergy –
 
 68
-00:05:48,650 --> 00:05:52,860
-a condition where the body makes
-you sick after eating certain foods.
+00:05:26,290 --> 00:05:30,500
+a condition where the body makes you sick after eating certain foods.
 
 69
-00:05:53,110 --> 00:05:57,100
-That was the experience of Sharon Wee,
-a food writer from Singapore,
+00:05:30,750 --> 00:05:34,740
+That was the experience of Sharon Wee, a food writer from Singapore,
 
 70
-00:05:57,310 --> 00:06:00,940
-who speaks here with BBC World
-Service programme The Food Chain.
+00:05:34,950 --> 00:05:38,580
+who speaks here with BBC World Service programme The Food Chain.
 
 71
-00:06:01,270 --> 00:06:06,620
-My daughter was born with allergies
-and it was quite a struggle at first.
+00:05:38,910 --> 00:05:44,260
+My daughter was born with allergies and it was quite a struggle at first.
 
 72
-00:06:07,110 --> 00:06:12,370
-And to be honest with you, we found the
-winning formula, which was rice and beans,
+00:05:44,750 --> 00:05:50,010
+And to be honest with you, we found the winning formula, which was rice and beans,
 
 73
-00:06:12,390 --> 00:06:15,150
-and she grew up eating
-rice and beans probably
+00:05:50,030 --> 00:05:52,790
+and she grew up eating rice and beans probably
 
 74
-00:06:15,170 --> 00:06:17,420
+00:05:52,810 --> 00:05:55,060
 for the first five years of her life.
 
 75
-00:06:17,950 --> 00:06:20,780
-Sharon's daughter's allergies
-restricted what she could eat,
+00:05:55,590 --> 00:05:58,420
+Sharon's daughter's allergies restricted what she could eat,
 
 76
-00:06:20,850 --> 00:06:23,260
-making cooking for the whole
-family a struggle.
+00:05:58,490 --> 00:06:00,900
+making cooking for the whole family a struggle.
 
 77
-00:06:23,750 --> 00:06:26,220
-Luckily, Sharon discovered
-the winning formula –
+00:06:01,390 --> 00:06:03,860
+Luckily, Sharon discovered the winning formula –
 
 78
-00:06:26,430 --> 00:06:29,460
-something her daughter could safely eat –
-rice and beans.
+00:06:04,070 --> 00:06:07,100
+something her daughter could safely eat – rice and beans.
 
 79
-00:06:29,670 --> 00:06:34,120
-A winning formula is a method or strategy
-that produces successful results.
+00:06:07,310 --> 00:06:11,760
+A winning formula is a method or strategy that produces successful results.
 
 80
-00:06:34,140 --> 00:06:39,020
-So, Georgie, how can parents help
-their children develop good eating habits?
+00:06:11,780 --> 00:06:16,660
+So, Georgie, how can parents help their children develop good eating habits?
 
 81
-00:06:39,210 --> 00:06:42,340
-Well, there are some things
-that our experts all agree upon.
+00:06:16,850 --> 00:06:19,980
+Well, there are some things that our experts all agree upon.
 
 82
-00:06:42,630 --> 00:06:45,560
-For one, give children
-a choice – for example,
+00:06:20,270 --> 00:06:23,200
+For one, give children a choice – for example,
 
 83
-00:06:45,630 --> 00:06:49,220
-by offering small, healthy
-snacks and dips before the meal.
+00:06:23,270 --> 00:06:26,860
+by offering small, healthy snacks and dips before the meal.
 
 84
-00:06:49,630 --> 00:06:53,780
-And most importantly of all,
-create a stress-free atmosphere
+00:06:27,270 --> 00:06:31,420
+And most importantly of all, create a stress-free atmosphere
 
 85
-00:06:53,800 --> 00:06:57,340
-by not pressurising kids to finish
-everything on their plate.
+00:06:31,440 --> 00:06:34,980
+by not pressurising kids to finish everything on their plate.
 
 86
-00:06:57,570 --> 00:07:00,700
-Right. Well, that also helps
-with your quiz question, Neil,
+00:06:35,210 --> 00:06:38,340
+Right. Well, that also helps with your quiz question, Neil,
 
 87
-00:07:00,720 --> 00:07:03,450
-so why not go ahead
-and reveal the correct answer?
+00:06:38,360 --> 00:06:41,090
+so why not go ahead and reveal the correct answer?
 
 88
-00:07:03,470 --> 00:07:07,950
-I asked you what child food nutritionist
-Charlotte Stirling-Reed recommends
+00:06:41,110 --> 00:06:45,590
+I asked you what child food nutritionist Charlotte Stirling-Reed recommends
 
 89
-00:07:07,970 --> 00:07:10,600
+00:06:45,610 --> 00:06:48,240
 for stress-free family meals.
 
 90
-00:07:11,110 --> 00:07:15,120
-Yes. I said c) introduce your child
-to lots of new flavours quickly.
+00:06:48,750 --> 00:06:52,760
+Yes. I said c) introduce your child to lots of new flavours quickly.
 
 91
-00:07:15,350 --> 00:07:17,110
+00:06:52,990 --> 00:06:54,750
 I'm afraid you were wrong, Georgie.
 
 92
-00:07:17,120 --> 00:07:22,080
-The answer is actually b) don't pressure
-your child to eat everything on the plate.
+00:06:54,760 --> 00:06:59,720
+The answer is actually b) don't pressure your child to eat everything on the plate.
 
 93
-00:07:22,270 --> 00:07:22,840
+00:06:59,910 --> 00:07:00,480
 OK.
 
 94
-00:07:23,950 --> 00:07:27,760
-Let's recap the vocabulary we've learned,
-starting with ups and downs –
+00:07:01,590 --> 00:07:05,400
+Let's recap the vocabulary we've learned, starting with ups and downs –
 
 95
-00:07:27,990 --> 00:07:32,070
-a phrase describing the mixture of good
-and bad things that happen to someone.
+00:07:05,630 --> 00:07:09,710
+a phrase describing the mixture of good and bad things that happen to someone.
 
 96
-00:07:32,090 --> 00:07:35,300
-Your mood is how you feel
-at a particular time.
+00:07:09,730 --> 00:07:12,940
+Your mood is how you feel at a particular time.
 
 97
-00:07:35,430 --> 00:07:39,840
-A battleground is a place or situation
-where argument or conflict happens.
+00:07:13,070 --> 00:07:17,480
+A battleground is a place or situation where argument or conflict happens.
 
 98
-00:07:40,010 --> 00:07:43,580
-If something is a big deal,
-it's of special importance to you.
+00:07:17,650 --> 00:07:21,220
+If something is a big deal, it's of special importance to you.
 
 99
-00:07:43,730 --> 00:07:48,400
-A food allergy is a medical condition
-where certain foods make your body sick.
+00:07:21,370 --> 00:07:26,040
+A food allergy is a medical condition where certain foods make your body sick.
 
 100
-00:07:48,730 --> 00:07:51,380
+00:07:26,370 --> 00:07:29,020
 And finally, a winning formula is a method
 
 101
-00:07:51,400 --> 00:07:54,060
-or strategy that produces
-successful results.
+00:07:29,040 --> 00:07:31,700
+or strategy that produces successful results.
 
 102
-00:07:54,590 --> 00:07:57,990
-Once again, our six minutes are up,
-but if you'd like to learn more vocabulary
+00:07:32,230 --> 00:07:35,630
+Once again, our six minutes are up, but if you'd like to learn more vocabulary
 
 103
-00:07:58,000 --> 00:08:02,370
-on the topic of food, you can head
-to our topic page on our website,
+00:07:35,640 --> 00:07:40,010
+on the topic of food, you can head to our topic page on our website,
 
 104
-00:08:02,380 --> 00:08:04,360
+00:07:40,020 --> 00:07:42,000
 bbclearningenglish.com.
 
 105
-00:08:04,570 --> 00:08:05,500
+00:07:42,210 --> 00:07:43,140
 See you again soon.
 
 106
-00:08:05,530 --> 00:08:06,820
+00:07:43,170 --> 00:07:44,460
 But for now, it's goodbye.
 
 107
-00:08:07,510 --> 00:08:08,060
+00:07:45,150 --> 00:07:45,700
 Goodbye!
-
