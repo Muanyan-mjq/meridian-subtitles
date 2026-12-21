@@ -25,11 +25,11 @@
 | 6 Minute English | 2026-05-28-Living with debt | 2026-12-21 | 106 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
 | 6 Minute English | 2026-06-04-The power of poetry | 2026-12-21 | 102 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
 | 6 Minute English | 2026-06-11-How advertisers make us spend money | 2026-12-21 | 110 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
-| 6 Minute English | 2026-06-18-Limiting screen time for children | 2026-12-21 | 101 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
+| 6 Minute English | 2026-06-18-Limiting screen time for children | 2026-12-21 | 112 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
 | 6 Minute English | 2026-06-25-Stress-free family meals | 2026-12-21 | 107 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
 | 6 Minute English | 2026-07-02-Rude emails | 2026-12-21 | 96 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
 | 6 Minute English | 2026-07-09-Should we cycle more？ | 2026-12-21 | 97 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
-| 6 Minute English | 2026-07-16-What's in a footballer's brain？ | 2026-12-21 | 109 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
+| 6 Minute English | 2026-07-16-What's in a footballer's brain？ | 2026-12-21 | 110 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
 | 6 Minute English | 2026-07-23-Children in warzones | 2026-12-21 | 108 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
 | 6 Minute English | 2026-07-30-The Enhanced Games | 2026-12-21 | 108 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
 | 6 Minute English | 2026-08-06-How do climate scientists make predictions？ | 2026-12-21 | 99 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
@@ -53,4 +53,4 @@
 | 6 Minute English | 2026-12-10-The future of Vietnam’s coffee | 2026-12-21 | 109 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
 | 6 Minute English | 2026-12-17-How to enjoy winter | 2026-12-21 | 113 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
 
-注：BBC RSS 为 Triton 动态广告插入，宣传段长度随会话/UA 变化，字幕无法与 RSS 音频对齐；2026-12-21 起 Meridian 中 30 集 BBC 全部改播官网干净版音频，仓库字幕为干净版时间轴。06-18、07-16 两集有漏转段落，保留原样。
+注：BBC RSS 为 Triton 动态广告插入，宣传段长度随会话/UA 变化，字幕无法与 RSS 音频对齐；2026-12-21 起 Meridian 中 30 集 BBC 全部改播官网干净版音频，仓库字幕为干净版时间轴。06-18、07-16 两集漏转段落已于 2026-12-21 晚补全（06-18 增至 112 句、07-16 增至 110 句）并重新导入 Meridian。
