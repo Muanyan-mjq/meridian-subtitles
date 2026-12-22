@@ -588,8 +588,15 @@
       "guid": "xyz-691324cbe17fb06c427deda3",
       "episode_link": "https://www.xiaoyuzhoufm.com/episode/691324cbe17fb06c427deda3",
       "official_transcript_url": null,
-      "status": "pending",
-      "result": null
+      "status": "done",
+      "result": {
+        "files": [
+          "思文，败类/93-想有清晰的人格？先建立清晰的边界.srt",
+          "思文，败类/93-想有清晰的人格？先建立清晰的边界.json"
+        ],
+        "segment_count": 1214,
+        "note": "魔搭CPU medium 全量转录粗稿，本机逐句全文审校、第二轮复查。修正思文/袁袁、边界、压岁钱、夺人所爱、兜里、姥姥/小姨/李莲英/王菲等代词、脱口秀、咨询师、犄角旮旯、断联、普拉提馆主、家长里短、糊作一团、越王勾践、一飞冲天、权宜之计、交浅言深、心掏出来、猛一听、实习生、片汤话、王菲、任重而道远等大量同音错字、专名、代词、的/地/得、标点。存疑听感：原第416段"
+      }
     },
     {
       "item_id": 345,
