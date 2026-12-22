@@ -201,8 +201,15 @@
       "guid": "xyz-6705ef1181cdab3a93abce50",
       "episode_link": "https://www.xiaoyuzhoufm.com/episode/6705ef1181cdab3a93abce50",
       "official_transcript_url": null,
-      "status": "pending",
-      "result": null
+      "status": "done",
+      "result": {
+        "files": [
+          "思文，败类/60-如何面对你，我俗气的恶意.srt",
+          "思文，败类/60-如何面对你，我俗气的恶意.json"
+        ],
+        "segment_count": 1658,
+        "note": "本机 faster-whisper-large-v3 GPU 全量转录并逐句全文审校、第二轮复查。修正思文/袁袁/王思文、Soul App、袁远→袁袁、火山爆发、语无伦次、砝码、凑钱、挂历、无所遁形、挠了她、余秀华、宛平南路六百号、阿那亚、Taylor Swift、振聋发聩、仁义道德、袁袁/思文等人名与大量同音错字、代词、的/地/得、标点；删除6处重复口吃片段（1664→1658段）。存疑听感：第833段"
+      }
     },
     {
       "item_id": 332,
