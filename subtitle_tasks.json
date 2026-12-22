@@ -662,8 +662,15 @@
       "guid": "xyz-68cff5e2a56ca3e0c48669bb",
       "episode_link": "https://www.xiaoyuzhoufm.com/episode/68cff5e2a56ca3e0c48669bb",
       "official_transcript_url": null,
-      "status": "pending",
-      "result": null
+      "status": "done",
+      "result": {
+        "files": [
+          "思文，败类\\90-那些年，我们为什么这样装扮自己？.srt",
+          "思文，败类\\90-那些年，我们为什么这样装扮自己？.json"
+        ],
+        "segment_count": 180,
+        "note": "本机large-v3批量解码118大段，按标点比例切分180条；逐句审校：修正主播/节目名、杂志/裁缝/不对称领子/设计、宝鸡大衣、玫红、美特斯邦威/森马/苹果牛仔裤、爱格/淑女屋/圣迪奥、大光明/厚刘海、兔斯基涂鸦、衡水中学、卡拉OK《红豆》、陕西话/河南话/商丘话、同乡等；校长方言段保留原口语并标注。"
+      }
     },
     {
       "item_id": 331,
