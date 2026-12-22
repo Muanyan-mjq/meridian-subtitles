@@ -345,8 +345,15 @@
       "guid": "xyz-6791e46f247d51713ccaf29e",
       "episode_link": "https://www.xiaoyuzhoufm.com/episode/6791e46f247d51713ccaf29e",
       "official_transcript_url": null,
-      "status": "pending",
-      "result": null
+      "status": "done",
+      "result": {
+        "files": [
+          "思文，败类\\71-回家过年，我们爱什么？怕什么？.srt",
+          "思文，败类\\71-回家过年，我们爱什么？怕什么？.json"
+        ],
+        "segment_count": 258,
+        "note": "本机large-v3批量解码124大段，按标点比例切分258条；逐句审校修正主播/节目名、春运/临沂/大雪滞留/好丽友派/绿皮火车/万向轮、Papa洗头?（无）、欧莱雅紫熨斗眼霜/玻色因PRO/席梦思床垫/越桔精粹/肤感、六亲缘浅、深圳冷水洗衣与姥姥冻疮、蒜臼、戴锦华、《我家那小子》、西电、T台/嘘声、红包礼数、催问工资、包饺子、陌生感、出租屋也是家/安全与关系、鼾声、此心安处是吾乡等；存疑个别口语保留。"
+      }
     },
     {
       "item_id": 364,
