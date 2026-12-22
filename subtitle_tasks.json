@@ -429,8 +429,15 @@
       "guid": "xyz-67e3a171af5840b3336615ad",
       "episode_link": "https://www.xiaoyuzhoufm.com/episode/67e3a171af5840b3336615ad",
       "official_transcript_url": null,
-      "status": "pending",
-      "result": null
+      "status": "done",
+      "result": {
+        "files": [
+          "思文，败类\\77-初中生都稀有的友谊，成人可以拥有吗？.srt",
+          "思文，败类\\77-初中生都稀有的友谊，成人可以拥有吗？.json"
+        ],
+        "segment_count": 465,
+        "note": "本机large-v3批量解码139大段，按标点比例切分465条；逐句审校：修正主播/节目名、三联生活周刊《没有朋友的青春期》、社恐/人机、微博互关、小红书/MO MO、低质量社交不如高质量独处、慕强、先验、金风玉露、星座、做六休一、BLACKPINK、钝感、王思文、筛掉、乱世佳人/Melanie、柯以敏/超级女声、安陵容/《甄嬛传》/沈眉庄、《红楼梦》林黛玉薛宝钗、毛尖/刘擎/严飞/詹青云、戴锦华、i人、武志红、佯装开心、熔断与修复等；存疑个别口语保留。"
+      }
     },
     {
       "item_id": 335,
