@@ -595,8 +595,15 @@
       "guid": "xyz-69c946ffe2c8be3155d33339",
       "episode_link": "https://www.xiaoyuzhoufm.com/episode/69c946ffe2c8be3155d33339",
       "official_transcript_url": null,
-      "status": "pending",
-      "result": null
+      "status": "done",
+      "result": {
+        "files": [
+          "思文，败类/99-怎么回事？别人春天雄心壮志，我到春天垂头丧气.srt",
+          "思文，败类/99-怎么回事？别人春天雄心壮志，我到春天垂头丧气.json"
+        ],
+        "segment_count": 1218,
+        "note": "魔搭CPU medium 模型转录1218段；本机 faster-whisper-large-v3 对4段疑难片段高精度复听，逐句全文审校并做第二轮独立复查。嘉宾名规范为高荣荣；修正大量中医术语与同音字：阳气/养阴、脾/脾阳、闭藏、发陈、推陈致新、春捂秋冻、广步于庭、五运六气、少阳相火、大椎、膻中穴/喜乐出焉、肝血、血红蛋白、器质性、癥瘕积聚、石斛、黄芪、七枣水、决明子、益生菌、盐酸小檗碱、黄连素、结膜炎、蒿草、圆柏、维生素D、八段锦/八部金刚功、张至顺道长等；修正的/地/得、他/她与标点。存疑听感两处：第651段“它补法评价少不少”、第1071段“口感你比较好了”，建议Muse复核。末句2361.33s < duration_sec 2407s。"
+      }
     },
     {
       "show": "David Senra",
