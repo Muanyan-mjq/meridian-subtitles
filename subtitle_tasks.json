@@ -91,8 +91,15 @@
       "guid": "xyz-65fab379696bd9a87955d0f6",
       "episode_link": "https://www.xiaoyuzhoufm.com/episode/65fab379696bd9a87955d0f6",
       "official_transcript_url": null,
-      "status": "pending",
-      "result": null
+      "status": "done",
+      "result": {
+        "files": [
+          "思文，败类/39-这夜我是一天也熬不了了.srt",
+          "思文，败类/39-这夜我是一天也熬不了了.json"
+        ],
+        "segment_count": 1520,
+        "note": "本机 faster-whisper-large-v3 GPU 全量转录（1520段/849.1s/3.74x）；逐句通读审校+疑点片段高精度复听+第二轮独立复查。修正苏菲超熟睡抑菌卫生巾、中医/肝气/肝气化火/水火既济、经期/侧漏/私处/卫生巾、笑果养生达人、梁冬、emo/解构、袁袁、武志红、塞林格《九故事》《弗兰妮与祖伊》《为艾斯美而写——有爱也有污秽》、徐皓峰《刀与星辰》、乳腺纤维瘤、攒拳怒目增气力/闭气/纯享版等专名术语，以及多处同音字、的/地/得、他/她/它；存疑听感处（第208行理直气壮讲、第330行打扰你、第836行一直狂跳、第1039行像电影一样）已按上下文修正，建议Muse复核。末句3173.94s < duration_sec 3174s。"
+      }
     },
     {
       "item_id": 359,
