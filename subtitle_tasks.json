@@ -180,8 +180,15 @@
       "guid": "xyz-669cf48337236c546eaaa912",
       "episode_link": "https://www.xiaoyuzhoufm.com/episode/669cf48337236c546eaaa912",
       "official_transcript_url": null,
-      "status": "pending",
-      "result": null
+      "status": "done",
+      "result": {
+        "files": [
+          "思文，败类/53-当未来不确定，我们该如何保持快乐？.srt",
+          "思文，败类/53-当未来不确定，我们该如何保持快乐？.json"
+        ],
+        "segment_count": 1909,
+        "note": "本机 faster-whisper-large-v3 GPU 全量转录1909段并逐句全文审校、第二轮复查。修正思文/袁袁、《思文，败类》、拮据、勒紧裤腰带、裸辞、副业、猎聘、持续、手术、及时行乐、熵减、耐受标准、筑基、the Fool/the Death、周易、房贷等大量同音错字、的/地/得、标点。存疑听感：第43段“敬惠大学”、第636段“有点丹”，建议Muse复核。末句2756.70s < duration_sec 2775s。"
+      }
     },
     {
       "item_id": 361,
