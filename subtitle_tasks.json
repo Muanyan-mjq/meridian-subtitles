@@ -133,8 +133,15 @@
       "guid": "xyz-666810f2d30d67f0cf846e97",
       "episode_link": "https://www.xiaoyuzhoufm.com/episode/666810f2d30d67f0cf846e97",
       "official_transcript_url": null,
-      "status": "pending",
-      "result": null
+      "status": "done",
+      "result": {
+        "files": [
+          "思文，败类/49-真理可能越辩越远，但交谈的快感永远存在.srt",
+          "思文，败类/49-真理可能越辩越远，但交谈的快感永远存在.json"
+        ],
+        "segment_count": 590,
+        "note": "本机 faster-whisper-large-v3 GPU 全量转录590段；逐句全文审校并第二轮独立复查。修正专名与作品名：袁袁、王思文、陈嘉映《解释鸿沟》、《甄嬛传》/孙俪/钮祜禄甄嬛、《奋斗》/米莱、李诞、《一地鸡毛》/刘震云、武志红、漓江、《桂林山水》、卡耐基、肖振宇、孔德正、李伟博、纯享版等；修正同音字、的/地/得、他/她与标点。存疑听感4处：第129段“乐计划”、第131段“洗澡躺开”、第339段“不去背”、第585段“就发火/卷发圈”，建议Muse复核。末句2655.34s < duration_sec 2680s。"
+      }
     },
     {
       "item_id": 352,
