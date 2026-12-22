@@ -490,8 +490,15 @@
       "guid": "xyz-689056428e06fe8de7364c67",
       "episode_link": "https://www.xiaoyuzhoufm.com/episode/689056428e06fe8de7364c67",
       "official_transcript_url": null,
-      "status": "pending",
-      "result": null
+      "status": "done",
+      "result": {
+        "files": [
+          "思文，败类\\86-情感匮乏的我们，如何学习爱人？.srt",
+          "思文，败类\\86-情感匮乏的我们，如何学习爱人？.json"
+        ],
+        "segment_count": 1131,
+        "note": "魔搭CPU medium粗稿1131段，逐句审校两轮：修正主播/节目名、葛优躺、七西口播、古偶/言情剧、代际、范本、霸总、《黑镜》、猫咪代词、讨好/破我执、耶律雄奴（红楼梦）、名著、姥爷、正直善良、非黑即白等；存疑产品名自由枕未强改。"
+      }
     },
     {
       "item_id": 339,
