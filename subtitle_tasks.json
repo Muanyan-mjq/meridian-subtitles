@@ -471,8 +471,15 @@
       "guid": "xyz-682063b8b7c8a9962c8127b6",
       "episode_link": "https://www.xiaoyuzhoufm.com/episode/682063b8b7c8a9962c8127b6",
       "official_transcript_url": null,
-      "status": "pending",
-      "result": null
+      "status": "done",
+      "result": {
+        "files": [
+          "思文，败类\\80-从一本漫画聊起：成长不是天晴了，而是雨天.srt",
+          "思文，败类\\80-从一本漫画聊起：成长不是天晴了，而是雨天.json"
+        ],
+        "segment_count": 338,
+        "note": "本机large-v3批量解码106大段，按标点比例切分338条；逐句审校：修正主播/节目名、《想在天气好时去海边》拟泥nini/《带壳的牡蛎是大人的心脏》、《海街日记》、受洗文、黄焖鸡米饭、宝鸡能人、武志红、任劳任怨、五味杂陈、淋湿、陕西话、疹子、全厂、菜鸟驿站等；长段按句读切分，时间单调覆盖。"
+      }
     },
     {
       "item_id": 365,
