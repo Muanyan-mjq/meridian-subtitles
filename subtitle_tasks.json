@@ -672,8 +672,15 @@
       "guid": "xyz-69996165a22480add69d3aff",
       "episode_link": "https://www.xiaoyuzhoufm.com/episode/69996165a22480add69d3aff",
       "official_transcript_url": null,
-      "status": "pending",
-      "result": null
+      "status": "done",
+      "result": {
+        "files": [
+          "思文，败类\\97-还要等你多久，我的好运气.srt",
+          "思文，败类\\97-还要等你多久，我的好运气.json"
+        ],
+        "segment_count": 1418,
+        "note": "魔搭CPU medium粗稿1418段，逐句审校两轮：修正单口告别袁袁、时也命也、愚公移山/唯物主义、《了凡四训》袁黄/云谷禅师、急流勇退、财大身弱/不担财、火烧功德林、火烧功德林、鹤立鸡群、境由心转、错卦/综卦/爻/谦卦/水山蹇/利见大人、《易经》卦辞爻辞、窦靖童/王菲、爱出者爱返、黄执中、小红书等；存疑少量口语模糊处保留原意。"
+      }
     },
     {
       "item_id": 333,
