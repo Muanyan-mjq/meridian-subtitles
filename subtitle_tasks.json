@@ -154,8 +154,15 @@
       "guid": "xyz-667a893fc37399840cffed73",
       "episode_link": "https://www.xiaoyuzhoufm.com/episode/667a893fc37399840cffed73",
       "official_transcript_url": null,
-      "status": "pending",
-      "result": null
+      "status": "done",
+      "result": {
+        "files": [
+          "思文，败类/50-从今天起，煞有介事地去生活！.srt",
+          "思文，败类/50-从今天起，煞有介事地去生活！.json"
+        ],
+        "segment_count": 1820,
+        "note": "本机 faster-whisper-large-v3 GPU 全量转录1820段并逐句全文审校、第二轮独立复查。修正书名与专名：《山居杂忆》、高诵芬、三潭印月、花港观鱼、《社戏》、《从百草园到三味书屋》、雄黄酒、朱门酒肉臭、料理仙姬、辛爽/《漫长的季节》、《豆子芝麻茶》、刘震云《一地鸡毛》、刘姥姥进大观园、浣碧/庶出/攀高枝、PM等；修正大量同音字、的/地/得、标点。存疑听感4处：第1071段“表舅”、第1273段“投生转世一只猪”、第1350段“经验（惊艳）的那个绣工”、第1554段“允儿”，建议Muse复核。末句2712.10s < duration_sec 2724s。"
+      }
     },
     {
       "item_id": 362,
