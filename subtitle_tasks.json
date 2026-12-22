@@ -492,8 +492,15 @@
       "guid": "xyz-68457a8a79e285b9b8d4b8be",
       "episode_link": "https://www.xiaoyuzhoufm.com/episode/68457a8a79e285b9b8d4b8be",
       "official_transcript_url": null,
-      "status": "pending",
-      "result": null
+      "status": "done",
+      "result": {
+        "files": [
+          "思文，败类\\82-从小到大，你想成为什么样的人？.srt",
+          "思文，败类\\82-从小到大，你想成为什么样的人？.json"
+        ],
+        "segment_count": 431,
+        "note": "本机large-v3批量解码152大段，按标点比例切分431条；逐句审校：修正主播/节目名、火石蛋白粉口播（褪黑素/胶原蛋白肽/三肽/达标）、模特、花里胡哨、祛魅、池莉/铁凝/三毛/荷西、心驰神往、范晓萱、王菲、《快乐女声》、张含韵、喜好、钝感、郭敬明《最小说》、西安交大、语数外、《世界时装之苑》《嘉人》、铜版纸、《康熙微服私访记》《神探狄仁杰》、武则天、小太妹、张含韵签名等；存疑口语已按上下文修正。"
+      }
     },
     {
       "item_id": 340,
