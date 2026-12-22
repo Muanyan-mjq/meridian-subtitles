@@ -651,8 +651,15 @@
       "guid": "xyz-6944a0e9038062bdbcb1a763",
       "episode_link": "https://www.xiaoyuzhoufm.com/episode/6944a0e9038062bdbcb1a763",
       "official_transcript_url": null,
-      "status": "pending",
-      "result": null
+      "status": "done",
+      "result": {
+        "files": [
+          "思文，败类\\96-为什么我们如此在乎他人评价？.srt",
+          "思文，败类\\96-为什么我们如此在乎他人评价？.json"
+        ],
+        "segment_count": 1267,
+        "note": "魔搭CPU medium粗稿1267段，逐句审校两轮：修正主播/节目名、轻舟已过万重山、微服私访、七西口播、美丑/启蒙、以至于、龇牙咧嘴、措辞犀利、维舟、《中国哲学简史》/冯友兰/内圣外王、生命灵数、《绝望写手》、斯德哥尔摩综合征、否卦泰卦/否极泰来、迎难而上、《词不达意》、大专等；存疑电影名“什么什么来信”及“毕经济作者”低置信保留。"
+      }
     },
     {
       "item_id": 358,
