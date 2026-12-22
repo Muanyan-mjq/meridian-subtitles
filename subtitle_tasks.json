@@ -70,8 +70,15 @@
       "guid": "xyz-6552f59e0c723621c70d7475",
       "episode_link": "https://www.xiaoyuzhoufm.com/episode/6552f59e0c723621c70d7475",
       "official_transcript_url": null,
-      "status": "pending",
-      "result": null
+      "status": "done",
+      "result": {
+        "files": [
+          "思文，败类/25-将自己重养一遍？父母没做好的事，我们能做好吗？.srt",
+          "思文，败类/25-将自己重养一遍？父母没做好的事，我们能做好吗？.json"
+        ],
+        "segment_count": 942,
+        "note": "本机 faster-whisper-large-v3 GPU 全量转录；逐句通读审校+疑点片段高精度复听+第二轮独立复查。2386-2508s 原始转写出现重复幻觉/乱码，已用高精度复听重转该段并按实际时间轴重建；已核对《不原谅也没关系》、皮特·沃克、CPTSD、是枝裕和《无人知晓》、《黑暗荣耀》姜贤南、《被嫌弃的松子的一生》等专名。保留 673 处口语原意（“你不知道他是可以的”）。末句 3098.70s < duration_sec。"
+      }
     },
     {
       "item_id": 349,
