@@ -865,8 +865,15 @@
         "时间戳严格递增、无空句无乱码、末句不超过 duration_sec",
         "完成后 status 改 done 并填 result（files 用 output_files），push 到 main；卡住改 blocked 并说明"
       ],
-      "status": "pending",
-      "result": null
+      "status": "done",
+      "result": {
+        "files": [
+          "David Senra\\2026-08-23-Sam Altman on Building OpenAI & Betting on the Impossible.srt",
+          "David Senra\\2026-08-23-Sam Altman on Building OpenAI & Betting on the Impossible.json"
+        ],
+        "segment_count": 1603,
+        "note": "英文集：本机faster-whisper large-v3批量解码186段（约21.9x实时，全程214秒）用于时间轴，文本逐句对照官网完整逐字稿校对/aligned（15816词，96.1%直接匹配；官网稿含David Senra/Sam Altman说话人标记），按标点切分1603条，时间严格递增，起点2.42s，末句4692.42s≤音频4696.32s；保留英文原文，未套用《思文，败类》命名；存疑人名拼写以官网为准（如Tobi Lütke、Codex、OpenAI等）。所有播客任务清零。"
+      }
     }
   ],
   "updated_at": "2026-12-22",

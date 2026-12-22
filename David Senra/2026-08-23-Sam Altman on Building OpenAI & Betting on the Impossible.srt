@@ -1,0 +1,6412 @@
+1
+00:00:02,420 --> 00:00:06,210
+I just brought up Tobi Lütke and the fact that I recorded with him previously.
+
+2
+00:00:06,210 --> 00:00:10,000
+Why'd you say that you think he's one of the most interesting CEOs right now?
+
+3
+00:00:10,000 --> 00:00:14,140
+One of the things that struck me the most about Tobi is in the very early days of AI,
+
+4
+00:00:14,140 --> 00:00:16,730
+and then at every moment along the curve that it's developed,
+
+5
+00:00:16,730 --> 00:00:18,540
+he has been the most forward-leaning CEO.
+
+6
+00:00:18,710 --> 00:00:21,610
+He's in there writing the software himself.
+
+7
+00:00:21,610 --> 00:00:23,850
+He is experimenting with it.
+
+8
+00:00:23,850 --> 00:00:27,440
+He sends us extremely detailed feedback on the product offering,
+
+9
+00:00:27,440 --> 00:00:29,780
+on the capabilities of the models.
+
+10
+00:00:29,780 --> 00:00:35,050
+Before anybody else was saying this, he was like, "We are not an NPC company,
+
+11
+00:00:35,050 --> 00:00:38,060
+and thus we are going to adopt agents.
+
+12
+00:00:38,060 --> 00:00:40,150
+Otherwise we're totally screwed.
+
+13
+00:00:40,150 --> 00:00:42,720
+We're going to build it ourself."
+
+14
+00:00:42,720 --> 00:00:47,190
+Every time I talk to him, he is at the edge of what anyone, CEO or not, is doing.
+
+15
+00:00:47,190 --> 00:00:48,360
+He builds himself.
+
+16
+00:00:48,360 --> 00:00:49,530
+He understands it.
+
+17
+00:00:49,530 --> 00:00:53,800
+He has a great, deep feel, and he is always six, eight months ahead of any other CEO.
+
+18
+00:00:54,040 --> 00:00:57,870
+Do you remember when he wrote, I think this was probably like a year and a half ago,
+
+19
+00:00:57,870 --> 00:00:59,820
+maybe 2024, he wrote that letter saying that,
+
+20
+00:00:59,820 --> 00:01:04,020
+"The first thing you have to do is see if AI can solve your problem." And then even back then,
+
+21
+00:01:04,020 --> 00:01:07,100
+it was maybe, I don't know, 18 months, 24 months ago, people went crazy.
+
+22
+00:01:07,100 --> 00:01:08,690
+They thought it was ridiculous.
+
+23
+00:01:08,690 --> 00:01:10,280
+They thought it was ridiculous.
+
+24
+00:01:10,280 --> 00:01:11,670
+This is my point.
+
+25
+00:01:11,670 --> 00:01:13,260
+He's just consistently been ahead.
+
+26
+00:01:13,260 --> 00:01:14,640
+He has been correct.
+
+27
+00:01:14,640 --> 00:01:15,820
+He's leaned in.
+
+28
+00:01:15,820 --> 00:01:17,840
+He's very no-bullshit, so there's no hype.
+
+29
+00:01:17,840 --> 00:01:20,920
+There's nothing other than, "Here's what it can really do right now.
+
+30
+00:01:20,920 --> 00:01:23,570
+Here's what I think it'll be able to do soon.
+
+31
+00:01:23,570 --> 00:01:27,910
+Here's how I'm going to push the company here." And just extremely deep understanding of where it's at.
+
+32
+00:01:28,150 --> 00:01:30,160
+I never even thought of that,
+
+33
+00:01:30,160 --> 00:01:35,820
+how much of a benefit it has to be for somebody in your position where you have somebody like that
+
+34
+00:01:35,820 --> 00:01:38,880
+giving you intense and very direct and clear product feedback.
+
+35
+00:01:38,880 --> 00:01:41,410
+A lot of people send product feedback.
+
+36
+00:01:41,410 --> 00:01:45,870
+He is the only person at the intersection of CEO of a large company and extremely accurate,
+
+37
+00:01:45,870 --> 00:01:47,610
+detailed on-the-cutting-edge feedback.
+
+38
+00:01:47,610 --> 00:01:49,290
+Yeah, he told me.
+
+39
+00:01:49,290 --> 00:01:55,210
+I don't know if it was in the episode or if it was after, but he was very adamant.
+
+40
+00:01:55,220 --> 00:01:59,330
+He's like, "We're going to look back in 2026," and I want actually your opinion on this.
+
+41
+00:01:59,330 --> 00:02:01,970
+I didn't even think to talk to you about this.
+
+42
+00:02:01,970 --> 00:02:05,900
+"We're going to look back on 2026 as the year that every business was up for grabs." He said
+
+43
+00:02:05,900 --> 00:02:08,190
+somebody was going to build the AI-native version of Shopify,
+
+44
+00:02:08,190 --> 00:02:11,020
+and he said, "And it's going to be me." And so at night,
+
+45
+00:02:11,020 --> 00:02:12,570
+he is literally trying to rebuild.
+
+46
+00:02:12,570 --> 00:02:13,330
+Yes.
+
+47
+00:02:13,330 --> 00:02:16,600
+If you started from scratch, what would you do with the current technology?
+
+48
+00:02:16,600 --> 00:02:20,710
+That was the other thing I was going to say about him is, he does it himself.
+
+49
+00:02:20,820 --> 00:02:23,170
+Like, he is using these tools himself.
+
+50
+00:02:23,170 --> 00:02:24,830
+He's writing software himself.
+
+51
+00:02:24,830 --> 00:02:26,670
+He's trying the models himself.
+
+52
+00:02:26,670 --> 00:02:29,280
+He is trying to reimagine his workflows himself.
+
+53
+00:02:29,280 --> 00:02:31,630
+Most CEOs, when you get to that level,
+
+54
+00:02:31,630 --> 00:02:36,120
+have teams of people that are managing teams of people that are trying to implement the thing,
+
+55
+00:02:36,120 --> 00:02:40,140
+and they're trying to make you happy, and they're trying to smooth the rough edges.
+
+56
+00:02:40,140 --> 00:02:44,530
+I think it's very hard to get the feel if you're not actually doing the thing,
+
+57
+00:02:44,530 --> 00:02:48,680
+and he does it so hands-on all night long as far as I can tell.
+
+58
+00:02:49,080 --> 00:02:55,100
+I'm not sure if 2026 will be the year that every business feels up for grabs.
+
+59
+00:02:55,100 --> 00:02:58,720
+I might disagree with him a little bit there.
+
+60
+00:02:58,720 --> 00:03:05,080
+But I get the spirit of that, and I do understand that it feels like that's happening.
+
+61
+00:03:05,080 --> 00:03:07,680
+Do you think that's even possible?
+
+62
+00:03:07,680 --> 00:03:10,280
+Like, whether it's 2026 or 2046?
+
+63
+00:03:10,280 --> 00:03:13,220
+I mean, obviously not literally every business.
+
+64
+00:03:13,220 --> 00:03:17,190
+I think there are some things that are very anti-AI.
+
+65
+00:03:18,010 --> 00:03:22,020
+Like, the better AI gets, the more some businesses that have nothing to do with AI,
+
+66
+00:03:22,020 --> 00:03:25,580
+I think, will be harder to compete with because we'll really want these authentic,
+
+67
+00:03:25,580 --> 00:03:28,600
+non-technological experiences, or we'll care more about sports teams or whatever.
+
+68
+00:03:28,600 --> 00:03:29,730
+So not everything,
+
+69
+00:03:29,730 --> 00:03:33,560
+but I think there will be many software businesses that are very up for grabs.
+
+70
+00:03:33,560 --> 00:03:36,070
+Would you disagree that on the timeline, then?
+
+71
+00:03:36,070 --> 00:03:37,600
+What do you mean?
+
+72
+00:03:37,600 --> 00:03:39,620
+Yeah, I disagree on the timeline.
+
+73
+00:03:39,620 --> 00:03:42,620
+I think it's going to take a little bit longer.
+
+74
+00:03:42,620 --> 00:03:44,890
+Okay, can you say more about that?
+
+75
+00:03:44,890 --> 00:03:46,170
+I love startups.
+
+76
+00:03:46,170 --> 00:03:48,900
+I think startups are the coolest thing in the economy,
+
+77
+00:03:48,900 --> 00:03:51,620
+and I've spent my career trying to really understand startups.
+
+78
+00:03:52,540 --> 00:03:58,360
+And I thought when we got to GPT-4, which was back in 2023 I think,
+
+79
+00:03:58,360 --> 00:04:04,900
+that very quickly after that there was going to be much more disruption in software business being
+
+80
+00:04:04,900 --> 00:04:08,930
+up for grabs right away than turned out to be.
+
+81
+00:04:08,930 --> 00:04:15,950
+I think I was wrong about a few things, but one of them, in terms of the speed,
+
+82
+00:04:15,950 --> 00:04:20,420
+one of them is the economy just has so much inertia.
+
+83
+00:04:20,600 --> 00:04:23,000
+People keep doing the same things they're doing.
+
+84
+00:04:23,000 --> 00:04:25,180
+They keep buying from the same company.
+
+85
+00:04:25,180 --> 00:04:28,740
+They keep sort of wanting to use their tools in the same way.
+
+86
+00:04:28,740 --> 00:04:31,040
+I think that's actually a positive in many ways,
+
+87
+00:04:31,040 --> 00:04:34,770
+and it's going to make this big transition in front of us go smoother and slower,
+
+88
+00:04:34,770 --> 00:04:36,240
+and I'm grateful for it.
+
+89
+00:04:36,240 --> 00:04:39,190
+But I think it means we've all been too ambitious on timelines,
+
+90
+00:04:39,190 --> 00:04:40,730
+even with this incredible technology.
+
+91
+00:04:40,730 --> 00:04:44,300
+I think AI is one of the most incredible technologies humanity's ever invented.
+
+92
+00:04:44,300 --> 00:04:46,700
+Society and the economy will adapt more slowly.
+
+93
+00:04:47,130 --> 00:04:48,300
+Yeah, it's funny.
+
+94
+00:04:48,300 --> 00:04:50,030
+We were talking before we started recording,
+
+95
+00:04:50,030 --> 00:04:51,950
+that there are all these parallels to history.
+
+96
+00:04:51,950 --> 00:04:53,940
+Obviously, I read history for a living.
+
+97
+00:04:53,940 --> 00:04:57,800
+When you were just talking, I wasn't even thinking about OpenAI and AI and Sam Altman.
+
+98
+00:04:57,800 --> 00:05:01,030
+I was thinking of reading this biography of Larry Ellison in the '80s.
+
+99
+00:05:01,030 --> 00:05:03,640
+He was just like, "Guys, this isn't a software problem.
+
+100
+00:05:03,640 --> 00:05:05,020
+It's a people problem."
+
+101
+00:05:05,020 --> 00:05:05,780
+Yeah.
+
+102
+00:05:05,780 --> 00:05:07,360
+"We have to convince them.
+
+103
+00:05:07,360 --> 00:05:08,940
+Like, we can install software.
+
+104
+00:05:08,940 --> 00:05:10,320
+They're not using it.
+
+105
+00:05:10,320 --> 00:05:12,930
+We have to change their behavior." The technology is there.
+
+106
+00:05:12,930 --> 00:05:16,580
+It's like, we have to now adapt humans so they actually start using the technology.
+
+107
+00:05:16,950 --> 00:05:21,550
+My own example of this was after Netflix came out and started shipping DVDs even before they
+
+108
+00:05:21,550 --> 00:05:22,620
+started streaming;
+
+109
+00:05:22,620 --> 00:05:25,760
+it was amazing to me that people still went to Blockbuster.
+
+110
+00:05:25,760 --> 00:05:27,680
+It was incredible to me.
+
+111
+00:05:27,680 --> 00:05:29,620
+Like, I would just watch this,
+
+112
+00:05:29,620 --> 00:05:33,310
+because I drove by a Blockbuster on my way to and from school,
+
+113
+00:05:33,310 --> 00:05:36,490
+and it was amazing to me that people still did it.
+
+114
+00:05:36,630 --> 00:05:42,530
+And that is an example that has stuck in my head of force of habit and the way people do things and
+
+115
+00:05:42,530 --> 00:05:43,610
+changing behavior.
+
+116
+00:05:43,610 --> 00:05:46,570
+It's just much harder than the tech nerds realize.
+
+117
+00:05:46,570 --> 00:05:51,670
+So if we go back to this uproar of Tobi writing that open letter or that letter to the people
+
+118
+00:05:51,670 --> 00:05:53,050
+inside of his company,
+
+119
+00:05:53,050 --> 00:05:56,360
+you're adopting this faster than anybody else because you're partially inventing them,
+
+120
+00:05:56,360 --> 00:05:57,040
+right?
+
+121
+00:05:57,040 --> 00:06:01,280
+So is there something where you're actually shocked at your own behavior of like,
+
+122
+00:06:01,280 --> 00:06:04,170
+"I know there's a better way to do this.
+
+123
+00:06:04,170 --> 00:06:07,050
+I'm even creating the product that could be better,
+
+124
+00:06:07,050 --> 00:06:11,010
+and yet I still can't get over this habit, this force of habit"?
+
+125
+00:06:11,010 --> 00:06:11,850
+100%.
+
+126
+00:06:11,850 --> 00:06:12,680
+Okay.
+
+127
+00:06:12,680 --> 00:06:14,090
+I love it.
+
+128
+00:06:14,090 --> 00:06:17,500
+I don't think anyone has ever asked me this before.
+
+129
+00:06:17,500 --> 00:06:20,060
+I have been waiting for this question.
+
+130
+00:06:20,060 --> 00:06:24,580
+The thing to me that feels most psychologically inconsistent about myself is that I have,
+
+131
+00:06:24,580 --> 00:06:27,470
+for 20 years, been using computers the same way.
+
+132
+00:06:27,470 --> 00:06:30,310
+I now have a magic thing called Codex.
+
+133
+00:06:31,380 --> 00:06:34,020
+So do you, so does everybody.
+
+134
+00:06:34,020 --> 00:06:39,110
+That means I should completely be using my computer in a different way.
+
+135
+00:06:39,420 --> 00:06:42,970
+I should not be clicking around, pasting from one messaging app to another.
+
+136
+00:06:42,970 --> 00:06:47,380
+I should not be scrolling mindlessly through my emails and trying to figure out which one is least
+
+137
+00:06:47,380 --> 00:06:51,350
+painful for me to open and respond when I don't want to be dealing with it.
+
+138
+00:06:51,350 --> 00:06:56,140
+I should not be keeping a to-do list and doing sort of these rote computer tasks in the same way
+
+139
+00:06:56,140 --> 00:06:57,900
+that I have for so long.
+
+140
+00:06:57,900 --> 00:07:02,710
+And yet there's something in my mind that is encoded that doing this kind of stuff is what it means
+
+141
+00:07:02,710 --> 00:07:05,130
+to work and what it means to be productive.
+
+142
+00:07:06,100 --> 00:07:09,830
+And if you asked me, I would never say I like doing it that way.
+
+143
+00:07:09,830 --> 00:07:13,350
+In fact, I would say the opposite, and I think I would mean it.
+
+144
+00:07:13,350 --> 00:07:16,650
+But by revealed preference, I have a better way to do it now.
+
+145
+00:07:16,950 --> 00:07:18,660
+I can do it faster.
+
+146
+00:07:18,660 --> 00:07:21,450
+I can be using Codex for more of just my day-to-day,
+
+147
+00:07:21,450 --> 00:07:25,730
+like got to get through this stack of emails, got to do this stuff on my to-do list,
+
+148
+00:07:25,730 --> 00:07:29,160
+got to deal with all these things, and I still do it that way.
+
+149
+00:07:29,160 --> 00:07:33,640
+And it makes no sense, other than I must secretly like it or feel good about it.
+
+150
+00:07:33,640 --> 00:07:38,820
+What do you think has to change for you to actually adopt your own product in a more deep way?
+
+151
+00:07:39,290 --> 00:07:41,250
+I don't really know.
+
+152
+00:07:41,250 --> 00:07:45,540
+I mean, it's happening gradually, and this might be the right answer,
+
+153
+00:07:45,540 --> 00:07:48,540
+which is these things have to happen gradually,
+
+154
+00:07:48,540 --> 00:07:52,410
+and totally changing someone's ingrained habits and workflows is difficult.
+
+155
+00:07:52,410 --> 00:07:58,930
+I think there are better products we can build with this technology that will make it more seamless
+
+156
+00:07:58,930 --> 00:08:00,390
+to do that.
+
+157
+00:08:01,080 --> 00:08:05,670
+But right now it feels like we're all kind of straddling these two worlds of we still have a
+
+158
+00:08:05,670 --> 00:08:07,640
+computer we can use the old way,
+
+159
+00:08:07,640 --> 00:08:11,140
+and we have Codex that can use our computer in this amazing new way,
+
+160
+00:08:11,140 --> 00:08:13,760
+and we're not sure which to use when for what.
+
+161
+00:08:13,760 --> 00:08:16,500
+And I think this is mostly a product failure.
+
+162
+00:08:16,500 --> 00:08:20,200
+The phase that we're in now reminds me of smartphones before the iPhone.
+
+163
+00:08:20,380 --> 00:08:21,620
+I was an early adopter.
+
+164
+00:08:21,620 --> 00:08:23,810
+I had a Palm Treo in 2003 or 2004, whatever that was.
+
+165
+00:08:23,810 --> 00:08:25,190
+Did you ever have a Sidekick?
+
+166
+00:08:25,190 --> 00:08:26,420
+I never had a Sidekick.
+
+167
+00:08:26,420 --> 00:08:27,660
+Do you remember the ones?
+
+168
+00:08:27,660 --> 00:08:29,030
+I thought they were super cool.
+
+169
+00:08:29,030 --> 00:08:29,990
+I wanted one.
+
+170
+00:08:29,990 --> 00:08:31,090
+I never had one.
+
+171
+00:08:31,090 --> 00:08:33,030
+And a lot of the technology was there; it was missing multi-touch,
+
+172
+00:08:33,030 --> 00:08:35,210
+but mostly it was missing the product ideas that made the iPhone the iPhone.
+
+173
+00:08:35,540 --> 00:08:41,980
+And I feel like we are now in a world where we have all of the technological pieces,
+
+174
+00:08:41,980 --> 00:08:47,760
+but we have not had the iPhone moment of completely changing how someone interfaces with technology.
+
+175
+00:08:47,760 --> 00:08:50,020
+We were talking about Tobi.
+
+176
+00:08:50,020 --> 00:08:53,660
+Like, Tobi is out here building these himself, right?
+
+177
+00:08:53,660 --> 00:08:56,440
+We have a mutual friend in Josh Kushner.
+
+178
+00:08:56,440 --> 00:08:57,910
+He says, he's like,
+
+179
+00:08:57,910 --> 00:09:03,460
+there's a big comparison to be made between the way that Steve Jobs thought and the way he ran his
+
+180
+00:09:03,460 --> 00:09:06,460
+company to the way that he thinks that you do.
+
+181
+00:09:06,460 --> 00:09:09,240
+He wasn't the one obviously writing the code.
+
+182
+00:09:09,240 --> 00:09:13,130
+He wasn't building the hardware, but he's like, "I am patient zero.
+
+183
+00:09:13,130 --> 00:09:18,340
+I am making products that I myself want to use." And essentially everything that we saw with Apple
+
+184
+00:09:18,340 --> 00:09:20,370
+is just basically what he wanted.
+
+185
+00:09:20,370 --> 00:09:25,380
+There's this great story in one of the books where they were supposed to have a meeting on I think
+
+186
+00:09:25,380 --> 00:09:27,200
+one of the new MacBook laptops,
+
+187
+00:09:27,200 --> 00:09:29,700
+and the team prepares this huge presentation for Steve,
+
+188
+00:09:29,700 --> 00:09:32,210
+and they're really nervous because of his commanding presence.
+
+189
+00:09:32,210 --> 00:09:36,600
+And he walks in, and they think it's going to be like an hour meeting.
+
+190
+00:09:36,600 --> 00:09:41,370
+He walks in, and he shows them the laptop, and he's like, "On, off." You press the button,
+
+191
+00:09:41,370 --> 00:09:42,540
+it comes on.
+
+192
+00:09:42,540 --> 00:09:44,120
+Press off, like immediately.
+
+193
+00:09:44,120 --> 00:09:46,970
+And then he tries to open up the MacBook.
+
+194
+00:09:46,970 --> 00:09:48,550
+There's like a delay.
+
+195
+00:09:48,860 --> 00:09:51,300
+He goes, "Make this," meaning the MacBook, "like that," and then walks out the room,
+
+196
+00:09:51,300 --> 00:09:52,410
+and that's the whole meeting.
+
+197
+00:09:52,410 --> 00:09:54,920
+There are a lot of examples in the history of Apple like that.
+
+198
+00:09:54,920 --> 00:09:56,220
+How do you approach it?
+
+199
+00:09:56,220 --> 00:09:57,670
+How do you improve the product?
+
+200
+00:09:57,670 --> 00:09:59,720
+Like, are you just doing it through your own needs?
+
+201
+00:09:59,720 --> 00:10:01,330
+Like, how do you think about this?
+
+202
+00:10:01,330 --> 00:10:03,530
+Most of my effort right now is on research and compute.
+
+203
+00:10:03,530 --> 00:10:05,880
+I would love to be able to spend more time on product.
+
+204
+00:10:05,880 --> 00:10:07,490
+We have great people thinking about the product here,
+
+205
+00:10:07,490 --> 00:10:10,660
+but the most important thing that we can do is to create smart models and to be able to run them
+
+206
+00:10:10,660 --> 00:10:12,140
+efficiently and abundantly for a lot of people.
+
+207
+00:10:12,380 --> 00:10:17,680
+If we can get that right, I believe that everything else will follow.
+
+208
+00:10:17,680 --> 00:10:21,950
+Philosophically, I'm very inclined to say, try to find the high-leverage,
+
+209
+00:10:21,950 --> 00:10:25,170
+difficult problem that will continue to be exponential.
+
+210
+00:10:25,170 --> 00:10:29,010
+And for us, this is like models and compute.
+
+211
+00:10:29,010 --> 00:10:33,580
+I also just think those are problems that naturally suit me.
+
+212
+00:10:33,580 --> 00:10:36,320
+Why do they naturally suit you?
+
+213
+00:10:36,320 --> 00:10:41,260
+To scale compute in the way that we're doing, this requires, like...
+
+214
+00:10:43,670 --> 00:10:45,610
+It's a complex supply chain.
+
+215
+00:10:45,610 --> 00:10:50,070
+There are a lot of interesting partnerships to figure out, which I like doing.
+
+216
+00:10:50,070 --> 00:10:54,510
+There are interesting financial challenges of how you're going to finance what is probably already
+
+217
+00:10:54,510 --> 00:10:58,150
+or at least rapidly becoming the most expensive infrastructure project in history.
+
+218
+00:10:58,150 --> 00:11:02,780
+The technology questions that go into building out compute at this scale from designing your own
+
+219
+00:11:02,780 --> 00:11:08,730
+chip to the supply chain of fabs and people that make racks to sort of the power systems for these things,
+
+220
+00:11:08,730 --> 00:11:11,530
+I've always been interested in energy, all come together.
+
+221
+00:11:11,860 --> 00:11:17,260
+So there are a lot of problems that are interesting across technology, business, policy,
+
+222
+00:11:17,260 --> 00:11:22,300
+supply chain, logistics all together around building compute at this kind of scale.
+
+223
+00:11:22,300 --> 00:11:25,580
+So I used to be a startup investor,
+
+224
+00:11:25,580 --> 00:11:32,740
+and the thing in my career that I have found closest to startup investing is managing a research program.
+
+225
+00:11:32,740 --> 00:11:37,320
+There are all these ways in which they're really different too.
+
+226
+00:11:38,100 --> 00:11:41,370
+Like the average researcher and the average founder, I think, on the surface,
+
+227
+00:11:41,370 --> 00:11:42,910
+look different for obvious reasons.
+
+228
+00:11:42,910 --> 00:11:46,250
+But there are a lot of similarities about how you find the non-consensus bets,
+
+229
+00:11:46,250 --> 00:11:48,140
+how you decide where to have conviction,
+
+230
+00:11:48,140 --> 00:11:51,270
+how you understand what exponential growth looks like, how you manage outlier talent,
+
+231
+00:11:51,270 --> 00:11:53,160
+and how you identify it even more.
+
+232
+00:11:53,160 --> 00:11:56,790
+This is the research building that we're in, and it's where I sit.
+
+233
+00:11:56,790 --> 00:11:57,570
+Great.
+
+234
+00:11:57,570 --> 00:12:01,670
+Say more about the parallels between what you learned in startup investing with doing research.
+
+235
+00:12:01,670 --> 00:12:03,880
+One big one is the power law.
+
+236
+00:12:04,120 --> 00:12:07,300
+So people talk about this all the time in investing,
+
+237
+00:12:07,300 --> 00:12:12,670
+which is you have to kind of reprogram your brain because we don't seem naturally well suited to
+
+238
+00:12:12,670 --> 00:12:13,940
+think this way,
+
+239
+00:12:13,940 --> 00:12:17,940
+where your best investment will outperform all of your other investments put together.
+
+240
+00:12:17,940 --> 00:12:22,110
+Your second-best investment will outperform everything else put together after that.
+
+241
+00:12:22,110 --> 00:12:25,680
+And AI research at least is like that as well.
+
+242
+00:12:25,680 --> 00:12:26,970
+When we started,
+
+243
+00:12:26,970 --> 00:12:31,050
+people thought it was totally unlikely or almost impossible that AGI was possible.
+
+244
+00:12:31,050 --> 00:12:32,810
+What year is this?
+
+245
+00:12:33,080 --> 00:12:33,890
+2015.
+
+246
+00:12:33,890 --> 00:12:34,710
+Okay.
+
+247
+00:12:34,710 --> 00:12:36,040
+End of 2015.
+
+248
+00:12:36,040 --> 00:12:38,480
+I mean, we just got hammered by, like,
+
+249
+00:12:38,480 --> 00:12:42,900
+all of the intellectual giants of the field for saying that we were going after AGI.
+
+250
+00:12:42,900 --> 00:12:46,970
+And then when we started really focusing on large language models, we got hammered again,
+
+251
+00:12:46,970 --> 00:12:48,700
+saying this is completely ridiculous.
+
+252
+00:12:48,700 --> 00:12:52,430
+And we understood, or I understood at least from my kind of startup background,
+
+253
+00:12:52,430 --> 00:12:54,990
+and I think other people understood in other ways,
+
+254
+00:12:54,990 --> 00:12:59,660
+this point of high-risk bets are okay as long as you take the ones where if they work,
+
+255
+00:12:59,660 --> 00:13:00,810
+it's super valuable.
+
+256
+00:13:01,530 --> 00:13:05,030
+And research looks this way.
+
+257
+00:13:05,030 --> 00:13:13,570
+The kind of people that make great researchers are sort of non-consensus, fresh approach,
+
+258
+00:13:13,570 --> 00:13:22,110
+high energy, sort of, non-standard is the word that keeps coming to mind, people.
+
+259
+00:13:22,110 --> 00:13:26,800
+You got to say more about non-standard.
+
+260
+00:13:26,800 --> 00:13:30,300
+Can you be more specific?
+
+261
+00:13:30,300 --> 00:13:32,620
+Are they spiky?
+
+262
+00:13:34,140 --> 00:13:38,940
+You don't want to fund a founder who has a very slightly different take on the same idea as the
+
+263
+00:13:38,940 --> 00:13:40,700
+last thousand people you talked to,
+
+264
+00:13:40,700 --> 00:13:42,240
+has tried to convince you,
+
+265
+00:13:42,240 --> 00:13:45,920
+and maybe convince themselves that somehow they're completely different and doing something totally new.
+
+266
+00:13:45,920 --> 00:13:51,080
+But it's mostly like trying to fit in with the herd and be on the same track as everybody else and
+
+267
+00:13:51,080 --> 00:13:52,880
+do what they're supposed to do,
+
+268
+00:13:52,880 --> 00:13:54,450
+which is start a startup.
+
+269
+00:13:54,450 --> 00:13:58,510
+And they've heard Peter Thiel say enough times that there's like something that you're supposed to
+
+270
+00:13:58,510 --> 00:13:59,640
+be doing different,
+
+271
+00:13:59,640 --> 00:14:03,240
+that they kind of try to emulate that, but they don't really mean it.
+
+272
+00:14:04,020 --> 00:14:04,730
+Like,
+
+273
+00:14:04,730 --> 00:14:09,830
+it's very clear to me when you have someone who just thinks differently than most other people and
+
+274
+00:14:09,830 --> 00:14:12,870
+is willing to stand by convictions that are very unpopular,
+
+275
+00:14:12,870 --> 00:14:17,200
+may well be wrong, but if right, at least they're going to be really right,
+
+276
+00:14:17,200 --> 00:14:21,790
+versus someone who is like a thin veneer on the same idea that everybody else has.
+
+277
+00:14:21,790 --> 00:14:27,220
+In late 2015, when we were starting OpenAI, there were very few AGI efforts in the world.
+
+278
+00:14:27,220 --> 00:14:31,210
+There was DeepMind, one or two others that I can think of.
+
+279
+00:14:31,210 --> 00:14:34,340
+It was like a very non-consensus thing to do.
+
+280
+00:14:34,340 --> 00:14:36,900
+In that same year, there were probably...
+
+281
+00:14:37,500 --> 00:14:43,690
+I'll pick on it just because it came to mind, but there are other categories too.
+
+282
+00:14:43,690 --> 00:14:48,320
+There were probably many, many thousands of founders starting photo-sharing apps.
+
+283
+00:14:48,320 --> 00:14:53,100
+That was probably like not as good of a thing to do.
+
+284
+00:14:53,100 --> 00:14:57,170
+Today, a lot of people want to start AI labs.
+
+285
+00:14:57,170 --> 00:15:00,560
+There are some handful of people, two, three, whatever,
+
+286
+00:15:00,560 --> 00:15:05,590
+doing something completely new that actually wasn't possible until the AI got this good,
+
+287
+00:15:05,590 --> 00:15:08,650
+but doesn't seem like a good idea yet.
+
+288
+00:15:09,340 --> 00:15:13,990
+And like that is the thing that as a startup founder, I always wanted to fund,
+
+289
+00:15:13,990 --> 00:15:16,550
+and the thing that mostly worked for me.
+
+290
+00:15:16,550 --> 00:15:18,760
+There's a similar thing for researchers.
+
+291
+00:15:18,760 --> 00:15:23,470
+There were a lot of researchers that would chase whatever the last thing was that worked,
+
+292
+00:15:23,470 --> 00:15:28,190
+and there were a small number of researchers that had high conviction towards a new idea.
+
+293
+00:15:28,190 --> 00:15:32,620
+And I think we were and are the best research lab for those people.
+
+294
+00:15:33,020 --> 00:15:35,130
+I remember talking to Demis about this a few months ago,
+
+295
+00:15:35,130 --> 00:15:37,840
+and he thought in terms of like chasing after the way that you guys are,
+
+296
+00:15:37,840 --> 00:15:40,240
+it's like there are the big three players, the money, the capital required,
+
+297
+00:15:40,240 --> 00:15:42,500
+it's like there's not going to be like a fourth bigger player.
+
+298
+00:15:42,500 --> 00:15:43,230
+Yeah.
+
+299
+00:15:43,230 --> 00:15:45,000
+But he's like, there's like this 10...
+
+300
+00:15:45,000 --> 00:15:47,480
+I forgot what the number was, I'll just make it up.
+
+301
+00:15:47,480 --> 00:15:50,840
+Say 10% chance that there's just some monk researcher that's going to approach it in a way that
+
+302
+00:15:50,840 --> 00:15:52,580
+it's just this angle we've never even considered.
+
+303
+00:15:52,580 --> 00:15:53,330
+Totally.
+
+304
+00:15:53,330 --> 00:15:56,680
+I don't know how to put a number on it, but there is some chance, yeah.
+
+305
+00:15:56,680 --> 00:15:57,760
+I don't think...
+
+306
+00:15:57,760 --> 00:16:01,130
+I'm making the number up, but it was like a small percentage.
+
+307
+00:16:01,130 --> 00:16:04,510
+There is some chance of that, for sure, and I love that.
+
+308
+00:16:04,510 --> 00:16:06,700
+I think that's why stuff stays exciting.
+
+309
+00:16:06,700 --> 00:16:10,310
+I want to tell you about the presenting sponsor of this podcast, Ramp.
+
+310
+00:16:10,310 --> 00:16:12,980
+I have been reading a lot about SpaceX lately.
+
+311
+00:16:12,980 --> 00:16:15,880
+SpaceX is one of the most valuable businesses in the world,
+
+312
+00:16:15,880 --> 00:16:20,350
+and one of the main themes in the history of SpaceX is constantly attacking and questioning your cost.
+
+313
+00:16:20,350 --> 00:16:24,190
+Ramp helps many of the most innovative businesses in the world do exactly that.
+
+314
+00:16:24,190 --> 00:16:27,330
+The median company running on Ramp cuts their expenses by 5%.
+
+315
+00:16:27,330 --> 00:16:32,250
+And one thing SpaceX has demonstrated is that a religious dedication to controlling costs can help
+
+316
+00:16:32,250 --> 00:16:36,130
+actually increase revenue because you can pursue opportunities you couldn't otherwise.
+
+317
+00:16:36,130 --> 00:16:39,430
+And we see that in the Ramp data too.
+
+318
+00:16:39,430 --> 00:16:43,640
+The median company running on Ramp also grows their revenue by 16%.
+
+319
+00:16:43,640 --> 00:16:47,870
+So when you're running your business on Ramp and your competitors are not,
+
+320
+00:16:47,870 --> 00:16:51,220
+you have a massive competitive advantage that compounds over time.
+
+321
+00:16:51,220 --> 00:16:55,240
+Ramp is the only platform designed to make your finance team faster and happier.
+
+322
+00:16:55,240 --> 00:16:59,250
+Many of the top founders and CEOs I know run their business on Ramp.
+
+323
+00:16:59,250 --> 00:17:02,280
+I run my business on Ramp, and you should too.
+
+324
+00:17:02,280 --> 00:17:06,150
+Go to ramp.com to learn how they can help your business save time, save money,
+
+325
+00:17:06,150 --> 00:17:07,290
+and grow revenue.
+
+326
+00:17:07,290 --> 00:17:08,580
+That is ramp.com.
+
+327
+00:17:08,980 --> 00:17:14,720
+I found one of my all-time favorite quotes when I was reading the book "Zero to One".
+
+328
+00:17:14,720 --> 00:17:16,000
+The quote says,
+
+329
+00:17:16,000 --> 00:17:21,170
+"The single most powerful pattern I have noticed is that successful people find value in unexpected places,
+
+330
+00:17:21,170 --> 00:17:26,060
+and they do this by thinking about business from first principles instead of formulas." That is
+
+331
+00:17:26,060 --> 00:17:29,010
+exactly what AppLovin has done with their advertising platform.
+
+332
+00:17:29,010 --> 00:17:33,530
+AppLovin connects you with over a billion potential new customers inside mobile games.
+
+333
+00:17:33,530 --> 00:17:36,300
+AppLovin allows you to capture undivided attention.
+
+334
+00:17:36,340 --> 00:17:42,000
+AppLovin ads are full-screen video ads that are watched for an average of thirty-five seconds.
+
+335
+00:17:42,000 --> 00:17:46,630
+That is retention that blows other ad platforms out of the water.
+
+336
+00:17:46,630 --> 00:17:49,910
+And you can launch on AppLovin in minutes.
+
+337
+00:17:49,910 --> 00:17:53,180
+You set the goal, and AppLovin achieves it.
+
+338
+00:17:53,180 --> 00:17:57,470
+There's no complex setup, no expertise needed, and AppLovin scales quickly.
+
+339
+00:17:57,470 --> 00:18:02,450
+They can put your ads in front of over a billion potential customers.
+
+340
+00:18:02,450 --> 00:18:04,380
+Other businesses have seen immediate results,
+
+341
+00:18:04,380 --> 00:18:07,610
+have scaled to hundreds of thousands of dollars of spend per day,
+
+342
+00:18:07,610 --> 00:18:09,440
+and increased their revenue by millions.
+
+343
+00:18:09,440 --> 00:18:13,700
+So you want to get started quickly before all of your competitors are on AppLovin,
+
+344
+00:18:13,700 --> 00:18:16,430
+and you can do that by going to applovin.com.
+
+345
+00:18:16,430 --> 00:18:17,750
+That's applovin.com.
+
+346
+00:18:17,750 --> 00:18:22,860
+Okay, so what is confusing to me: you went from founder to investor to back to founder.
+
+347
+00:18:23,000 --> 00:18:24,740
+But why in 2015?
+
+348
+00:18:24,740 --> 00:18:29,130
+Like, what got you interested in artificial intelligence to begin with that you're saying,
+
+349
+00:18:29,130 --> 00:18:31,550
+"Hey, this is such a non-consensus thing.
+
+350
+00:18:31,550 --> 00:18:33,590
+People think I'm f***ing crazy.
+
+351
+00:18:33,590 --> 00:18:35,930
+I'm going to do it anyways"?
+
+352
+00:18:35,930 --> 00:18:39,460
+Well, I had been interested in AI my whole life.
+
+353
+00:18:39,460 --> 00:18:41,800
+I was a very nerdy kid.
+
+354
+00:18:41,800 --> 00:18:46,960
+I was the kind of kid that spent Friday nights playing on my computer and watching sci-fi,
+
+355
+00:18:46,960 --> 00:18:48,010
+reading sci-fi.
+
+356
+00:18:48,010 --> 00:18:53,030
+And I always thought that AI would be the most amazing, kind of craziest thing.
+
+357
+00:18:53,850 --> 00:18:57,800
+I never thought I would actually get to work on it, but I always loved it.
+
+358
+00:18:57,800 --> 00:19:00,480
+I even came to college sort of to study it.
+
+359
+00:19:00,480 --> 00:19:03,630
+I worked in the AI lab the summer between my freshman and sophomore year,
+
+360
+00:19:03,630 --> 00:19:04,850
+and nothing was working.
+
+361
+00:19:04,850 --> 00:19:08,800
+In fact, like very memorably, a professor told me, "You could try all of these things.
+
+362
+00:19:08,800 --> 00:19:10,230
+There's all these directions.
+
+363
+00:19:10,230 --> 00:19:12,910
+The one thing we know doesn't work is deep learning.
+
+364
+00:19:12,910 --> 00:19:14,940
+We tried that for a long time.
+
+365
+00:19:14,940 --> 00:19:18,520
+It's the kind of most guaranteed way to have a bad career." And I was like an impressionable
+
+366
+00:19:18,520 --> 00:19:19,500
+freshman in college,
+
+367
+00:19:19,500 --> 00:19:20,170
+whatever.
+
+368
+00:19:20,660 --> 00:19:26,590
+I assumed that was true, so pursued these other things.
+
+369
+00:19:26,590 --> 00:19:37,350
+It was clear to me at the time, this is now kind of 2005, that AI was not working.
+
+370
+00:19:38,870 --> 00:19:43,460
+And I happened to accidentally get into startups but then very much fell in love with it,
+
+371
+00:19:43,460 --> 00:19:47,550
+and so I wouldn't even call it a career detour because it was super helpful.
+
+372
+00:19:47,550 --> 00:19:50,390
+Looking back and becoming a startup investor was great.
+
+373
+00:19:50,390 --> 00:19:54,250
+The sort of normal career path in Silicon Valley is you're like a...
+
+374
+00:19:54,250 --> 00:19:55,810
+Or not the norm.
+
+375
+00:19:55,810 --> 00:20:01,190
+A common path is that you're a founder and then you sort of semi-retire and you become an investor.
+
+376
+00:20:01,190 --> 00:20:02,760
+We don't want that.
+
+377
+00:20:03,060 --> 00:20:06,710
+I heard you say that you're going to work on this for the rest of your career.
+
+378
+00:20:06,710 --> 00:20:07,440
+Yeah.
+
+379
+00:20:07,440 --> 00:20:09,810
+Hopefully you're going to come on the show multiple times.
+
+380
+00:20:09,810 --> 00:20:11,630
+I'm going to hold you to this.
+
+381
+00:20:11,630 --> 00:20:13,820
+We don't need more founders that retire and invest.
+
+382
+00:20:13,820 --> 00:20:15,100
+We have enough investors.
+
+383
+00:20:15,100 --> 00:20:16,920
+No, I don't want to do that.
+
+384
+00:20:16,920 --> 00:20:18,390
+We have too many investors.
+
+385
+00:20:18,390 --> 00:20:19,300
+Thank you.
+
+386
+00:20:19,300 --> 00:20:20,760
+We have too many investors.
+
+387
+00:20:20,760 --> 00:20:21,490
+Yeah.
+
+388
+00:20:21,490 --> 00:20:23,130
+I want to talk about this.
+
+389
+00:20:23,130 --> 00:20:26,850
+But what I was going to say is the fact that I got to go in the other direction,
+
+390
+00:20:26,850 --> 00:20:29,880
+I was like an investor first and then I ran a company, is pretty unusual.
+
+391
+00:20:29,880 --> 00:20:30,790
+Very unusual.
+
+392
+00:20:31,290 --> 00:20:32,690
+And I'm super grateful for it,
+
+393
+00:20:32,690 --> 00:20:35,690
+because you get this unbelievable set of learnings and pattern matching if you really study and
+
+394
+00:20:35,690 --> 00:20:36,930
+watch companies as an investor.
+
+395
+00:20:36,930 --> 00:20:38,840
+That has been super helpful to me running OpenAI,
+
+396
+00:20:38,840 --> 00:20:41,890
+but it's the opposite of the normal direction, so it's just like a very rare thing,
+
+397
+00:20:41,890 --> 00:20:43,150
+and I strongly recommend it.
+
+398
+00:20:43,150 --> 00:20:44,450
+Why is it helpful?
+
+399
+00:20:44,450 --> 00:20:47,530
+If you're running a company, you have faced some number of similar decisions in your past,
+
+400
+00:20:47,530 --> 00:20:50,110
+some number of crux decisions, and you've seen what works and what doesn't,
+
+401
+00:20:50,110 --> 00:20:53,670
+and if you have to make a high-stake strategy shift or fire an executive in a really messy way,
+
+402
+00:20:53,670 --> 00:20:57,080
+you have whatever your own limited previous experience was over the last 5 or 10 years that you've
+
+403
+00:20:57,080 --> 00:20:58,020
+been doing it.
+
+404
+00:20:59,420 --> 00:21:07,100
+But as an investor, you kind of watch all the crux moments.
+
+405
+00:21:07,100 --> 00:21:08,110
+So,
+
+406
+00:21:08,110 --> 00:21:19,960
+you don't get the kind of operating practice that you do just day in and day out running a company,
+
+407
+00:21:19,960 --> 00:21:27,240
+but you've seen a lot of the big crux moments, a lot.
+
+408
+00:21:27,450 --> 00:21:29,540
+Kind of all day long, you see those.
+
+409
+00:21:29,540 --> 00:21:32,780
+So just the wealth of the data set that I had, that was awesome.
+
+410
+00:21:32,780 --> 00:21:35,840
+So that plays in your head when you have a decision to make?
+
+411
+00:21:35,840 --> 00:21:36,580
+Yeah.
+
+412
+00:21:36,580 --> 00:21:39,740
+I'm like, "Oh, this is what happened when this company had a similar thing," or,
+
+413
+00:21:39,740 --> 00:21:42,710
+"I saw this founder make this mistake," or, "This founder got it really right."
+
+414
+00:21:42,710 --> 00:21:45,190
+We were talking about that you studied the Industrial Revolution.
+
+415
+00:21:45,190 --> 00:21:48,050
+We were talking about some great biographies that we both read earlier.
+
+416
+00:21:48,050 --> 00:21:49,820
+My friend Daniel Ek says this about me,
+
+417
+00:21:49,820 --> 00:21:53,240
+because I think the benefit of me doing this project on my other podcast called Founders for 10
+
+418
+00:21:53,240 --> 00:21:54,180
+years is like...
+
+419
+00:21:54,460 --> 00:21:55,410
+So he's like,
+
+420
+00:21:55,410 --> 00:21:58,330
+"You're like an LLM trained on history's greatest entrepreneurs but with the temperature turned up
+
+421
+00:21:58,330 --> 00:21:59,490
+because you're f***ing crazy."
+
+422
+00:21:59,490 --> 00:22:00,240
+Yeah.
+
+423
+00:22:00,240 --> 00:22:04,250
+Because I'm like super passionate about it in a weird way to be obsessed with dead entrepreneurs.
+
+424
+00:22:04,250 --> 00:22:05,620
+But it is helpful.
+
+425
+00:22:05,620 --> 00:22:07,710
+It's like, oh, I'll be talking to a founder,
+
+426
+00:22:07,710 --> 00:22:09,630
+and they'll talk about something they dealt with.
+
+427
+00:22:09,630 --> 00:22:12,320
+I'm like, "Oh, well, like Carnegie did this and Rockefeller did this,
+
+428
+00:22:12,320 --> 00:22:14,450
+and you might want to try this." It's like...
+
+429
+00:22:14,450 --> 00:22:17,610
+And do you find that you have like one big insight all of that,
+
+430
+00:22:17,610 --> 00:22:22,130
+or it's just like for any given scenario you have like what all these people did and how it comes together?
+
+431
+00:22:22,130 --> 00:22:24,160
+I think it's dependent on the personality of the founder.
+
+432
+00:22:24,160 --> 00:22:24,860
+Yeah.
+
+433
+00:22:24,860 --> 00:22:25,560
+Right?
+
+434
+00:22:25,560 --> 00:22:27,150
+And so like when I was reading...
+
+435
+00:22:27,150 --> 00:22:28,590
+I've read your blog for years.
+
+436
+00:22:28,590 --> 00:22:30,030
+I think you're a great writer.
+
+437
+00:22:30,030 --> 00:22:31,030
+You're very succinct.
+
+438
+00:22:31,030 --> 00:22:33,510
+The brevity is just really appealing to me, and I love numbered lists.
+
+439
+00:22:33,510 --> 00:22:34,360
+Thank you.
+
+440
+00:22:34,360 --> 00:22:36,390
+It's weird that we both write in the same way.
+
+441
+00:22:36,390 --> 00:22:38,220
+And I feel like I'm reading your blog, and I'm like,
+
+442
+00:22:38,220 --> 00:22:41,050
+"This is the exact conclusion that I would come to based on all the reading." And there is this
+
+443
+00:22:41,050 --> 00:22:42,380
+handful of principles that could be applied,
+
+444
+00:22:42,380 --> 00:22:44,960
+but it's like it really depends on who the founder is and what they want to do.
+
+445
+00:22:44,960 --> 00:22:45,660
+Yeah.
+
+446
+00:22:45,660 --> 00:22:47,250
+This is what I'm trying to understand.
+
+447
+00:22:47,250 --> 00:22:49,580
+It's like, let's go back to what we were just talking about.
+
+448
+00:22:50,070 --> 00:22:52,320
+You're making a big jump, because you're, from what I hear,
+
+449
+00:22:52,320 --> 00:22:54,580
+one of the best investors of all time in Silicon Valley.
+
+450
+00:22:54,580 --> 00:22:58,180
+You could just be rich and not really have to work because investors are kind of lazy.
+
+451
+00:22:58,180 --> 00:22:58,910
+Oh...
+
+452
+00:22:58,910 --> 00:22:59,640
+Yeah.
+
+453
+00:22:59,640 --> 00:23:01,270
+I'm just kidding, by the way.
+
+454
+00:23:01,270 --> 00:23:02,360
+Kind of not.
+
+455
+00:23:02,360 --> 00:23:04,780
+Having done both, I think I can say it's like much, much,
+
+456
+00:23:04,780 --> 00:23:06,870
+much harder to run a company than be an investor.
+
+457
+00:23:06,870 --> 00:23:09,400
+Exactly, and that's what people should be doing, in my opinion.
+
+458
+00:23:09,400 --> 00:23:10,670
+I agree with this.
+
+459
+00:23:10,670 --> 00:23:12,290
+So then you're like, "F*** that.
+
+460
+00:23:12,290 --> 00:23:14,280
+I'm going to not take the easy route.
+
+461
+00:23:14,280 --> 00:23:17,180
+I'm going to do the hardest thing ever, the thing that people think is impossible,
+
+462
+00:23:17,180 --> 00:23:18,610
+the thing you made fun of."
+
+463
+00:23:18,610 --> 00:23:19,340
+Yeah.
+
+464
+00:23:19,340 --> 00:23:20,530
+I still need to understand.
+
+465
+00:23:20,530 --> 00:23:22,350
+Okay, so you're into it when you were a kid.
+
+466
+00:23:22,350 --> 00:23:23,910
+Like, why would it appeal to a kid?
+
+467
+00:23:23,910 --> 00:23:25,100
+You were living in St.
+
+468
+00:23:25,100 --> 00:23:26,160
+Louis at the time?
+
+469
+00:23:26,160 --> 00:23:27,470
+Yeah, I was living in St.
+
+470
+00:23:27,470 --> 00:23:28,140
+Louis.
+
+471
+00:23:28,140 --> 00:23:29,710
+Why would AI appeal to you back then?
+
+472
+00:23:29,710 --> 00:23:31,790
+Well, I think like it appealed to every kind of computer nerd.
+
+473
+00:23:31,790 --> 00:23:33,350
+I don't think it's that unusual about me.
+
+474
+00:23:33,350 --> 00:23:34,410
+It just felt impossible.
+
+475
+00:23:34,710 --> 00:23:37,970
+I think most people would say like, "Of course, that'd be the coolest thing ever,
+
+476
+00:23:37,970 --> 00:23:41,240
+but it's totally impossible." I think that the weird thing about me was like, "Okay,
+
+477
+00:23:41,240 --> 00:23:43,190
+let's try," but I think everybody thought it.
+
+478
+00:23:43,190 --> 00:23:45,830
+Everybody would think it's awesome and something to go for.
+
+479
+00:23:45,830 --> 00:23:46,640
+So wait,
+
+480
+00:23:46,640 --> 00:23:50,690
+that was a personality trait of yours as a kid that when people told you that you couldn't do something,
+
+481
+00:23:50,690 --> 00:23:52,220
+like your initial response was resistance?
+
+482
+00:23:52,220 --> 00:23:54,020
+I think even as a kid.
+
+483
+00:23:55,510 --> 00:23:57,520
+Not resistance, but like "Are you sure?
+
+484
+00:23:57,520 --> 00:23:58,690
+Like, why not?
+
+485
+00:23:58,690 --> 00:23:59,660
+Let's try.
+
+486
+00:23:59,660 --> 00:24:01,040
+Let's see what happens.
+
+487
+00:24:01,040 --> 00:24:02,220
+Maybe I can.
+
+488
+00:24:02,220 --> 00:24:04,400
+Maybe we can." I was a very optimistic kid,
+
+489
+00:24:04,400 --> 00:24:07,350
+and also like the more something seemed impossible, the more intrigued I was.
+
+490
+00:24:07,350 --> 00:24:10,610
+The idea that we could invent a technology that would let us do everything else,
+
+491
+00:24:10,610 --> 00:24:13,680
+that would just empower people in this way that no other single technology could,
+
+492
+00:24:13,680 --> 00:24:15,820
+that always seemed like innately incredibly appealing to me.
+
+493
+00:24:15,990 --> 00:24:18,170
+It's like I want that thing.
+
+494
+00:24:18,170 --> 00:24:21,170
+I want to be able to do everything else.
+
+495
+00:24:21,170 --> 00:24:26,330
+I think another thing that kind of was a personality trait as long as I remember is like,
+
+496
+00:24:26,330 --> 00:24:30,700
+it is interesting to really give people a lot more power, a lot more ability.
+
+497
+00:24:30,700 --> 00:24:33,680
+In some sense, this is the whole arc of technology,
+
+498
+00:24:33,680 --> 00:24:36,420
+and I was for sure always a technology nerd.
+
+499
+00:24:36,420 --> 00:24:40,230
+But like AI is the strongest version of that I can imagine.
+
+500
+00:24:40,630 --> 00:24:43,870
+What did you think that it would enable back then?
+
+501
+00:24:43,870 --> 00:24:47,640
+Like when you were a kid, this seems like a cool technology.
+
+502
+00:24:47,640 --> 00:24:49,530
+I want to do X.
+
+503
+00:24:49,530 --> 00:24:52,230
+I can't do X unless AI is invented.
+
+504
+00:24:52,230 --> 00:24:57,480
+It's always hard to remember how much of this is the stuff that I actually thought at the time
+
+505
+00:24:57,480 --> 00:24:58,690
+versus how much...
+
+506
+00:24:58,690 --> 00:25:01,390
+Or what you're trying to build right now.
+
+507
+00:25:01,390 --> 00:25:05,430
+Yeah, like how much my current work has colored my memories of it.
+
+508
+00:25:05,430 --> 00:25:08,670
+For sure, as a kid, I was very into robots.
+
+509
+00:25:08,670 --> 00:25:11,370
+We had a robots club in my school.
+
+510
+00:25:12,150 --> 00:25:14,910
+And the robots at the time were laughably...
+
+511
+00:25:14,910 --> 00:25:20,180
+I even remember at summer camp we had this little turtle that you could control with a computer on
+
+512
+00:25:20,180 --> 00:25:22,150
+the floor or on the table,
+
+513
+00:25:22,150 --> 00:25:24,880
+and I thought that was just the coolest thing.
+
+514
+00:25:24,880 --> 00:25:29,850
+There's something about physical stuff moving controlled by a computer that I always thought was amazing.
+
+515
+00:25:29,850 --> 00:25:34,280
+Now, I am extremely interested in what AI can do to advance scientific discovery.
+
+516
+00:25:34,840 --> 00:25:40,660
+In my memory as an adult, I think I thought that was cool as a kid too,
+
+517
+00:25:40,660 --> 00:25:42,690
+but it feels just implausible,
+
+518
+00:25:42,690 --> 00:25:47,560
+and I assume that's an example of where the memories have gotten more colored.
+
+519
+00:25:47,560 --> 00:25:53,980
+But now the fact that we can have AI go discover new physics and cure diseases and what it's
+
+520
+00:25:53,980 --> 00:25:55,690
+already doing for math,
+
+521
+00:25:55,690 --> 00:25:59,600
+I think this will be one of the most important areas,
+
+522
+00:25:59,600 --> 00:26:06,020
+even more important than automation of other tasks that AI can do just to help us understand more things.
+
+523
+00:26:06,460 --> 00:26:08,280
+We were talking earlier about this book,
+
+524
+00:26:08,280 --> 00:26:11,460
+"The Beginning of Infinity," and rereading that book from today's vantage point, I'm like,
+
+525
+00:26:11,460 --> 00:26:14,640
+man, AI's really going to help us do this important thing of understanding everything,
+
+526
+00:26:14,640 --> 00:26:16,260
+or as much as we can.
+
+527
+00:26:16,260 --> 00:26:20,310
+I was definitely interested in the sort of like Star Trek version of huge prosperity and abundance
+
+528
+00:26:20,310 --> 00:26:22,450
+and what AI could do to drive that.
+
+529
+00:26:22,450 --> 00:26:25,480
+Maybe the memory of being interested in science is more real.
+
+530
+00:26:25,480 --> 00:26:28,530
+I also loved science and just this idea that, because we were smart,
+
+531
+00:26:28,530 --> 00:26:32,570
+we could figure out how to understand the world and make predictions and do things that we couldn't
+
+532
+00:26:32,570 --> 00:26:33,930
+without this deep understanding.
+
+533
+00:26:34,360 --> 00:26:36,580
+I don't know.
+
+534
+00:26:36,580 --> 00:26:39,910
+That seems like innately awesome.
+
+535
+00:26:40,180 --> 00:26:42,570
+It's interesting how consistent, over time, what humans want from AI,
+
+536
+00:26:42,570 --> 00:26:44,330
+because something you're describing is very similar.
+
+537
+00:26:44,330 --> 00:26:46,980
+I just reread the biography of Claude Shannon for the second time,
+
+538
+00:26:46,980 --> 00:26:49,990
+and I had forgotten because I hadn't read the book in maybe five years,
+
+539
+00:26:49,990 --> 00:26:54,470
+and I forgot that him and Alan Turing used to meet every day for coffee when they were both at Bell Labs.
+
+540
+00:26:54,470 --> 00:26:55,820
+This is like 1940s.
+
+541
+00:26:55,820 --> 00:26:56,570
+Yeah.
+
+542
+00:26:56,570 --> 00:26:58,520
+And they would just talk about AI.
+
+543
+00:26:58,520 --> 00:26:59,270
+Yeah.
+
+544
+00:26:59,270 --> 00:27:01,220
+And they were both obsessed with their...
+
+545
+00:27:01,220 --> 00:27:02,900
+They thought it was inevitable back then,
+
+546
+00:27:02,900 --> 00:27:06,160
+and they thought it was going to happen like 15 years from there, so like 1955,
+
+547
+00:27:06,160 --> 00:27:08,370
+that we're going to have computers, which didn't exist, right?
+
+548
+00:27:08,370 --> 00:27:09,920
+They had the analog versions...
+
+549
+00:27:09,920 --> 00:27:12,080
+That are going to be smarter than humans,
+
+550
+00:27:12,080 --> 00:27:14,660
+and that anybody that thought that wasn't going to occur,
+
+551
+00:27:14,660 --> 00:27:16,300
+they thought was absolutely ridiculous.
+
+552
+00:27:16,300 --> 00:27:19,920
+And they're like, "Well, what would you want the computer to do?" He's like,
+
+553
+00:27:19,920 --> 00:27:22,410
+"Solve math problems, write poetry, like cure diseases." Like,
+
+554
+00:27:22,410 --> 00:27:24,440
+you hear this over and over again.
+
+555
+00:27:24,440 --> 00:27:28,290
+I have read a bunch of things that those guys wrote at the time,
+
+556
+00:27:28,290 --> 00:27:33,350
+and I am so sad they are not here to see it, because they were so right about everything.
+
+557
+00:27:33,350 --> 00:27:36,940
+We're finally at the moment where AI is solving novel math problems.
+
+558
+00:27:37,110 --> 00:27:38,590
+It is discovering other stuff.
+
+559
+00:27:38,590 --> 00:27:42,670
+You can argue about how good or not; I would say not very good, but it is writing poetry.
+
+560
+00:27:42,670 --> 00:27:43,590
+It's here.
+
+561
+00:27:43,590 --> 00:27:47,110
+Like, to what these guys I think they would have said, "All right, you've done it.
+
+562
+00:27:47,110 --> 00:27:48,410
+Like this is it.
+
+563
+00:27:48,410 --> 00:27:50,630
+We've got it." And that would've been so cool.
+
+564
+00:27:50,940 --> 00:27:53,970
+Yeah, this is the weird thing where everybody's just like, "Oh, it'll never do X." Like,
+
+565
+00:27:53,970 --> 00:27:55,710
+I talked to people in the music industry.
+
+566
+00:27:55,710 --> 00:27:58,460
+It's like it's never going to make great music, and then they're like, "Well,
+
+567
+00:27:58,460 --> 00:28:01,700
+do you think it's going to make a podcast?" I was like, "Of course, it's going to.
+
+568
+00:28:01,700 --> 00:28:04,870
+It's going to do everything that we can do, at least to, I would say better than,
+
+569
+00:28:04,870 --> 00:28:08,040
+even right now, better than what we can do." It's a very bizarre thing where it's like,
+
+570
+00:28:08,040 --> 00:28:11,210
+it will never surpass what is happening at this current point that I happen to be alive.
+
+571
+00:28:11,510 --> 00:28:16,380
+There's a deep human psychological flaw there, but here is, I think,
+
+572
+00:28:16,380 --> 00:28:18,300
+a more interesting question.
+
+573
+00:28:18,300 --> 00:28:21,970
+Let's say it does make a great podcast.
+
+574
+00:28:21,970 --> 00:28:27,590
+Two AIs are having a more interesting conversation than you and I are.
+
+575
+00:28:28,060 --> 00:28:29,880
+Do you think people will care?
+
+576
+00:28:29,880 --> 00:28:34,070
+Or will they want the one with the real people because we're all obsessed with people and the fact
+
+577
+00:28:34,070 --> 00:28:35,500
+that it's not real people...
+
+578
+00:28:35,500 --> 00:28:37,320
+Yeah, for this, it's more interesting.
+
+579
+00:28:37,320 --> 00:28:38,300
+It's like, oh,
+
+580
+00:28:38,300 --> 00:28:41,750
+these two people that I may be predisposed to like or dislike are having a conversation that's
+
+581
+00:28:41,750 --> 00:28:42,730
+interesting to me.
+
+582
+00:28:42,730 --> 00:28:45,780
+I think for strict reference, maybe my other podcast where I'm just saying, "Hey,
+
+583
+00:28:45,780 --> 00:28:49,590
+these are some interesting ideas I read in this book," that could maybe get disrupted with other cases,
+
+584
+00:28:49,590 --> 00:28:51,900
+but especially for people that were born before this happened,
+
+585
+00:28:51,900 --> 00:28:53,840
+maybe it's different for your son, you know?
+
+586
+00:28:53,840 --> 00:28:54,810
+Maybe.
+
+587
+00:28:54,810 --> 00:29:02,530
+But for me, it's just like, I think humans are going to always be drawn to humans.
+
+588
+00:29:02,530 --> 00:29:05,190
+I really deeply believe that.
+
+589
+00:29:05,460 --> 00:29:07,660
+I think there are a lot of other jobs that could face significant transition,
+
+590
+00:29:07,660 --> 00:29:09,610
+but stuff that's about people, stuff that's about people's connection to people,
+
+591
+00:29:09,610 --> 00:29:10,680
+and people liking other people,
+
+592
+00:29:10,680 --> 00:29:12,880
+that stuff feels like it gets more valuable in the post-AI world, not less.
+
+593
+00:29:12,880 --> 00:29:14,930
+I may be actually the wrong person to talk about this stuff,
+
+594
+00:29:14,930 --> 00:29:17,120
+because I kind of deeply desire, even though my entire work is digital,
+
+595
+00:29:17,120 --> 00:29:19,840
+it's broadcast all over the world, it's just like I deeply desire more of an analog life.
+
+596
+00:29:19,840 --> 00:29:21,160
+I like reading physical books.
+
+597
+00:29:21,160 --> 00:29:22,170
+I do too.
+
+598
+00:29:22,170 --> 00:29:25,310
+Like when I was talking to Kelly, I was like, "I didn't want to get on Zoom.
+
+599
+00:29:25,310 --> 00:29:26,930
+Call me or we'll talk in person."
+
+600
+00:29:26,930 --> 00:29:27,630
+Yeah.
+
+601
+00:29:27,630 --> 00:29:28,790
+I like physical shit.
+
+602
+00:29:28,790 --> 00:29:29,800
+I don't like...
+
+603
+00:29:29,800 --> 00:29:30,770
+That's interesting.
+
+604
+00:29:30,770 --> 00:29:31,930
+I'm like that too.
+
+605
+00:29:31,930 --> 00:29:32,630
+Yeah.
+
+606
+00:29:32,630 --> 00:29:33,790
+I don't read e-books.
+
+607
+00:29:33,790 --> 00:29:34,560
+Yeah.
+
+608
+00:29:34,560 --> 00:29:36,210
+I don't like Zoom meetings.
+
+609
+00:29:36,210 --> 00:29:38,960
+I like to be with people in the real world.
+
+610
+00:29:38,960 --> 00:29:40,910
+I definitely think there's a subset of weirdos,
+
+611
+00:29:40,910 --> 00:29:45,310
+and there are probably a lot of them that live in the city that don't like humans and only want to
+
+612
+00:29:45,310 --> 00:29:46,480
+communicate with computers,
+
+613
+00:29:46,480 --> 00:29:49,180
+but it's just like, I think that's a tiny percentage of humanity.
+
+614
+00:29:49,180 --> 00:29:51,490
+I think it's a tiny percentage of humanity.
+
+615
+00:29:51,490 --> 00:29:54,170
+This is why I think the world is, on the whole,
+
+616
+00:29:54,170 --> 00:29:56,440
+not going to be that different even with superintelligence.
+
+617
+00:29:56,440 --> 00:30:00,000
+Like people are still going to be very fundamentally wired to care about other people,
+
+618
+00:30:00,000 --> 00:30:02,930
+to want to be around other people, to interact with other people.
+
+619
+00:30:02,930 --> 00:30:07,180
+And there will be some people who just get obsessed with the models and just think humans are in
+
+620
+00:30:07,180 --> 00:30:09,830
+the way or a danger to be contended with or whatever,
+
+621
+00:30:09,830 --> 00:30:12,090
+and for most people, it'll be the whole point.
+
+622
+00:30:12,090 --> 00:30:15,440
+Well, I think it's very important that when we do find people like that,
+
+623
+00:30:15,440 --> 00:30:18,590
+for them to be called out and make sure they don't acquire power.
+
+624
+00:30:18,590 --> 00:30:20,250
+I certainly agree with that.
+
+625
+00:30:20,250 --> 00:30:23,020
+Maybe the two big risks that I'm most worried about with AI,
+
+626
+00:30:23,020 --> 00:30:25,990
+which are a little bit in tension, one is a loss of control,
+
+627
+00:30:25,990 --> 00:30:29,730
+where AI somehow just becomes too powerful in a way that we can't guarantee control of it,
+
+628
+00:30:29,730 --> 00:30:31,730
+and the other is power gets too centralized,
+
+629
+00:30:31,730 --> 00:30:34,700
+where you have one company or model or person with too much power.
+
+630
+00:30:34,840 --> 00:30:41,340
+And in both of these, the fundamental thing is like,
+
+631
+00:30:41,340 --> 00:30:50,250
+I think it's a very anti-human position for either of these things to happen.
+
+632
+00:30:50,650 --> 00:30:54,710
+The right approach is to say, "We want people deeply in control of the future.
+
+633
+00:30:54,710 --> 00:30:58,310
+We want people deeply empowered." People are the whole point of this all.
+
+634
+00:30:58,310 --> 00:30:59,560
+Like, this is...
+
+635
+00:30:59,560 --> 00:31:04,390
+We are not going to sit here and gradually hand over control to an AI model because we don't trust
+
+636
+00:31:04,390 --> 00:31:05,490
+or like people.
+
+637
+00:31:05,490 --> 00:31:10,410
+And it's a very misanthropic thing to say we're going to just put all of our trust in this model
+
+638
+00:31:10,410 --> 00:31:13,530
+and let it have all the power and decision-making over the world.
+
+639
+00:31:13,530 --> 00:31:17,830
+But I think there are some people in the world who think that's the right outcome.
+
+640
+00:31:18,680 --> 00:31:23,480
+There's another version of this, which is because we don't trust people,
+
+641
+00:31:23,480 --> 00:31:29,720
+we have to limit who gets access to this technology and how they can use it,
+
+642
+00:31:29,720 --> 00:31:33,070
+and all of these terrible things could happen.
+
+643
+00:31:33,070 --> 00:31:35,690
+And out of fear of those,
+
+644
+00:31:35,690 --> 00:31:40,840
+we are going to concentrate power in the hands of a few companies,
+
+645
+00:31:40,840 --> 00:31:47,080
+and we're not going to let other people use this, but we'll give them some benefits.
+
+646
+00:31:47,860 --> 00:31:49,430
+Like, my caricature of this is,
+
+647
+00:31:49,430 --> 00:31:52,320
+I think there are some people in the AI field who effectively say,
+
+648
+00:31:52,320 --> 00:31:54,830
+"We're going to give the world a cure to all disease,
+
+649
+00:31:54,830 --> 00:31:58,460
+and we're going to make stuff really cheap in exchange for people giving up their autonomy and
+
+650
+00:31:58,460 --> 00:32:00,040
+impact over the future and power,
+
+651
+00:32:00,040 --> 00:32:02,920
+and also in the name of safety, and also just absolutely rampant inequality."
+
+652
+00:32:03,320 --> 00:32:10,390
+Like, there will be people that have access to huge amounts of wealth and power,
+
+653
+00:32:10,390 --> 00:32:14,820
+and other people just get a pretty good everything.
+
+654
+00:32:14,820 --> 00:32:18,560
+And this is a terrible sales pitch.
+
+655
+00:32:18,560 --> 00:32:25,500
+This is a very anti-human sales pitch that somehow people feel willing to make.
+
+656
+00:32:25,500 --> 00:32:30,610
+Why do you think they feel willing to make that?
+
+657
+00:32:30,610 --> 00:32:33,900
+I think it's fear and power.
+
+658
+00:32:35,670 --> 00:32:38,150
+I think when people talk about the risks of AI,
+
+659
+00:32:38,150 --> 00:32:42,870
+I think there are a lot of people who are so nervous about the magnitude of those risks and get so
+
+660
+00:32:42,870 --> 00:32:46,570
+taken by that and feel a need to protect the world from that that they're like,
+
+661
+00:32:46,570 --> 00:32:50,680
+"We should trade off a lot of liberty for safety here because this is unlike other risks we've
+
+662
+00:32:50,680 --> 00:32:55,400
+seen." But then I think that also ends up kind of like a way to justify a lot of power-seeking behavior.
+
+663
+00:32:56,380 --> 00:32:57,940
+Everything when I read,
+
+664
+00:32:57,940 --> 00:33:02,290
+like when I was just saying what Claude Shannon was saying or Alan Turing,
+
+665
+00:33:02,290 --> 00:33:06,630
+at least in the books that I've read, it's more of an optimistic, like,
+
+666
+00:33:06,630 --> 00:33:11,530
+"We're going to invent things that make our lives better and can do things for us."
+
+667
+00:33:11,530 --> 00:33:16,680
+You are totally right that if you go back to the Claude Shannon, Alan Turing era,
+
+668
+00:33:16,680 --> 00:33:21,820
+they talked about how wonderful AGI would be and all the things that it would do.
+
+669
+00:33:21,820 --> 00:33:26,630
+And when we started, we really had a lot of pressure from the doomers.
+
+670
+00:33:27,580 --> 00:33:32,720
+Now, the part of the doomers that I agree with is this is a powerful technology,
+
+671
+00:33:32,720 --> 00:33:35,810
+and we should err on the side of safety,
+
+672
+00:33:35,810 --> 00:33:39,490
+and we should act with caution at each level of technology.
+
+673
+00:33:39,490 --> 00:33:45,090
+The part of the doomers that I don't agree with is that it's an unsolvable problem.
+
+674
+00:33:45,090 --> 00:33:48,210
+If you go back to the beginning of OpenAI,
+
+675
+00:33:48,210 --> 00:33:51,320
+I think there would've been two widely held opinions.
+
+676
+00:33:51,320 --> 00:33:55,060
+Number one, not at all, and certainly not in 10 years,
+
+677
+00:33:55,060 --> 00:33:58,500
+were we going to build something that was very AGI-like.
+
+678
+00:33:59,350 --> 00:34:04,340
+And then conditioned on if we did, we certainly were not going to be able to make it safe.
+
+679
+00:34:04,340 --> 00:34:08,450
+If you had an AI that was smarter in many ways than a lot of the smartest people,
+
+680
+00:34:08,450 --> 00:34:09,910
+most of the smartest people,
+
+681
+00:34:09,910 --> 00:34:13,210
+then the doomers would say surely at that point the world would've been destroyed,
+
+682
+00:34:13,210 --> 00:34:14,880
+the alignment then would have failed,
+
+683
+00:34:14,880 --> 00:34:17,970
+and there were just these very confidently held positions about what would've happened.
+
+684
+00:34:17,970 --> 00:34:21,480
+A decade on we have built something that I think most people, at the time,
+
+685
+00:34:21,480 --> 00:34:22,950
+would've said is very AGI-like,
+
+686
+00:34:22,950 --> 00:34:27,270
+and a lot of good things have happened and the kind of crazy bad predictions of the world ending
+
+687
+00:34:27,270 --> 00:34:28,330
+have not happened.
+
+688
+00:34:28,860 --> 00:34:33,000
+So, I think that should update people's predictions about the future.
+
+689
+00:34:33,000 --> 00:34:37,680
+There are still higher-stakes challenges in front of us to solve, but our approach,
+
+690
+00:34:37,680 --> 00:34:40,540
+this is another thing I learned from startups,
+
+691
+00:34:40,540 --> 00:34:45,210
+of the way you do things is to put things out into the world,
+
+692
+00:34:45,210 --> 00:34:49,880
+get feedback from your customers, see where they break, see where they don't break.
+
+693
+00:34:49,880 --> 00:34:53,370
+That is the way you make a good product.
+
+694
+00:34:53,370 --> 00:34:57,190
+That is also the way you make a safe product.
+
+695
+00:34:57,370 --> 00:35:03,050
+And we have made way more progress on AI safety than I think most people thought we would when we started.
+
+696
+00:35:03,050 --> 00:35:03,840
+Why?
+
+697
+00:35:03,840 --> 00:35:07,570
+Because there are a billion people using your products on a weekly basis?
+
+698
+00:35:07,570 --> 00:35:11,790
+And each time we get a new level of model, we put it out in the world,
+
+699
+00:35:11,790 --> 00:35:14,240
+and we see what what works, what doesn't work,
+
+700
+00:35:14,240 --> 00:35:18,910
+where people need us to relax the guardrails because they have good things they want to use it for,
+
+701
+00:35:18,910 --> 00:35:21,800
+where we have alignment failures, where we have safety systems failures.
+
+702
+00:35:21,800 --> 00:35:24,550
+ChatGPT's only been out like less than four years.
+
+703
+00:35:24,550 --> 00:35:27,300
+A billion people use it, and sensitive, important stuff.
+
+704
+00:35:27,860 --> 00:35:32,970
+And the fact that we can deliver something that is broadly considered safe, of course,
+
+705
+00:35:32,970 --> 00:35:34,970
+there are issues with it.
+
+706
+00:35:34,970 --> 00:35:39,200
+Like, in that short of a timeframe with such a powerful technology,
+
+707
+00:35:39,200 --> 00:35:44,380
+I think there is no way we could have done that in an ivory tower.
+
+708
+00:35:44,380 --> 00:35:49,540
+And this is how I believe you build good, safe, robust, useful technology and products,
+
+709
+00:35:49,540 --> 00:35:53,130
+and I think is a great learning of Y Combinator.
+
+710
+00:35:53,300 --> 00:36:00,180
+And it would've seemed to most of the AI safety people totally impossible to get to this stage and
+
+711
+00:36:00,180 --> 00:36:03,670
+still have the level of safety guarantees we have.
+
+712
+00:36:03,670 --> 00:36:07,140
+Now, I do think it gets harder from here,
+
+713
+00:36:07,140 --> 00:36:12,290
+but I don't think you're going to solve it by disconnecting yourself from reality.
+
+714
+00:36:12,290 --> 00:36:15,300
+Why does it get harder from here?
+
+715
+00:36:15,300 --> 00:36:21,810
+Because the smartest people in the world are about as smart as the smartest models in the world,
+
+716
+00:36:21,810 --> 00:36:24,620
+and that's going to flip right now?
+
+717
+00:36:24,620 --> 00:36:25,520
+Yeah.
+
+718
+00:36:25,520 --> 00:36:27,820
+Direction, I think that's right.
+
+719
+00:36:27,960 --> 00:36:33,150
+I think that the models are just so incredibly capable and improving on such a steep trajectory
+
+720
+00:36:33,150 --> 00:36:34,710
+that the unknown unknowns,
+
+721
+00:36:34,710 --> 00:36:38,230
+maybe they don't get harder relatively, but from an absolute perspective,
+
+722
+00:36:38,230 --> 00:36:39,510
+they seem harder.
+
+723
+00:36:39,510 --> 00:36:45,080
+And I think we'll have to make a bunch of difficult decisions about when we delay development,
+
+724
+00:36:45,080 --> 00:36:48,230
+when we sort of say, "Okay, you know what?
+
+725
+00:36:48,230 --> 00:36:50,730
+Let's have contact with reality now," or,
+
+726
+00:36:50,730 --> 00:36:54,680
+"Let's wait longer to really study this more." Talking to someone recently,
+
+727
+00:36:54,680 --> 00:37:00,100
+and something that stuck in my mind is that the FAA has helped make flying incredibly safe.
+
+728
+00:37:00,470 --> 00:37:04,530
+Flying on the surface seems like this extremely dangerous thing,
+
+729
+00:37:04,530 --> 00:37:09,310
+and you probably get on an airplane without giving it much thought.
+
+730
+00:37:09,310 --> 00:37:11,370
+And this was certainly...
+
+731
+00:37:11,370 --> 00:37:16,160
+Airplanes are not that old in the long trajectory of human history,
+
+732
+00:37:16,160 --> 00:37:20,960
+and this was certainly not the case at the beginning of airplanes.
+
+733
+00:37:20,960 --> 00:37:25,170
+They have extremely robust accident reporting, extremely clear-eyed.
+
+734
+00:37:25,170 --> 00:37:28,360
+They never try to hand-wave over something.
+
+735
+00:37:28,500 --> 00:37:32,200
+They want to extract as much information as possible.
+
+736
+00:37:32,200 --> 00:37:35,990
+And in some sense, I think with any new technology,
+
+737
+00:37:35,990 --> 00:37:40,110
+an approach like that works very well and is often underappreciated.
+
+738
+00:37:40,110 --> 00:37:43,910
+So when we started deploying our models, when we said,
+
+739
+00:37:43,910 --> 00:37:49,060
+"We're going to put ChatGPT out in the world," we know the model's imperfect.
+
+740
+00:37:49,060 --> 00:37:51,020
+We know it hallucinates.
+
+741
+00:37:51,020 --> 00:37:53,790
+We know it can do bizarre things,
+
+742
+00:37:53,790 --> 00:37:58,220
+but we also know that the world's got to experience this technology.
+
+743
+00:37:59,770 --> 00:38:05,630
+We've got to learn how to make it safe, and we got to put the power in people's hands.
+
+744
+00:38:05,630 --> 00:38:08,690
+We cannot just use this to impose our worldview.
+
+745
+00:38:08,690 --> 00:38:13,960
+We cannot use this to go sit in a lab and try to think through all the impacts,
+
+746
+00:38:13,960 --> 00:38:17,900
+which won't work anyway, because society and the models are going to co-evolve.
+
+747
+00:38:17,900 --> 00:38:21,800
+Like, we have to all do this together as this joint product.
+
+748
+00:38:22,940 --> 00:38:25,050
+And then we'll do very good accident reporting.
+
+749
+00:38:25,050 --> 00:38:26,960
+We will study when something goes wrong.
+
+750
+00:38:26,960 --> 00:38:29,070
+We will put out a very clear postmortem.
+
+751
+00:38:29,070 --> 00:38:31,170
+We will learn as much as we can.
+
+752
+00:38:31,170 --> 00:38:33,410
+We will not only improve our own technology and products,
+
+753
+00:38:33,410 --> 00:38:36,010
+but we'll try to share those learnings with other people building AI.
+
+754
+00:38:36,010 --> 00:38:37,890
+I think that's worked surprisingly well so far,
+
+755
+00:38:37,890 --> 00:38:40,840
+and that was good examples from the history of technology, good examples from startups.
+
+756
+00:38:41,240 --> 00:38:45,020
+Deel is how the best founders turn the world into their talent pool.
+
+757
+00:38:45,020 --> 00:38:47,960
+I've been studying how history's greatest founders operate for a decade,
+
+758
+00:38:47,960 --> 00:38:52,480
+and one thing they all have in common is that they understand that recruiting and hiring the very
+
+759
+00:38:52,480 --> 00:38:54,510
+best talent is your most important priority.
+
+760
+00:38:54,510 --> 00:38:58,470
+A players recognize other A players, which is why top companies like Ramp, Shopify,
+
+761
+00:38:58,470 --> 00:39:00,680
+ElevenLabs, Uber, and DoorDash all use Deel.
+
+762
+00:39:00,680 --> 00:39:05,510
+Many of the top founders I know have personally invested in Deel after using their product.
+
+763
+00:39:05,510 --> 00:39:10,210
+And what they discovered is that Deel is the best company in the world at building infrastructure
+
+764
+00:39:10,210 --> 00:39:11,410
+for global hiring.
+
+765
+00:39:11,410 --> 00:39:16,510
+Deel will help your business hire, pay, and manage any worker, anywhere in the world,
+
+766
+00:39:16,510 --> 00:39:23,460
+so you can retain the best talent anywhere and spend the rest of your time focusing on what you do best:
+
+767
+00:39:23,460 --> 00:39:25,460
+delivering value to your customers.
+
+768
+00:39:25,460 --> 00:39:31,280
+The founder of ElevenLabs has a great description of the value Deel can give your company.
+
+769
+00:39:31,280 --> 00:39:35,780
+He said, "We built ElevenLabs to break down language and communication barriers.
+
+770
+00:39:35,800 --> 00:39:39,320
+With Deel enabling us to hire and support exceptional talent anywhere,
+
+771
+00:39:39,320 --> 00:39:42,560
+we can accelerate our innovation and bring more voices, stories,
+
+772
+00:39:42,560 --> 00:39:47,200
+and ideas to every corner of the world." Deel is trusted by over 40,000 businesses.
+
+773
+00:39:47,200 --> 00:39:51,360
+Learn how they can help your business today by going to deel.com/senra.
+
+774
+00:39:51,360 --> 00:39:52,900
+That is deel.com/senra.
+
+775
+00:39:53,270 --> 00:39:56,940
+One thing that has to be disorienting for you, because it doesn't make any sense to me,
+
+776
+00:39:56,940 --> 00:39:59,860
+you know, essentially what I focus on is just entrepreneurs and entrepreneurship, right?
+
+777
+00:39:59,860 --> 00:40:02,820
+So all the podcasts I make are for the benefit of entrepreneurs.
+
+778
+00:40:02,820 --> 00:40:05,650
+I'm glad other people listen, but it's heavily focused on just trying to serve,
+
+779
+00:40:05,650 --> 00:40:06,950
+trying to find useful information,
+
+780
+00:40:06,950 --> 00:40:09,950
+whether it's in a biography of a dead entrepreneur or talking to somebody like you,
+
+781
+00:40:09,950 --> 00:40:12,020
+that other entrepreneurs can benefit from this conversation, right?
+
+782
+00:40:12,020 --> 00:40:12,770
+Yeah.
+
+783
+00:40:12,770 --> 00:40:14,930
+Or any of the podcasts that I make.
+
+784
+00:40:14,930 --> 00:40:17,090
+So in that, there's not a lot of...
+
+785
+00:40:17,090 --> 00:40:18,270
+Entrepreneurs love AI.
+
+786
+00:40:18,270 --> 00:40:21,490
+And I'm trying to figure out, like, if you can help me reconcile, it's like,
+
+787
+00:40:21,490 --> 00:40:23,050
+everybody uses AI, everybody hates AI.
+
+788
+00:40:23,420 --> 00:40:26,490
+What the hell is going on there?
+
+789
+00:40:26,490 --> 00:40:30,280
+Well, people are always afraid of rapid socioeconomic change.
+
+790
+00:40:30,280 --> 00:40:33,240
+Talked about the Industrial Revolution earlier.
+
+791
+00:40:33,240 --> 00:40:36,930
+I love reading about previous technological revolutions, too.
+
+792
+00:40:36,930 --> 00:40:42,520
+And people did not have universally warm and fuzzy feelings to the change that was happening
+
+793
+00:40:42,520 --> 00:40:44,670
+throughout the Industrial Revolution.
+
+794
+00:40:44,670 --> 00:40:48,500
+I think that's probably a good feature of human society,
+
+795
+00:40:48,500 --> 00:40:50,980
+that we have some built-in inertia.
+
+796
+00:40:51,220 --> 00:40:54,870
+We have some skepticism of rapid change.
+
+797
+00:40:54,870 --> 00:41:03,390
+I think that probably helps society in times of turmoil or in times of localized craziness or whatever.
+
+798
+00:41:03,390 --> 00:41:07,040
+So, some of it is probably good.
+
+799
+00:41:07,040 --> 00:41:12,590
+And I think a feature of human biology, which I believe in,
+
+800
+00:41:12,590 --> 00:41:16,010
+is never trying to fight too hard.
+
+801
+00:41:16,730 --> 00:41:19,960
+I also think a lot of the people building AI have been off saying,
+
+802
+00:41:19,960 --> 00:41:22,400
+"There's a 25% chance we're going to destroy the world,
+
+803
+00:41:22,400 --> 00:41:24,830
+and yet we're going to race ahead to do it,
+
+804
+00:41:24,830 --> 00:41:28,260
+because otherwise those bad guys will do it first." Or, you know, it's like, "Man,
+
+805
+00:41:28,260 --> 00:41:30,300
+this thing is going to be really terrible,
+
+806
+00:41:30,300 --> 00:41:34,330
+and there's going to be 50% of the jobs are going to go away in the next year,
+
+807
+00:41:34,330 --> 00:41:37,160
+and we hope you all are okay, but it seems really scary."
+
+808
+00:41:37,560 --> 00:41:39,640
+Like, we have not, as a field,
+
+809
+00:41:39,640 --> 00:41:44,760
+done a very good job of explaining to people what the benefits are and how the downsides can be mitigated,
+
+810
+00:41:44,760 --> 00:41:47,310
+and we certainly have not done a good job.
+
+811
+00:41:47,310 --> 00:41:49,930
+Even if people have had answers like, saying, "Well,
+
+812
+00:41:49,930 --> 00:41:53,990
+there's going to be a universal basic income or work will be optional," or whatever.
+
+813
+00:41:53,990 --> 00:41:58,040
+There's been very little discussion from people about how and why it's important that people have
+
+814
+00:41:58,040 --> 00:42:00,290
+more power and personal freedom in the world,
+
+815
+00:42:00,290 --> 00:42:01,190
+not less.
+
+816
+00:42:01,370 --> 00:42:03,890
+And that matters a lot to most people.
+
+817
+00:42:03,890 --> 00:42:06,760
+The ability of people to influence their own future and, collectively,
+
+818
+00:42:06,760 --> 00:42:10,950
+to design kind of where society is going to go, and the autonomy that comes with that,
+
+819
+00:42:10,950 --> 00:42:12,060
+is very important.
+
+820
+00:42:12,060 --> 00:42:15,560
+And I don't think a lot of people in the AI field...
+
+821
+00:42:15,560 --> 00:42:19,020
+They feel it for themselves, but they don't spend much time thinking about,
+
+822
+00:42:19,020 --> 00:42:22,250
+or reflecting on, or acknowledging how important that is to other people.
+
+823
+00:42:22,840 --> 00:42:27,810
+And so, to go back to that character adjacent of the sales bit, characterization of this,
+
+824
+00:42:27,810 --> 00:42:29,710
+caricaturization of the sales pitch.
+
+825
+00:42:29,710 --> 00:42:33,270
+I don't even know if that's a word from earlier.
+
+826
+00:42:33,270 --> 00:42:34,430
+It is.
+
+827
+00:42:34,430 --> 00:42:35,650
+The "Dear peasants,
+
+828
+00:42:35,650 --> 00:42:41,010
+we will bequeath upon you these gifts of a cure for cancer and material wealth and some things and
+
+829
+00:42:41,010 --> 00:42:42,200
+great entertainment.
+
+830
+00:42:42,200 --> 00:42:43,770
+And you stop complaining,
+
+831
+00:42:43,770 --> 00:42:47,870
+and we'll make all the decisions about the future and just trust us.
+
+832
+00:42:47,870 --> 00:42:50,830
+You know, we'll be benevolent dictators." Not good.
+
+833
+00:42:50,830 --> 00:42:51,980
+Not good.
+
+834
+00:42:53,210 --> 00:42:58,840
+As a lover of entrepreneurs and sort of like a student of what has made this incredible economic
+
+835
+00:42:58,840 --> 00:43:00,730
+miracle of recent centuries work,
+
+836
+00:43:00,730 --> 00:43:06,070
+really empowering people to go do new stuff and to push on the things they believe in,
+
+837
+00:43:06,070 --> 00:43:11,700
+and to have the freedom to create companies and invent technology and sort of pursue ideas and the
+
+838
+00:43:11,700 --> 00:43:14,160
+system around that that makes that happen,
+
+839
+00:43:14,160 --> 00:43:16,910
+there is nothing I believe in more strongly.
+
+840
+00:43:16,910 --> 00:43:21,340
+And I think even if people don't see themselves as an entrepreneur ever,
+
+841
+00:43:21,340 --> 00:43:26,980
+if they may never want to start a big company, they do understand how important that is.
+
+842
+00:43:27,380 --> 00:43:28,230
+And then,
+
+843
+00:43:28,230 --> 00:43:32,270
+when you hear people kind of implicitly or explicitly saying there's going to be less of that with
+
+844
+00:43:32,270 --> 00:43:35,320
+AI because a small number of people are going to have the power,
+
+845
+00:43:35,320 --> 00:43:37,960
+but they're going to make great decisions and keep everybody safe,
+
+846
+00:43:37,960 --> 00:43:39,810
+I think that's very scary to them.
+
+847
+00:43:39,810 --> 00:43:43,760
+I also think that even if maybe most people don't want to start really big companies,
+
+848
+00:43:43,760 --> 00:43:46,180
+a lot of people want to start smaller companies.
+
+849
+00:43:46,460 --> 00:43:48,350
+And that has been hard.
+
+850
+00:43:48,350 --> 00:43:52,310
+That has been something that has required a fair amount of privilege, and luck,
+
+851
+00:43:52,310 --> 00:43:54,510
+and resources to be able to do.
+
+852
+00:43:54,510 --> 00:44:00,140
+And we are about to see the greatest boom in people starting smaller businesses that we have ever seen.
+
+853
+00:44:00,140 --> 00:44:02,300
+I think AI is empowering that.
+
+854
+00:44:02,300 --> 00:44:06,180
+Now, for some reason, the field, including us, has not talked about that enough,
+
+855
+00:44:06,180 --> 00:44:09,570
+even though we see all these signs of it, and it's great,
+
+856
+00:44:09,570 --> 00:44:12,470
+and we have not built enough products to accelerate that.
+
+857
+00:44:12,470 --> 00:44:16,230
+But I think we're going to see a lot more of that.
+
+858
+00:44:16,980 --> 00:44:17,950
+It's funny.
+
+859
+00:44:17,950 --> 00:44:20,740
+We talked about Tobi Lütke earlier, at the end of the conversation,
+
+860
+00:44:20,740 --> 00:44:24,110
+and I think that's in the episode; he mentioned something I didn't even think about.
+
+861
+00:44:24,110 --> 00:44:27,100
+He's like, "Oh, yeah, you and me are in the same business." He's like,
+
+862
+00:44:27,100 --> 00:44:30,070
+"We're both trying to create more entrepreneurs." He's building infrastructure for entrepreneurs.
+
+863
+00:44:30,070 --> 00:44:30,830
+Yeah.
+
+864
+00:44:30,830 --> 00:44:33,190
+I'm building educational and inspirational podcasts for them.
+
+865
+00:44:33,190 --> 00:44:35,630
+And the crazy thing with what you just said, it's like,
+
+866
+00:44:35,630 --> 00:44:39,320
+not only I think out of any new industry, it's not that as an industry, the AI industry,
+
+867
+00:44:39,320 --> 00:44:39,980
+which...
+
+868
+00:44:40,120 --> 00:44:42,290
+It's doing the worst job I've probably ever seen.
+
+869
+00:44:42,290 --> 00:44:44,630
+And I think part of it is just the ability.
+
+870
+00:44:44,630 --> 00:44:48,230
+You guys have to get out there and talk about the stuff that you're seeing and educate.
+
+871
+00:44:48,230 --> 00:44:51,470
+There's this great book called "The Intel Trinity," and it tells the story of Intel.
+
+872
+00:44:51,470 --> 00:44:54,330
+And it's called "The Trinity" because the three main players are Bob Noyce, Andy Grove,
+
+873
+00:44:54,330 --> 00:44:55,260
+and Gordon Moore.
+
+874
+00:44:55,260 --> 00:44:57,960
+And there's a great story in the book that I never forgot.
+
+875
+00:44:58,300 --> 00:45:01,560
+They go from inventing, I think, the integrated circuit to the microprocessor.
+
+876
+00:45:01,560 --> 00:45:05,720
+And they realized that that technology was so important that it would scare their potential customers.
+
+877
+00:45:05,720 --> 00:45:08,930
+So, they went out, those three people stopped doing what they were doing,
+
+878
+00:45:08,930 --> 00:45:12,140
+and went out and started educating potential customers, investors, and the entire country.
+
+879
+00:45:12,140 --> 00:45:12,920
+Yeah.
+
+880
+00:45:12,920 --> 00:45:17,370
+And they said at one time they were putting on more classes than the local community college had in
+
+881
+00:45:17,370 --> 00:45:18,660
+their entire course catalog.
+
+882
+00:45:18,660 --> 00:45:19,890
+That's how much.
+
+883
+00:45:19,890 --> 00:45:21,730
+They made it a top priority, like,
+
+884
+00:45:21,730 --> 00:45:25,370
+"We're going to get out and educate about this new technology." And it's just like, well,
+
+885
+00:45:25,370 --> 00:45:27,210
+why isn't anybody in AI doing that?
+
+886
+00:45:27,290 --> 00:45:28,330
+I mean, no excuses.
+
+887
+00:45:28,330 --> 00:45:29,500
+We should be doing more.
+
+888
+00:45:29,500 --> 00:45:30,920
+I think we've tried versions of this.
+
+889
+00:45:30,920 --> 00:45:32,210
+We haven't gotten it quite right.
+
+890
+00:45:32,210 --> 00:45:33,500
+Well, you're doing it right now.
+
+891
+00:45:33,500 --> 00:45:35,690
+This is one of the points of the reason I wanted to talk to you about,
+
+892
+00:45:35,690 --> 00:45:36,900
+because I use AI all the time.
+
+893
+00:45:36,900 --> 00:45:37,570
+Yeah.
+
+894
+00:45:37,570 --> 00:45:38,240
+Yeah.
+
+895
+00:45:38,240 --> 00:45:40,030
+I think it's fascinating, but you have such, like this...
+
+896
+00:45:40,030 --> 00:45:42,310
+You have a view that makes mine look like the view of an ant.
+
+897
+00:45:42,330 --> 00:45:46,200
+Like, you have just so much stuff in your head that I want to get out and be like, "Hey,
+
+898
+00:45:46,200 --> 00:45:47,500
+you have all this context."
+
+899
+00:45:47,500 --> 00:45:48,610
+I doubt that.
+
+900
+00:45:48,610 --> 00:45:50,430
+And you're inventing this incredible technology.
+
+901
+00:45:50,430 --> 00:45:53,010
+I would love to know how other people are using it.
+
+902
+00:45:53,010 --> 00:45:54,600
+Actually, before we even get to other people,
+
+903
+00:45:54,600 --> 00:45:56,200
+I heard you say something that was interesting,
+
+904
+00:45:56,200 --> 00:45:58,930
+that I think ties to what you just said about; kind of like, "We're inventing technology,
+
+905
+00:45:58,930 --> 00:46:00,110
+the technology's increasing rapidly,
+
+906
+00:46:00,110 --> 00:46:02,850
+but the adoption should be slow and deliberate." And I heard you on another podcast saying,
+
+907
+00:46:02,850 --> 00:46:03,440
+"Hey,
+
+908
+00:46:03,440 --> 00:46:06,460
+I'm even considering how much should I let AI see every single thing that's on my computer?" You
+
+909
+00:46:06,460 --> 00:46:07,620
+want to talk about that?
+
+910
+00:46:07,860 --> 00:46:12,210
+With the latest generation of models, I don't want to say they feel smart enough,
+
+911
+00:46:12,210 --> 00:46:15,790
+because I think we should always aspire for them to get smarter,
+
+912
+00:46:15,790 --> 00:46:17,540
+but they are pretty smart.
+
+913
+00:46:17,540 --> 00:46:23,220
+And I feel more limited at this point by the amount of useful context AI has on me.
+
+914
+00:46:23,220 --> 00:46:28,050
+Like, I want the AI to know as much as it can to help me.
+
+915
+00:46:28,050 --> 00:46:33,450
+I want it to be doing things I can't or don't want to do on my own.
+
+916
+00:46:33,450 --> 00:46:37,420
+Like, I'm not going to read every post on our internal Slack.
+
+917
+00:46:38,140 --> 00:46:48,540
+I'm not going to go read every story a customer has to tell about where ChatGPT worked for them or
+
+918
+00:46:48,540 --> 00:46:49,990
+failed them.
+
+919
+00:46:49,990 --> 00:46:51,560
+I can't.
+
+920
+00:46:51,560 --> 00:46:56,730
+And then there's other stuff of, like, I just...
+
+921
+00:46:56,730 --> 00:47:03,150
+I probably could read more research papers than I do, but oh,
+
+922
+00:47:03,150 --> 00:47:08,580
+it takes a lot of mental energy and, you know?
+
+923
+00:47:09,020 --> 00:47:14,390
+But I would love to have an AI agent that is constantly trying to be helpful to me,
+
+924
+00:47:14,390 --> 00:47:18,110
+and that can look at and understand more context than I can,
+
+925
+00:47:18,110 --> 00:47:22,390
+or that I have time for or energy for, to do on my own,
+
+926
+00:47:22,390 --> 00:47:28,300
+and can help bring that context to bear and give me good advice when I have to make a decision.
+
+927
+00:47:28,300 --> 00:47:31,930
+So, I think we focused, correctly, so much on model intelligence that,
+
+928
+00:47:31,930 --> 00:47:33,450
+on the product side,
+
+929
+00:47:33,450 --> 00:47:38,940
+we have not yet thought enough about what it means to give a model more context than any person
+
+930
+00:47:38,940 --> 00:47:42,310
+could have and help advise that person on their big decisions.
+
+931
+00:47:46,970 --> 00:47:51,660
+My sense is we are just on the precipice of being able to see a very different way of working with
+
+932
+00:47:51,660 --> 00:47:54,330
+AI on an axis where people just can't get this good.
+
+933
+00:47:54,330 --> 00:47:56,180
+There are plenty of very smart people,
+
+934
+00:47:56,180 --> 00:48:00,840
+but there is no one that can read tens of thousands of pages of context in some small number of seconds.
+
+935
+00:48:00,840 --> 00:48:02,880
+And really, I could use that accurately.
+
+936
+00:48:02,880 --> 00:48:07,690
+And this is something that AI can do that is just going to be very new and an incredible supplement.
+
+937
+00:48:08,120 --> 00:48:09,770
+You've read all these biographies.
+
+938
+00:48:09,770 --> 00:48:12,120
+There are probably times where you vaguely remember something that,
+
+939
+00:48:12,120 --> 00:48:14,650
+if you could remember a specific anecdote from one of them,
+
+940
+00:48:14,650 --> 00:48:17,560
+it would really help an entrepreneur in one moment for that particular entrepreneur,
+
+941
+00:48:17,560 --> 00:48:19,340
+right, when you were talking to them.
+
+942
+00:48:19,340 --> 00:48:22,750
+But maybe you forgot it, or maybe you don't remember it exactly right.
+
+943
+00:48:22,750 --> 00:48:25,720
+I built my own AI tool, so I use it internally.
+
+944
+00:48:25,720 --> 00:48:26,930
+There you go.
+
+945
+00:48:26,930 --> 00:48:28,800
+So, you know what it is?
+
+946
+00:48:28,800 --> 00:48:30,230
+It's only trained on...
+
+947
+00:48:30,230 --> 00:48:31,060
+Since 2018,
+
+948
+00:48:31,060 --> 00:48:34,940
+I've kept every single note and highlight from every single book that I've ever used into this database,
+
+949
+00:48:34,940 --> 00:48:36,720
+and I would search it for that.
+
+950
+00:48:36,720 --> 00:48:39,750
+And then when the work that you guys do came out, then I added...
+
+951
+00:48:39,750 --> 00:48:42,130
+So I have it trained on that, then every note, every highlight,
+
+952
+00:48:42,130 --> 00:48:44,190
+and then all the transcripts from my episodes of Founders.
+
+953
+00:48:44,190 --> 00:48:46,870
+I use this thing every single day to make every single episode.
+
+954
+00:48:46,870 --> 00:48:47,800
+That's awesome.
+
+955
+00:48:47,800 --> 00:48:49,590
+So, I'm working on Claude Shannon, right?
+
+956
+00:48:49,590 --> 00:48:52,300
+The Claude Shannon episode came out, I don't know, two or three weeks ago,
+
+957
+00:48:52,300 --> 00:48:54,210
+whenever it was, and I'm asking questions about all...
+
+958
+00:48:54,210 --> 00:48:56,600
+I was like, "Hey, what did Bob Noyce say about this?" Or,
+
+959
+00:48:56,600 --> 00:48:58,830
+"What did Rockefeller do about this?" And I made the episode.
+
+960
+00:48:58,830 --> 00:49:00,010
+I read the book.
+
+961
+00:49:00,010 --> 00:49:01,200
+I took the note.
+
+962
+00:49:01,200 --> 00:49:03,330
+I don't remember it because it was seven years ago.
+
+963
+00:49:03,330 --> 00:49:04,040
+Yeah.
+
+964
+00:49:04,040 --> 00:49:04,950
+It's incredible.
+
+965
+00:49:04,950 --> 00:49:06,290
+This is what I mean.
+
+966
+00:49:06,290 --> 00:49:07,000
+Yeah.
+
+967
+00:49:07,000 --> 00:49:08,500
+I was like, AI's f****** awesome.
+
+968
+00:49:08,500 --> 00:49:09,680
+That is so cool.
+
+969
+00:49:09,680 --> 00:49:11,980
+Let's get into how you think about running the company, right?
+
+970
+00:49:11,980 --> 00:49:13,120
+So, you're spending your time,
+
+971
+00:49:13,120 --> 00:49:15,380
+you said your main focus is getting more compute and then research, right?
+
+972
+00:49:15,380 --> 00:49:16,080
+Yeah.
+
+973
+00:49:16,080 --> 00:49:16,790
+Okay.
+
+974
+00:49:16,790 --> 00:49:19,240
+So, you want the models to be the best in the world.
+
+975
+00:49:19,240 --> 00:49:22,170
+But how do you think about, like, do you have to build your own products?
+
+976
+00:49:22,170 --> 00:49:23,510
+Now, you built Codex, right?
+
+977
+00:49:23,510 --> 00:49:24,380
+What are...
+
+978
+00:49:24,380 --> 00:49:26,190
+I don't even know the f****** product lines.
+
+979
+00:49:26,190 --> 00:49:27,850
+Like, where's all the revenue coming from?
+
+980
+00:49:28,120 --> 00:49:31,540
+Actually, I think we should be more of a platform company than a product company.
+
+981
+00:49:31,540 --> 00:49:32,280
+Okay.
+
+982
+00:49:32,280 --> 00:49:34,560
+We will build products, of course, but the products...
+
+983
+00:49:34,560 --> 00:49:36,450
+Well, how many products do you have?
+
+984
+00:49:36,450 --> 00:49:37,570
+Let's back up.
+
+985
+00:49:37,570 --> 00:49:39,460
+How many products do you have now?
+
+986
+00:49:39,460 --> 00:49:41,360
+We just merged ChatGPT and Codex together.
+
+987
+00:49:41,360 --> 00:49:42,100
+Okay.
+
+988
+00:49:42,100 --> 00:49:44,560
+So we used to have ChatGPT, Codex, and the API.
+
+989
+00:49:44,560 --> 00:49:45,300
+Okay.
+
+990
+00:49:45,300 --> 00:49:48,340
+And Codex is sort of unfortunately named, but it was not just coding.
+
+991
+00:49:48,340 --> 00:49:51,190
+It could kind of do any kind of work, which confused people.
+
+992
+00:49:51,190 --> 00:49:52,510
+I'm confused by that.
+
+993
+00:49:52,510 --> 00:49:53,250
+Yes.
+
+994
+00:49:53,250 --> 00:49:53,990
+Okay.
+
+995
+00:49:53,990 --> 00:49:55,500
+As were many other people.
+
+996
+00:49:55,700 --> 00:50:01,350
+What I think most people want is the sort of like single-interface to their own personal or their
+
+997
+00:50:01,350 --> 00:50:05,260
+company's AGI that can kind of help them with whatever they need,
+
+998
+00:50:05,260 --> 00:50:10,330
+and then the ability with an API to build anything they want on top of it.
+
+999
+00:50:10,330 --> 00:50:14,560
+And that is the platform that we should offer to the world.
+
+1000
+00:50:14,560 --> 00:50:16,950
+We're going to sell great AI.
+
+1001
+00:50:16,950 --> 00:50:21,480
+At every point on the cost performance curve, we will be the best.
+
+1002
+00:50:21,480 --> 00:50:25,700
+You know, you want really high-end AI to discover science, that's great.
+
+1003
+00:50:25,880 --> 00:50:30,420
+You want really inexpensive AI to do a massive amount of volume of work that maybe does require
+
+1004
+00:50:30,420 --> 00:50:31,720
+genius-level intelligence;
+
+1005
+00:50:31,720 --> 00:50:33,530
+we've got you covered there, too.
+
+1006
+00:50:33,530 --> 00:50:36,810
+And, you know, thinking about this as a sort of...
+
+1007
+00:50:36,810 --> 00:50:40,010
+People talk about different ways, a new utility, a new commodity,
+
+1008
+00:50:40,010 --> 00:50:44,190
+whatever you want to call it, like, people want to use a lot of AI,
+
+1009
+00:50:44,190 --> 00:50:49,380
+and they want it at a low cost, and they want it to be fast and to work well,
+
+1010
+00:50:49,380 --> 00:50:51,570
+and have their context, and be smooth.
+
+1011
+00:50:51,570 --> 00:50:52,940
+We got you.
+
+1012
+00:50:53,140 --> 00:50:55,170
+And then, there's a single product, which is,
+
+1013
+00:50:55,170 --> 00:50:57,190
+"I need to ask the AI something." Eventually,
+
+1014
+00:50:57,190 --> 00:51:00,600
+maybe it's "The AI should proactively offer me things." But you will have this interface,
+
+1015
+00:51:00,600 --> 00:51:04,400
+which started as a chatbot and now also has coding agents, and I think, at some point,
+
+1016
+00:51:04,400 --> 00:51:06,430
+will feel like a more persistent agent to...
+
+1017
+00:51:06,430 --> 00:51:09,940
+This AI that is running on whatever you need it to run on.
+
+1018
+00:51:09,940 --> 00:51:11,170
+But that's it.
+
+1019
+00:51:11,170 --> 00:51:13,990
+I don't think we should go build every product category.
+
+1020
+00:51:13,990 --> 00:51:17,730
+I don't think we should go try to compete with all of our customers.
+
+1021
+00:51:17,730 --> 00:51:20,780
+I don't think we should try to subsume the entire economy.
+
+1022
+00:51:20,920 --> 00:51:25,130
+I think we should offer this platform and try to have one hundred million new businesses and eight
+
+1023
+00:51:25,130 --> 00:51:27,670
+billion people use it in all kinds of new ways.
+
+1024
+00:51:27,670 --> 00:51:29,940
+So, one kind of direct interface to the product,
+
+1025
+00:51:29,940 --> 00:51:32,210
+one API for people to use however they want.
+
+1026
+00:51:32,210 --> 00:51:34,320
+Those eventually come more and more together, too,
+
+1027
+00:51:34,320 --> 00:51:38,300
+and then it's all about what people do with it, build on top of it, whatever else.
+
+1028
+00:51:38,300 --> 00:51:41,060
+What mistakes did you make to have to learn that?
+
+1029
+00:51:41,060 --> 00:51:43,780
+I feel like you've had to kill some good ideas to,
+
+1030
+00:51:43,780 --> 00:51:46,710
+and sacrifice going after the great with your full intensity and focus.
+
+1031
+00:51:46,710 --> 00:51:47,480
+Yes.
+
+1032
+00:51:47,480 --> 00:51:49,580
+Yeah, I think killing the good ideas...
+
+1033
+00:51:49,720 --> 00:51:50,420
+Like,
+
+1034
+00:51:50,420 --> 00:51:55,300
+sacrificing the good ideas to go after the great ideas is kind of the hardest lesson for any
+
+1035
+00:51:55,300 --> 00:51:56,980
+entrepreneur or business to learn.
+
+1036
+00:51:56,980 --> 00:51:59,210
+It sucks to kill good ideas.
+
+1037
+00:51:59,210 --> 00:52:03,400
+And no matter how much you think you're going to do it, you...
+
+1038
+00:52:03,400 --> 00:52:05,070
+People, everyone, like, kind of,
+
+1039
+00:52:05,070 --> 00:52:08,460
+maybe just by the nature of who chooses to be an entrepreneur,
+
+1040
+00:52:08,460 --> 00:52:10,380
+seems to do terrible at this.
+
+1041
+00:52:10,380 --> 00:52:12,050
+I'm terrible at this.
+
+1042
+00:52:12,050 --> 00:52:14,280
+I know I'm bad at this.
+
+1043
+00:52:15,130 --> 00:52:19,660
+But last year, for example, we killed Sora, which was a good product and fun and cool,
+
+1044
+00:52:19,660 --> 00:52:24,440
+but used a lot of compute and was not as important as Codex, where we put the compute.
+
+1045
+00:52:24,440 --> 00:52:28,740
+We killed our web browser called Atlas, which, again, I think was a great product.
+
+1046
+00:52:28,740 --> 00:52:31,080
+I think it was the best web browser,
+
+1047
+00:52:31,080 --> 00:52:35,550
+but not as important for us to focus on as somewhere else we could put that talent.
+
+1048
+00:52:35,550 --> 00:52:39,250
+In a world of limited compute, limited people, limited resources, we thought really hard,
+
+1049
+00:52:39,250 --> 00:52:41,100
+and we said, "You know what?
+
+1050
+00:52:41,690 --> 00:52:46,570
+The general intelligence for knowledge work and, eventually, for science,
+
+1051
+00:52:46,570 --> 00:52:49,990
+the most important thing we can do:
+
+1052
+00:52:49,990 --> 00:52:55,120
+Anything that goes into making that upstream of generating that intelligence,
+
+1053
+00:52:55,120 --> 00:52:59,390
+building our own chip, building our own data centers,
+
+1054
+00:52:59,390 --> 00:53:04,390
+writing good infrastructure software, certainly training models, obviously,
+
+1055
+00:53:04,390 --> 00:53:06,540
+that's all really important.
+
+1056
+00:53:07,960 --> 00:53:09,780
+But then, let's just offer this AI as a service,
+
+1057
+00:53:09,780 --> 00:53:12,140
+and get people to use it for intellectual pursuit, for work, for scientific discovery,
+
+1058
+00:53:12,140 --> 00:53:13,690
+to be more productive in their personal life,
+
+1059
+00:53:13,690 --> 00:53:16,460
+and let's have the kind of flexible general platform and not do a lot of other things."
+
+1060
+00:53:17,430 --> 00:53:18,740
+Anybody engaged in complicated work,
+
+1061
+00:53:18,740 --> 00:53:22,020
+and you've got to be the sort of top of the list of anybody alive right now,
+
+1062
+00:53:22,020 --> 00:53:23,640
+needs somebody to help organize their thoughts.
+
+1063
+00:53:23,640 --> 00:53:24,390
+Right?
+
+1064
+00:53:24,390 --> 00:53:25,660
+It's extremely beneficial.
+
+1065
+00:53:25,660 --> 00:53:27,580
+You see this in every single biography.
+
+1066
+00:53:27,580 --> 00:53:29,100
+You see this in history.
+
+1067
+00:53:29,100 --> 00:53:31,220
+It's like, you need somebody to talk to.
+
+1068
+00:53:31,220 --> 00:53:33,910
+There's actually a funny story of how extreme this can be.
+
+1069
+00:53:33,910 --> 00:53:37,390
+Charlie Munger has this thing called the "orangutan theory." Have you ever heard of this?
+
+1070
+00:53:37,390 --> 00:53:38,140
+No.
+
+1071
+00:53:38,140 --> 00:53:41,210
+Where he said, "A relatively smart human could go in, sit down with an orangutan,
+
+1072
+00:53:41,210 --> 00:53:44,280
+tell him all his problems, tell him everything that was on his mind, and then,
+
+1073
+00:53:44,280 --> 00:53:46,300
+the orangutan, obviously, says nothing about it, nothing else.
+
+1074
+00:53:46,300 --> 00:53:47,530
+The human leaves,
+
+1075
+00:53:47,530 --> 00:53:53,180
+and the human's better off." Just the idea of being forced to put your thoughts into some kind of structure.
+
+1076
+00:53:53,180 --> 00:53:54,000
+Yeah.
+
+1077
+00:53:54,000 --> 00:53:56,480
+Now, obviously, with a very intelligent partner.
+
+1078
+00:53:56,480 --> 00:53:58,680
+Munger played this role for Buffett.
+
+1079
+00:53:58,680 --> 00:54:01,820
+Buffett is one of the most intelligent people who ever lived,
+
+1080
+00:54:01,820 --> 00:54:03,740
+the greatest investor of all time,
+
+1081
+00:54:03,740 --> 00:54:06,390
+still needed to organize his thoughts with somebody else.
+
+1082
+00:54:06,390 --> 00:54:08,040
+You are going through...
+
+1083
+00:54:08,040 --> 00:54:10,510
+You have almost like a singular lived experience,
+
+1084
+00:54:10,510 --> 00:54:12,990
+especially for somebody as young as you are.
+
+1085
+00:54:12,990 --> 00:54:15,860
+So, I'm curious, who plays this role in your life?
+
+1086
+00:54:15,860 --> 00:54:16,500
+Like,
+
+1087
+00:54:16,500 --> 00:54:20,590
+who do you go to that could even remotely empathize with what the hell you're dealing with on a
+
+1088
+00:54:20,590 --> 00:54:21,510
+day-to-day basis?
+
+1089
+00:54:21,510 --> 00:54:22,290
+Yeah.
+
+1090
+00:54:22,290 --> 00:54:24,000
+Kind of three categories here.
+
+1091
+00:54:24,000 --> 00:54:26,610
+One, a lot of the researchers that have been here forever,
+
+1092
+00:54:26,610 --> 00:54:28,830
+we've kind of like all been through it together,
+
+1093
+00:54:28,830 --> 00:54:31,240
+and we've developed this set of shared language, intuition, standards,
+
+1094
+00:54:31,240 --> 00:54:32,870
+whatever you want to call it,
+
+1095
+00:54:32,870 --> 00:54:36,260
+and that I have not been able to replicate with anybody outside of the company,
+
+1096
+00:54:36,260 --> 00:54:40,240
+when it comes to the shape of what's happening and what might happen next and where the technology
+
+1097
+00:54:40,240 --> 00:54:41,480
+is likely to go.
+
+1098
+00:54:41,660 --> 00:54:50,070
+In terms of questions of just business and the world, for a long time in my career,
+
+1099
+00:54:50,070 --> 00:54:58,950
+Paul Graham and Peter Thiel have been two of the people that I have learned the most from,
+
+1100
+00:54:58,950 --> 00:55:03,150
+about lots of different phases of my career,
+
+1101
+00:55:03,150 --> 00:55:13,900
+and are still the two people that I go to if I really have a very non-obvious problem that I'm stuck on.
+
+1102
+00:55:14,070 --> 00:55:17,370
+I have not found anyone else, after a lot of looking,
+
+1103
+00:55:17,370 --> 00:55:21,700
+who has the same kind of ability to just think in a super nonlinear way.
+
+1104
+00:55:21,700 --> 00:55:25,010
+Like, if what LLMs do are predicting what word comes next,
+
+1105
+00:55:25,010 --> 00:55:30,420
+those are two of the people that I can predict the least what word is going to come next.
+
+1106
+00:55:30,420 --> 00:55:32,870
+And that is a super valuable skill.
+
+1107
+00:55:32,870 --> 00:55:36,060
+You go with like a, "Oh, man, I feel really stuck,
+
+1108
+00:55:36,060 --> 00:55:40,500
+and I've kind of thought through all these options," and someone that can tell you "Eh,
+
+1109
+00:55:40,500 --> 00:55:42,950
+I think none of those options are good.
+
+1110
+00:55:43,130 --> 00:55:47,400
+Here's this thing that now seems totally obvious and correct that you didn't think of," just a
+
+1111
+00:55:47,400 --> 00:55:49,880
+completely different view that you haven't heard anywhere else.
+
+1112
+00:55:49,880 --> 00:55:53,630
+Is this more like a prompt for your own thinking, as opposed to explicit advice,
+
+1113
+00:55:53,630 --> 00:55:54,950
+"do X," for example?
+
+1114
+00:55:54,950 --> 00:55:57,650
+Yeah it's often like, "Here is a specific thing."
+
+1115
+00:55:57,650 --> 00:55:58,440
+Really?
+
+1116
+00:55:58,440 --> 00:55:59,230
+Yeah.
+
+1117
+00:55:59,230 --> 00:56:02,640
+So, what would be an example that you could share from Peter?
+
+1118
+00:56:02,640 --> 00:56:04,380
+Peter's very fascinating to me.
+
+1119
+00:56:04,380 --> 00:56:05,880
+He is very fascinating.
+
+1120
+00:56:05,880 --> 00:56:08,100
+And it's actually who I thought of.
+
+1121
+00:56:08,100 --> 00:56:11,540
+The reason I thought of this question just now is because you're like,
+
+1122
+00:56:11,540 --> 00:56:14,280
+"We had to kill these good ideas for the great.
+
+1123
+00:56:14,280 --> 00:56:15,570
+We're cutting Atlas.
+
+1124
+00:56:15,570 --> 00:56:17,030
+We're compute-constrained.
+
+1125
+00:56:17,030 --> 00:56:18,550
+We have to focus, focus,
+
+1126
+00:56:18,550 --> 00:56:22,630
+focus." It's like that's something that is very obvious when you listen to him talk about the
+
+1127
+00:56:22,630 --> 00:56:23,720
+importance of focus,
+
+1128
+00:56:23,720 --> 00:56:27,600
+and if you have something that's working, making it work better, and going down this line,
+
+1129
+00:56:27,600 --> 00:56:31,040
+like taking an hour away from that to explore something else, is too expensive.
+
+1130
+00:56:31,040 --> 00:56:33,800
+You should just go deeper into what's already working.
+
+1131
+00:56:33,800 --> 00:56:36,550
+Like, there's a lot of value at the extremes.
+
+1132
+00:56:36,890 --> 00:56:39,400
+After we launched ChatGPT, sort of this weird thing,
+
+1133
+00:56:39,400 --> 00:56:43,500
+because people didn't really know what to use it for, and it was growing super fast,
+
+1134
+00:56:43,500 --> 00:56:46,690
+but it felt very unstable, or kind of almost like low-value growth.
+
+1135
+00:56:46,690 --> 00:56:48,740
+Like, people were using it to...
+
+1136
+00:56:48,740 --> 00:56:52,800
+Just because they were interested in talking to it and what they could do.
+
+1137
+00:56:52,800 --> 00:56:56,510
+And so, there were a lot of people in the company who were like,
+
+1138
+00:56:56,510 --> 00:56:58,600
+"We've got to figure out something else.
+
+1139
+00:56:58,600 --> 00:57:03,550
+This is not a sustainable value." And I remember talking to him about this list of five or six
+
+1140
+00:57:03,550 --> 00:57:05,900
+other things that we could focus on instead.
+
+1141
+00:57:06,230 --> 00:57:10,280
+This is, maybe, two months after ChatGPT launched, something like that.
+
+1142
+00:57:10,280 --> 00:57:11,910
+And he was like,
+
+1143
+00:57:11,910 --> 00:57:16,810
+"It's an obvious mistake to do anything but this." Besides the fact that it's growing,
+
+1144
+00:57:16,810 --> 00:57:22,590
+which is rare and great, and it was not growing as fast then as it did start after.
+
+1145
+00:57:22,590 --> 00:57:27,590
+He's like, "The power of this is the power of the Google text box.
+
+1146
+00:57:27,960 --> 00:57:30,420
+It's like a text box you can type anything into,
+
+1147
+00:57:30,420 --> 00:57:34,700
+and it does the right thing." And the fact that it doesn't match the current Silicon Valley wisdom of,
+
+1148
+00:57:34,700 --> 00:57:38,170
+you know, you got to have feeds, and you have to have a network effect,
+
+1149
+00:57:38,170 --> 00:57:39,630
+and you have to have...
+
+1150
+00:57:39,630 --> 00:57:43,130
+Because we had none of these things, and that's why everyone was worried.
+
+1151
+00:57:43,130 --> 00:57:46,860
+You have to have a way that people are going to build up more...
+
+1152
+00:57:47,830 --> 00:57:49,670
+This is before we had memory.
+
+1153
+00:57:49,670 --> 00:57:51,930
+People are going to build up more context.
+
+1154
+00:57:51,930 --> 00:57:55,700
+People are going to get locked in, or people are going to have all the...
+
+1155
+00:57:55,700 --> 00:57:57,070
+He's like, "All that stuff,
+
+1156
+00:57:57,070 --> 00:57:59,730
+people have just been chasing the Google business model for 20 years,
+
+1157
+00:57:59,730 --> 00:58:01,830
+and this is the first thing that's come up.
+
+1158
+00:58:01,830 --> 00:58:04,040
+And clearly, the empty text box worked for Google,
+
+1159
+00:58:04,040 --> 00:58:06,250
+so why don't you just double down on that?
+
+1160
+00:58:06,250 --> 00:58:07,230
+It's growing.
+
+1161
+00:58:07,230 --> 00:58:08,640
+Like, it's very flexible.
+
+1162
+00:58:08,640 --> 00:58:10,420
+And it has all of the signs,
+
+1163
+00:58:10,420 --> 00:58:13,550
+other than it doesn't fit the current Silicon Valley wisdom." And I was like,
+
+1164
+00:58:13,550 --> 00:58:16,480
+"Okay." And so we went super hard on ChatGPT, and it was great.
+
+1165
+00:58:16,480 --> 00:58:19,180
+He's like a simple genius to what you just said.
+
+1166
+00:58:19,700 --> 00:58:21,370
+Sometimes there's more complex genius,
+
+1167
+00:58:21,370 --> 00:58:24,080
+but that was an example of very important simple genius.
+
+1168
+00:58:24,080 --> 00:58:26,190
+What about some advice that Paul Graham,
+
+1169
+00:58:26,190 --> 00:58:29,480
+or some guidance or a direction he kind of pushed you in?
+
+1170
+00:58:29,480 --> 00:58:31,810
+When you just said that, the thing...
+
+1171
+00:58:31,810 --> 00:58:36,680
+This is like a meme for many YC founders where you would go see him for office hours,
+
+1172
+00:58:36,680 --> 00:58:41,550
+and he would say, "You know what you should do," and he would shake his finger like this.
+
+1173
+00:58:41,550 --> 00:58:43,630
+"You know what you should do?
+
+1174
+00:58:43,630 --> 00:58:48,260
+You know what you should do?" And sometimes the thing that came after that was great.
+
+1175
+00:58:48,260 --> 00:58:51,110
+Sometimes the thing that came after that was terrible.
+
+1176
+00:58:51,740 --> 00:58:58,790
+But the important thing was there is a creativity and an open landscape,
+
+1177
+00:58:58,790 --> 00:59:03,300
+and just let's try a lot of things.
+
+1178
+00:59:03,300 --> 00:59:08,040
+We talked about the spirit of iterative deployment.
+
+1179
+00:59:08,040 --> 00:59:13,830
+And we talked about how in the same way startups...
+
+1180
+00:59:14,070 --> 00:59:15,510
+He really, I think,
+
+1181
+00:59:15,510 --> 00:59:20,440
+pushed the startup ecosystem into this world of you've got to ship a V1 you're embarrassed of early.
+
+1182
+00:59:20,440 --> 00:59:23,900
+And it doesn't matter if it's it can be much better.
+
+1183
+00:59:23,900 --> 00:59:27,620
+You'll get it much, much better because of the feedback to customers.
+
+1184
+00:59:27,830 --> 00:59:29,930
+I don't even think I asked him before we launched ChatGPT.
+
+1185
+00:59:29,930 --> 00:59:32,870
+Like, "Hey, do you think we should launch this thing?" But I knew what he would say.
+
+1186
+00:59:32,870 --> 00:59:34,870
+I knew it was still early, I knew it was still embarrassing,
+
+1187
+00:59:34,870 --> 00:59:37,650
+and I knew the right thing was to get it out and get it in front of people.
+
+1188
+00:59:37,650 --> 00:59:38,480
+So, wait.
+
+1189
+00:59:38,480 --> 00:59:41,420
+Your mental model of Paul Graham is so complete that you don't even have to call him?
+
+1190
+00:59:41,420 --> 00:59:42,820
+No, just in this one case.
+
+1191
+00:59:42,820 --> 00:59:44,640
+That's the one where you would say there's certainty.
+
+1192
+00:59:44,640 --> 00:59:46,030
+Let me tell you something funny.
+
+1193
+00:59:46,030 --> 00:59:47,720
+Right before he died, a few months before he died,
+
+1194
+00:59:47,720 --> 00:59:49,540
+I went to Charlie Munger's house and had dinner with him.
+
+1195
+00:59:49,540 --> 00:59:52,030
+And I was like, "How often do you talk to Buffett?" He goes, "Never." I go,
+
+1196
+00:59:52,030 --> 00:59:53,890
+"What?" He goes, "We talked every day for hours and hours.
+
+1197
+00:59:53,890 --> 00:59:57,690
+Buffett can just pretend to pick up the phone call to call me,
+
+1198
+00:59:57,690 --> 01:00:03,030
+and he already knows what I'm going to say." That obviously comes after 65 years of working closely together,
+
+1199
+01:00:03,030 --> 01:00:05,030
+but I thought it was hilarious.
+
+1200
+01:00:05,030 --> 01:00:06,410
+That is hilarious.
+
+1201
+01:00:06,410 --> 01:00:08,630
+That is really a funny story.
+
+1202
+01:00:08,630 --> 01:00:12,750
+No, there are many times that I couldn't predict what he's going to say,
+
+1203
+01:00:12,750 --> 01:00:15,030
+which is why I think it's valuable.
+
+1204
+01:00:15,030 --> 01:00:18,620
+But in terms of the launch, when you're embarrassed by the product,
+
+1205
+01:00:18,620 --> 01:00:21,150
+I know what he's going to say there.
+
+1206
+01:00:21,150 --> 01:00:22,540
+Like, that one.
+
+1207
+01:00:22,810 --> 01:00:28,440
+That has been like, I won't say the most valuable piece of tactical YC advice,
+
+1208
+01:00:28,440 --> 01:00:30,620
+but it's been up there.
+
+1209
+01:00:30,620 --> 01:00:36,690
+I'm astonished, looking back at all of my data points of YC founders over the years,
+
+1210
+01:00:36,690 --> 01:00:41,700
+how much the ability, the moving fast and being iterative correlates with success.
+
+1211
+01:00:41,910 --> 01:00:45,200
+Okay, you've mentioned the YC way too many times in this conversation.
+
+1212
+01:00:45,200 --> 01:00:47,800
+I have to explore this because we talked before.
+
+1213
+01:00:47,800 --> 01:00:49,950
+It's like, listen, I'm not a journalist.
+
+1214
+01:00:49,950 --> 01:00:51,180
+I'm an enthusiast.
+
+1215
+01:00:51,180 --> 01:00:53,330
+I don't have a list of questions.
+
+1216
+01:00:53,330 --> 01:00:54,100
+Yeah.
+
+1217
+01:00:54,100 --> 01:00:56,930
+I'm like, I have a world-class founder across from me.
+
+1218
+01:00:56,930 --> 01:00:59,930
+I want to know what the hell is in this person's mind,
+
+1219
+01:00:59,930 --> 01:01:02,500
+and I want to extract information out selfishly for me.
+
+1220
+01:01:02,500 --> 01:01:05,330
+I'm shocked at how much you reference it in conversations.
+
+1221
+01:01:05,330 --> 01:01:08,110
+Like, how impactful going through YC and then running YC is,
+
+1222
+01:01:08,110 --> 01:01:10,670
+so being affiliated with them has clearly, on your life.
+
+1223
+01:01:10,670 --> 01:01:12,620
+Can you expound on this?
+
+1224
+01:01:12,620 --> 01:01:15,410
+There is some band that wasn't that successful.
+
+1225
+01:01:15,410 --> 01:01:17,950
+They didn't sell that many albums, I mean,
+
+1226
+01:01:17,950 --> 01:01:21,280
+but they influenced all of the musicians that came after called...
+
+1227
+01:01:21,280 --> 01:01:24,070
+I think it's called "The Band." Literally, though.
+
+1228
+01:01:24,070 --> 01:01:26,020
+Rick Rubin told this story.
+
+1229
+01:01:26,020 --> 01:01:31,050
+I think it might be "The Velvet Underground," but you know the idea I'm getting at.
+
+1230
+01:01:31,050 --> 01:01:33,560
+Whether it's called "The Band" or whatever.
+
+1231
+01:01:33,560 --> 01:01:34,390
+Yeah.
+
+1232
+01:01:34,390 --> 01:01:36,900
+Yes, Rick Rubin talked about it, yeah.
+
+1233
+01:01:37,620 --> 01:01:42,760
+It's not fair to talk about YC in this way because YC,
+
+1234
+01:01:42,760 --> 01:01:46,670
+measured by traditional metrics and mark-up, created whatever,
+
+1235
+01:01:46,670 --> 01:01:51,420
+would be one of the handful of most valuable tech companies.
+
+1236
+01:01:51,420 --> 01:01:59,080
+But the degree to which YC totally influenced everything that has happened in the last 20 years of
+
+1237
+01:01:59,080 --> 01:02:01,530
+the tech industry and startups,
+
+1238
+01:02:01,530 --> 01:02:05,640
+entrepreneurship, whatever, I think, is only sort of understood.
+
+1239
+01:02:05,820 --> 01:02:10,180
+OpenAI is an example of that, not just from how we have shipped our products in the world,
+
+1240
+01:02:10,180 --> 01:02:13,020
+but, like, the philosophy of how we run our research lab.
+
+1241
+01:02:13,020 --> 01:02:17,610
+I think if you go talk to many of the other people running this generation of large tech companies,
+
+1242
+01:02:17,610 --> 01:02:20,900
+they would tell you similar stories, even if they didn't go through YC.
+
+1243
+01:02:20,900 --> 01:02:22,370
+But what's happening there?
+
+1244
+01:02:22,370 --> 01:02:24,920
+Is it an operating system that YC is giving you,
+
+1245
+01:02:24,920 --> 01:02:27,270
+because you hear do these five things or whatever?
+
+1246
+01:02:27,270 --> 01:02:30,110
+Or is it more like a philosophy of building companies?
+
+1247
+01:02:30,110 --> 01:02:32,960
+This is the confusing part for me as an outsider.
+
+1248
+01:02:32,960 --> 01:02:33,730
+Yeah.
+
+1249
+01:02:33,730 --> 01:02:35,660
+I think it's two major things.
+
+1250
+01:02:35,800 --> 01:02:41,160
+I mean, there are some of the operating system of what to do.
+
+1251
+01:02:41,160 --> 01:02:45,740
+But I think it was the philosophy of how to run companies,
+
+1252
+01:02:45,740 --> 01:02:49,630
+the idea of iterative deployment and technical people in charge,
+
+1253
+01:02:49,630 --> 01:02:55,930
+and sort of being willing to bet on young people with a lot of energy and ambition,
+
+1254
+01:02:55,930 --> 01:02:59,820
+but maybe less experience throughout all levels of the company.
+
+1255
+01:02:59,820 --> 01:03:07,400
+And then it was also the related change to the whole ecosystem that happened in the pre-YC tech ecosystem.
+
+1256
+01:03:07,740 --> 01:03:11,890
+So, if we ran the clock back to 2004 and then projected technology forward to 2016,
+
+1257
+01:03:11,890 --> 01:03:14,890
+but not anything else about the shape of the startup ecosystem,
+
+1258
+01:03:14,890 --> 01:03:18,810
+what it meant to be an entrepreneur, how capital flowed, all of the, you know,
+
+1259
+01:03:18,810 --> 01:03:21,340
+who got to run companies, all of those things.
+
+1260
+01:03:21,340 --> 01:03:24,200
+I do not think OpenAI would have been possible.
+
+1261
+01:03:24,200 --> 01:03:27,610
+I think the changes that YC induced in the whole ecosystem, you know,
+
+1262
+01:03:27,610 --> 01:03:29,190
+more leverage going to founders,
+
+1263
+01:03:29,190 --> 01:03:32,150
+young technical founders having the ability to raise lots of capital,
+
+1264
+01:03:32,150 --> 01:03:36,010
+the ability to sort of like work on ambitious things without a very proven resume.
+
+1265
+01:03:36,180 --> 01:03:40,200
+I don't think OpenAI would've been possible.
+
+1266
+01:03:40,200 --> 01:03:45,220
+So, this is kind of like a big change.
+
+1267
+01:03:45,720 --> 01:03:49,780
+Is this all tied to the fact that you think there was a benefit in you going from founder to
+
+1268
+01:03:49,780 --> 01:03:52,030
+investor for a long period of time back to founder?
+
+1269
+01:03:52,030 --> 01:03:53,730
+There are all those benefits, too.
+
+1270
+01:03:53,730 --> 01:03:56,510
+And I wouldn't say I really went from founder to investor to founder,
+
+1271
+01:03:56,510 --> 01:03:59,460
+because the first time I was a founder didn't really work out that well.
+
+1272
+01:03:59,460 --> 01:04:00,970
+You still started a company.
+
+1273
+01:04:00,970 --> 01:04:04,400
+You learn some lessons from failure, but I think you learn way more from success.
+
+1274
+01:04:04,400 --> 01:04:05,140
+Yeah.
+
+1275
+01:04:05,140 --> 01:04:06,840
+Oh, you've got to hold on.
+
+1276
+01:04:06,840 --> 01:04:08,550
+We're not moving on from that.
+
+1277
+01:04:08,550 --> 01:04:10,440
+You've got to say more about that.
+
+1278
+01:04:10,650 --> 01:04:12,380
+There's some, I can't believe...
+
+1279
+01:04:12,380 --> 01:04:15,040
+I think it's "Anna Karenina," some great Russian novel.
+
+1280
+01:04:15,040 --> 01:04:17,010
+I'm very embarrassed not to know this,
+
+1281
+01:04:17,010 --> 01:04:20,060
+which starts with all unhappy families are unhappy in their own way.
+
+1282
+01:04:20,060 --> 01:04:22,020
+All happy families are the same.
+
+1283
+01:04:22,020 --> 01:04:23,740
+This is in Peter's book.
+
+1284
+01:04:23,740 --> 01:04:24,530
+Yeah.
+
+1285
+01:04:24,530 --> 01:04:26,960
+That explains why it jumped into my mind.
+
+1286
+01:04:26,960 --> 01:04:29,160
+But I think this is really true.
+
+1287
+01:04:29,160 --> 01:04:32,720
+Like, when I look at the lessons from where I have failed at something,
+
+1288
+01:04:32,720 --> 01:04:36,050
+I learn something generic about grit and determination, and something not to do.
+
+1289
+01:04:36,050 --> 01:04:37,780
+But most things don't work.
+
+1290
+01:04:37,780 --> 01:04:41,300
+So, there's like a lot of reasons why things don't work, and I think,
+
+1291
+01:04:41,300 --> 01:04:43,500
+it's harder to put together the correct causation.
+
+1292
+01:04:44,060 --> 01:04:48,760
+And when I've had something really work, when I understand,
+
+1293
+01:04:48,760 --> 01:04:55,590
+like what parts of Y Combinator really worked or what parts of OpenAI really worked,
+
+1294
+01:04:55,590 --> 01:05:03,690
+trying to apply those lessons going forward has been much more helpful to me than trying to apply
+
+1295
+01:05:03,690 --> 01:05:06,690
+the anti-lessons of what didn't work.
+
+1296
+01:05:06,690 --> 01:05:14,450
+And so you should, of course, learn as much as you can from every data point.
+
+1297
+01:05:14,450 --> 01:05:19,050
+So, learn from the failures, learn from the successes.
+
+1298
+01:05:20,540 --> 01:05:24,030
+But in my own experience, when I have tried to apply those lessons,
+
+1299
+01:05:24,030 --> 01:05:28,220
+the lessons I learned from success were very good, and I should have applied those more,
+
+1300
+01:05:28,220 --> 01:05:32,870
+and the lessons I learned from failure were either fairly generic and I kind of already knew them,
+
+1301
+01:05:32,870 --> 01:05:35,190
+or got in the way of something else.
+
+1302
+01:05:35,190 --> 01:05:38,820
+And I think this is generally true for a lot of people.
+
+1303
+01:05:38,970 --> 01:05:42,590
+Yeah, but isn't it like we already kind of know what we should do or what we should avoid,
+
+1304
+01:05:42,590 --> 01:05:44,370
+but it's like the reminder, the constant reminder.
+
+1305
+01:05:44,370 --> 01:05:47,080
+So, the best description of my other podcast, Founders, I ever heard is like,
+
+1306
+01:05:47,080 --> 01:05:48,330
+it's a church for entrepreneurs.
+
+1307
+01:05:48,330 --> 01:05:50,900
+If you really think about it, I used to drop in on Sundays,
+
+1308
+01:05:50,900 --> 01:05:52,650
+and I should go back to doing that.
+
+1309
+01:05:52,650 --> 01:05:54,820
+But it's like, really, I'm just telling the same...
+
+1310
+01:05:54,820 --> 01:05:57,040
+It's the same personality type who's appeared throughout history.
+
+1311
+01:05:57,040 --> 01:05:57,770
+Yeah.
+
+1312
+01:05:57,770 --> 01:06:00,030
+It's just like, now this person happens to be building ships,
+
+1313
+01:06:00,030 --> 01:06:02,450
+and this person built technology, but they lived at the same time.
+
+1314
+01:06:02,450 --> 01:06:04,260
+It's the same personality, that's for sure.
+
+1315
+01:06:04,260 --> 01:06:07,860
+I'm kind of obsessed with this idea of things that last for a long period of time.
+
+1316
+01:06:07,860 --> 01:06:08,590
+Yeah.
+
+1317
+01:06:08,590 --> 01:06:11,890
+And, you know, the best companies can last a long time, but not as long as cities;
+
+1318
+01:06:11,890 --> 01:06:14,020
+and cities and countries don't last as long as religions.
+
+1319
+01:06:14,020 --> 01:06:14,750
+Yeah.
+
+1320
+01:06:14,750 --> 01:06:17,840
+And I'm like, so out of all the man-made things, what has lasted longer?
+
+1321
+01:06:17,840 --> 01:06:19,830
+I can't think of anything other than religion.
+
+1322
+01:06:19,830 --> 01:06:21,290
+It might be an answer.
+
+1323
+01:06:21,290 --> 01:06:22,740
+So then, I started studying.
+
+1324
+01:06:22,740 --> 01:06:23,840
+I grew up.
+
+1325
+01:06:23,840 --> 01:06:27,460
+My mom was a fundamentalist Christian, so I was forced to go to church my entire life.
+
+1326
+01:06:27,610 --> 01:06:31,490
+And I just started analyzing what all the main religions in the world have in common.
+
+1327
+01:06:31,490 --> 01:06:35,170
+It's like, oh, we have a shared base of knowledge, usually some kind of book.
+
+1328
+01:06:35,170 --> 01:06:35,930
+Yeah.
+
+1329
+01:06:35,930 --> 01:06:36,680
+Right?
+
+1330
+01:06:36,680 --> 01:06:39,110
+We meet with like-minded fellow believers at regular intervals.
+
+1331
+01:06:39,320 --> 01:06:42,100
+And it's not like I go to church on Sunday.
+
+1332
+01:06:42,100 --> 01:06:44,340
+It's like, "Okay, we talked about Jesus last week,
+
+1333
+01:06:44,340 --> 01:06:46,780
+but let's talk about this other guy." It's like, "No,
+
+1334
+01:06:46,780 --> 01:06:50,220
+we go back to these same books and these same stories over and over again."
+
+1335
+01:06:50,220 --> 01:06:53,890
+So, I read your blog, and you even said something about when YC ended.
+
+1336
+01:06:53,890 --> 01:06:57,520
+It's like you're repeating the same thing, you're telling it to them all the time,
+
+1337
+01:06:57,520 --> 01:07:01,570
+and then they leave the church for this analogy, and then they stop doing the same stuff.
+
+1338
+01:07:01,570 --> 01:07:02,350
+Yeah.
+
+1339
+01:07:02,350 --> 01:07:03,120
+Yeah.
+
+1340
+01:07:03,120 --> 01:07:03,890
+Yeah.
+
+1341
+01:07:03,890 --> 01:07:04,660
+100%.
+
+1342
+01:07:04,660 --> 01:07:08,330
+It's not even the lessons; it's like the constant reminder that this is important.
+
+1343
+01:07:08,330 --> 01:07:10,220
+I extremely strongly agree with that.
+
+1344
+01:07:10,360 --> 01:07:14,520
+But I think it is better to be reminded of the...
+
+1345
+01:07:14,520 --> 01:07:18,760
+Like, talk to your users more, ship products earlier, get more feedback,
+
+1346
+01:07:18,760 --> 01:07:24,260
+hold a higher bar for who you recruit and who you hire, and more quickly [unintelligible].
+
+1347
+01:07:24,410 --> 01:07:25,960
+This is what I mean.
+
+1348
+01:07:25,960 --> 01:07:28,300
+But it's the positives that I think are good.
+
+1349
+01:07:28,300 --> 01:07:31,240
+You have one of the greatest tweets I've saved on my phone.
+
+1350
+01:07:31,240 --> 01:07:33,860
+You're like, "Skip the conferences, the f****** dinners, everything else.
+
+1351
+01:07:33,860 --> 01:07:36,200
+Just, essentially, make the product and sell the product.
+
+1352
+01:07:36,200 --> 01:07:36,950
+Yeah.
+
+1353
+01:07:36,950 --> 01:07:40,890
+If you're not making it and you're not selling it, that's all you actually have to do.
+
+1354
+01:07:40,890 --> 01:07:41,630
+Yeah.
+
+1355
+01:07:41,630 --> 01:07:42,380
+Yeah.
+
+1356
+01:07:42,380 --> 01:07:44,130
+And I think it's like, there...
+
+1357
+01:07:44,130 --> 01:07:46,270
+Again, it goes back to that simple genius.
+
+1358
+01:07:46,270 --> 01:07:47,880
+So then this is the other part that I find most fascinating,
+
+1359
+01:07:47,880 --> 01:07:49,370
+because somebody asked me yesterday, they're like, "What's your..." Usually,
+
+1360
+01:07:49,370 --> 01:07:51,360
+there's some kind of historical equivalent for every founder I meet, that I can be like,
+
+1361
+01:07:51,360 --> 01:07:52,490
+"Oh, that guy's kind of like Vanderbilt.
+
+1362
+01:07:52,490 --> 01:07:54,300
+That guy's like Rockefeller, Ludvig, or any of these people."
+
+1363
+01:07:54,300 --> 01:07:56,610
+And it's like, "What's your historical equivalent for Sam?" I was like, "There isn't.
+
+1364
+01:07:56,610 --> 01:07:58,790
+I can't think of one because like I don't know him enough well."
+
+1365
+01:07:58,790 --> 01:07:59,470
+Mm.
+
+1366
+01:07:59,470 --> 01:08:00,150
+Oh.
+
+1367
+01:08:00,150 --> 01:08:01,700
+Like, I don't understand how he thinks yet.
+
+1368
+01:08:01,700 --> 01:08:02,880
+What do you think now?
+
+1369
+01:08:02,880 --> 01:08:04,270
+Well, this is the first of hopefully eight conversations,
+
+1370
+01:08:04,270 --> 01:08:05,450
+so I'll tell you in conversation seven.
+
+1371
+01:08:05,450 --> 01:08:06,250
+All right.
+
+1372
+01:08:06,420 --> 01:08:08,160
+But this is very rare.
+
+1373
+01:08:08,160 --> 01:08:09,850
+I just talked to Doug Leone,
+
+1374
+01:08:09,850 --> 01:08:13,200
+and he talked about one dude that he hired as the founder of Nubank,
+
+1375
+01:08:13,200 --> 01:08:15,510
+and he was like a f****** associate in VC,
+
+1376
+01:08:15,510 --> 01:08:18,440
+and then he leaves and founds one of the most successful companies.
+
+1377
+01:08:18,710 --> 01:08:20,770
+I'm like, "I've never heard of that.
+
+1378
+01:08:20,770 --> 01:08:21,970
+Doug, have you?
+
+1379
+01:08:21,970 --> 01:08:25,750
+And did he dedicate his life to this?" He goes, "No, that's the only one."
+
+1380
+01:08:25,750 --> 01:08:27,380
+So again, it's very rare.
+
+1381
+01:08:27,380 --> 01:08:30,300
+Mostly, people go from founder, sell their business, unfortunately, and then investor,
+
+1382
+01:08:30,300 --> 01:08:33,970
+as opposed to running the business till you die, which is my preferred method of things.
+
+1383
+01:08:33,970 --> 01:08:34,730
+Yeah.
+
+1384
+01:08:34,730 --> 01:08:35,500
+Yeah.
+
+1385
+01:08:35,500 --> 01:08:38,100
+What I'm curious about this is, like, when you just said,
+
+1386
+01:08:38,100 --> 01:08:39,720
+"I learned more from successes," right?
+
+1387
+01:08:39,720 --> 01:08:42,190
+Well, it's the successes because you were exposed to what,
+
+1388
+01:08:42,190 --> 01:08:45,870
+10,000 different companies in that decade or decade and a half that you were doing this.
+
+1389
+01:08:45,870 --> 01:08:46,640
+Yeah.
+
+1390
+01:08:46,640 --> 01:08:48,120
+And you saw, obviously, maybe,
+
+1391
+01:08:48,120 --> 01:08:51,440
+the half a dozen or the dozen who were the best in the world.
+
+1392
+01:08:51,440 --> 01:08:54,230
+So, are you taking their successes as well as instructively?
+
+1393
+01:08:54,230 --> 01:08:55,230
+Yes, totally.
+
+1394
+01:08:55,230 --> 01:08:56,450
+No, no, no.
+
+1395
+01:08:56,450 --> 01:08:57,220
+Okay.
+
+1396
+01:08:57,220 --> 01:08:58,030
+Totally.
+
+1397
+01:08:58,030 --> 01:08:59,700
+And I think people do...
+
+1398
+01:08:59,700 --> 01:09:01,290
+I mean, you're an incredible student,
+
+1399
+01:09:01,290 --> 01:09:04,210
+but there are a lot of pretty good students of entrepreneurialism and entrepreneurism,
+
+1400
+01:09:04,210 --> 01:09:05,420
+and people, I think,
+
+1401
+01:09:05,420 --> 01:09:08,520
+often try to go look for those lessons of the things that really worked.
+
+1402
+01:09:08,520 --> 01:09:11,930
+And as you've said, it's kind of the same thing over and over again,
+
+1403
+01:09:11,930 --> 01:09:15,340
+done in different industries, but you have to be reminded of it a lot.
+
+1404
+01:09:15,510 --> 01:09:16,650
+And it's unglamorous
+
+1405
+01:09:16,650 --> 01:09:18,780
+I had no understanding going into this conversation.
+
+1406
+01:09:18,780 --> 01:09:21,510
+I think I have a slightly better understanding going into this.
+
+1407
+01:09:21,510 --> 01:09:24,820
+I told you before we started that this is just for my own edification.
+
+1408
+01:09:24,820 --> 01:09:28,040
+But even the people that influence you, where it's just like, Peter Thiel saying, "No,
+
+1409
+01:09:28,040 --> 01:09:30,700
+dummy." He obviously wouldn't say he's like, "No, dummy, this is working.
+
+1410
+01:09:30,700 --> 01:09:31,450
+Yeah.
+
+1411
+01:09:31,450 --> 01:09:34,370
+Why are you doing anything else but the thing that is working?"
+
+1412
+01:09:34,370 --> 01:09:35,120
+Yeah.
+
+1413
+01:09:35,120 --> 01:09:37,340
+So, there's got to be examples where you're like, "Hey,
+
+1414
+01:09:37,340 --> 01:09:40,440
+I've given this advice to other founders a million times," and then you catch yourself,
+
+1415
+01:09:40,440 --> 01:09:43,370
+"Oh, shit, I'm not even applying my own advice at this point in time."
+
+1416
+01:09:43,610 --> 01:09:44,530
+Totally.
+
+1417
+01:09:44,530 --> 01:09:47,360
+Yeah, I'll give many examples of that.
+
+1418
+01:09:47,360 --> 01:09:51,830
+I think it's also instructive to like, "What was the new thing?
+
+1419
+01:09:51,830 --> 01:09:54,660
+What didn't you have the advice for?"
+
+1420
+01:09:54,660 --> 01:09:55,540
+Mm-hmm.
+
+1421
+01:09:55,540 --> 01:10:00,560
+And the thing that was really different about OpenAI than anything that I had pattern-matching
+
+1422
+01:10:00,560 --> 01:10:07,110
+before is that it was four and a half years from when we started the company till when we launched
+
+1423
+01:10:07,110 --> 01:10:08,480
+our first product.
+
+1424
+01:10:08,480 --> 01:10:10,980
+The opposite of YC advice, right?
+
+1425
+01:10:10,980 --> 01:10:11,860
+Yes.
+
+1426
+01:10:11,860 --> 01:10:12,730
+Okay.
+
+1427
+01:10:12,730 --> 01:10:13,610
+Yes.
+
+1428
+01:10:14,040 --> 01:10:17,200
+And although there were all these ways,
+
+1429
+01:10:17,200 --> 01:10:22,280
+which managing a research team was similar to selecting and advising founders,
+
+1430
+01:10:22,280 --> 01:10:23,890
+learning what it...
+
+1431
+01:10:23,890 --> 01:10:30,270
+To whatever degree we learned it, because I don't think we did it perfectly, like,
+
+1432
+01:10:30,270 --> 01:10:37,840
+how you manage through this part of the world where you don't have the external signal from customers,
+
+1433
+01:10:37,840 --> 01:10:45,010
+and you're just trying to do what would normally be the catastrophic startup advice of not shipping
+
+1434
+01:10:45,010 --> 01:10:48,630
+a product for four and a half years,
+
+1435
+01:10:48,630 --> 01:10:50,660
+that was very difficult.
+
+1436
+01:10:51,130 --> 01:10:54,800
+And we tried all of these things about how we replaced the signal of,
+
+1437
+01:10:54,800 --> 01:10:58,010
+do customers actually like the product, for is our research actually working?
+
+1438
+01:10:58,010 --> 01:11:01,300
+One of the things that worked, actually, is during the "Dota 2" days,
+
+1439
+01:11:01,300 --> 01:11:05,890
+when we were trying to use RL to beat this video, it could beat people at a video game,
+
+1440
+01:11:05,890 --> 01:11:07,440
+we put up a leaderboard,
+
+1441
+01:11:07,440 --> 01:11:10,720
+and people could just see how different ideas were performing and what was...
+
+1442
+01:11:10,720 --> 01:11:14,680
+You know, that was objective and real, and people wanted to go up that.
+
+1443
+01:11:14,680 --> 01:11:18,360
+But we had to try all of these things to basically simulate end users,
+
+1444
+01:11:18,360 --> 01:11:21,800
+and that was a totally interesting new problem I had no pattern-matching for.
+
+1445
+01:11:22,010 --> 01:11:24,620
+How did you work your way through that?
+
+1446
+01:11:24,620 --> 01:11:26,200
+What was your thinking?
+
+1447
+01:11:26,200 --> 01:11:28,030
+Like, how'd you do this?
+
+1448
+01:11:28,030 --> 01:11:32,700
+We asked a bunch of people who had been at great research labs of the past.
+
+1449
+01:11:32,700 --> 01:11:34,280
+And it had been...
+
+1450
+01:11:34,280 --> 01:11:37,640
+OpenAI started at sort of a time when everybody in Silicon Valley,
+
+1451
+01:11:37,640 --> 01:11:41,000
+as their vanity project, including me, wanted to start a research lab.
+
+1452
+01:11:41,000 --> 01:11:46,440
+And there were all these books about the heyday of Bell Labs or Xerox PARC that were very popular.
+
+1453
+01:11:46,440 --> 01:11:48,280
+Everybody was talking about this.
+
+1454
+01:11:48,280 --> 01:11:50,630
+There was a huge amount of discussion.
+
+1455
+01:11:50,780 --> 01:11:54,510
+In fact, I even see one of the books over there about Bell Labs.
+
+1456
+01:11:54,510 --> 01:11:59,140
+But there were not a ton of people who had in living memory how to actually do it.
+
+1457
+01:11:59,140 --> 01:12:01,510
+So, we talked a lot to Alan Kay.
+
+1458
+01:12:01,510 --> 01:12:03,560
+We talked to a handful of other people,
+
+1459
+01:12:03,560 --> 01:12:07,020
+and we got some advice from them about what made a really good research lab,
+
+1460
+01:12:07,020 --> 01:12:08,870
+and some of it was really good.
+
+1461
+01:12:09,270 --> 01:12:12,940
+Some of it didn't translate as well to the current moment.
+
+1462
+01:12:12,940 --> 01:12:16,610
+Well, you also didn't have this giant monopolistic profit printing machine.
+
+1463
+01:12:16,610 --> 01:12:19,150
+Like, Bell Labs was spun out independently.
+
+1464
+01:12:19,150 --> 01:12:22,200
+Polaroid did a lot more research when they had, essentially,
+
+1465
+01:12:22,200 --> 01:12:23,960
+a monopoly on its photography.
+
+1466
+01:12:23,960 --> 01:12:27,630
+I just read the biography of the founder of Honda, right?
+
+1467
+01:12:27,630 --> 01:12:31,300
+The guy created the most successful motor vehicle of all time.
+
+1468
+01:12:31,300 --> 01:12:34,560
+The Honda Cub has sold, uninterrupted for 60 years, millions of f****** vehicles.
+
+1469
+01:12:34,560 --> 01:12:35,320
+Yeah.
+
+1470
+01:12:35,320 --> 01:12:38,290
+And his whole thing, he arrived at the same conclusion Bell Labs did,
+
+1471
+01:12:38,290 --> 01:12:41,070
+that he thought the research and development had to actually be separate.
+
+1472
+01:12:41,070 --> 01:12:45,160
+It was spun out of the company, and it had separate ownership, just like Bell Labs did.
+
+1473
+01:12:45,160 --> 01:12:45,920
+Yeah.
+
+1474
+01:12:45,920 --> 01:12:47,510
+We did not have that.
+
+1475
+01:12:47,510 --> 01:12:48,480
+If I'm...
+
+1476
+01:12:48,480 --> 01:12:50,070
+No, you did not have...
+
+1477
+01:12:50,070 --> 01:12:52,050
+When I think back to those early days,
+
+1478
+01:12:52,050 --> 01:12:54,790
+I mostly feel like I was trying and failing to raise money.
+
+1479
+01:12:54,790 --> 01:12:57,420
+That's my dominant memory of the early days of OpenAI.
+
+1480
+01:12:57,420 --> 01:12:58,180
+Mm-hmm.
+
+1481
+01:12:58,580 --> 01:13:00,430
+So much effort, so frustrating.
+
+1482
+01:13:00,430 --> 01:13:03,850
+I wish we had some sort of cash machine like that.
+
+1483
+01:13:03,850 --> 01:13:07,260
+I remember one of my clearest memories of all of OpenAI...
+
+1484
+01:13:07,260 --> 01:13:09,900
+So, announced the company at the end of 2015,
+
+1485
+01:13:09,900 --> 01:13:13,020
+but the first day was right after New Year's in 2016.
+
+1486
+01:13:13,020 --> 01:13:17,160
+And 12 of us, or 11 of us, showed up at Greg Brockman's apartment, like,
+
+1487
+01:13:17,160 --> 01:13:20,080
+9:00-9:30 on a Monday or Tuesday morning, something like that.
+
+1488
+01:13:20,080 --> 01:13:24,210
+Let's say it's January 4th, and everybody's there, and it had been this big effort,
+
+1489
+01:13:24,210 --> 01:13:26,880
+and everybody walks in with a lot of excitement.
+
+1490
+01:13:26,880 --> 01:13:29,770
+It feels like the first day of school, whatever.
+
+1491
+01:13:30,040 --> 01:13:34,440
+And then very quickly, people look around the room, and they're sort of like, "Well,
+
+1492
+01:13:34,440 --> 01:13:36,210
+what do we do now?"
+
+1493
+01:13:36,210 --> 01:13:37,440
+Someone says, "Okay,
+
+1494
+01:13:37,440 --> 01:13:41,810
+we should get a whiteboard." Greg gets someone to go off and find a whiteboard.
+
+1495
+01:13:41,810 --> 01:13:43,040
+Whiteboard comes.
+
+1496
+01:13:43,040 --> 01:13:44,430
+Look around again.
+
+1497
+01:13:44,430 --> 01:13:45,410
+You know,
+
+1498
+01:13:45,410 --> 01:13:50,320
+"What are we supposed to do now?" And you just feel the energy in the room collapse.
+
+1499
+01:13:50,320 --> 01:13:53,120
+And none of us knows what to do.
+
+1500
+01:13:53,120 --> 01:13:55,910
+It was not like building a product startup.
+
+1501
+01:13:55,910 --> 01:14:00,610
+It was not like, "Let's build this product and let's talk to customers." It's like, "Okay,
+
+1502
+01:14:00,610 --> 01:14:02,920
+we've said we want to make AGI.
+
+1503
+01:14:03,100 --> 01:14:05,150
+Maybe we should write some papers." "Okay,
+
+1504
+01:14:05,150 --> 01:14:08,330
+let's write some papers." "Maybe we should think about some ideas." "Okay,
+
+1505
+01:14:08,330 --> 01:14:09,920
+let's think about some ideas."
+
+1506
+01:14:09,920 --> 01:14:12,070
+You know, everybody's got their moments of,
+
+1507
+01:14:12,070 --> 01:14:15,440
+"I have no idea what I'm doing." That was one of mine.
+
+1508
+01:14:15,440 --> 01:14:18,080
+You know, we have just launched this thing.
+
+1509
+01:14:18,080 --> 01:14:21,760
+None of us had any idea what we were going to do.
+
+1510
+01:14:21,760 --> 01:14:24,900
+So, we did what we know how to do, and eventually,
+
+1511
+01:14:24,900 --> 01:14:27,540
+we figured out a lot of things didn't work.
+
+1512
+01:14:27,540 --> 01:14:32,010
+Eventually, we figured out a kind of rhythm for making and then evaluating research bets.
+
+1513
+01:14:32,010 --> 01:14:34,740
+And all far from perfect, obviously,
+
+1514
+01:14:34,740 --> 01:14:40,130
+but we did find a gradient that we could kind of progress along,
+
+1515
+01:14:40,130 --> 01:14:45,900
+and we figured out how to get the resources that very smart people needed,
+
+1516
+01:14:45,900 --> 01:14:52,050
+and how to make sure that we were not completely getting lost in the wilderness.
+
+1517
+01:14:52,050 --> 01:14:55,970
+And over some number of years, mostly chaotic stumbling,
+
+1518
+01:14:55,970 --> 01:14:59,510
+we eventually made most of the big discoveries.
+
+1519
+01:14:59,510 --> 01:15:00,660
+You know,
+
+1520
+01:15:00,660 --> 01:15:05,670
+what started as the unsupervised sentiment neuron paper turned into GPT-1 and then,
+
+1521
+01:15:05,670 --> 01:15:07,370
+eventually, GPT whatever.
+
+1522
+01:15:07,610 --> 01:15:14,030
+The scaling laws work that gave us the confidence not only by the compute,
+
+1523
+01:15:14,030 --> 01:15:21,310
+but the understanding about how to scale up our models sort of came together and through,
+
+1524
+01:15:21,310 --> 01:15:23,890
+and many other things, too.
+
+1525
+01:15:23,890 --> 01:15:30,280
+Through this process, we learned things like the idea of leaderboards that worked.
+
+1526
+01:15:31,260 --> 01:15:36,670
+We also learned the incredible power of external demos for an eminent person whom the researchers
+
+1527
+01:15:36,670 --> 01:15:38,370
+really wanted to impress.
+
+1528
+01:15:38,370 --> 01:15:43,500
+And then we learned a bunch of things that didn't work, like fake deadlines.
+
+1529
+01:15:43,500 --> 01:15:47,660
+That has to be so disorienting to live through that experience.
+
+1530
+01:15:47,660 --> 01:15:51,810
+You had 12 people in an apartment, don't even have a whiteboard,
+
+1531
+01:15:51,810 --> 01:15:54,110
+and don't know what to do.
+
+1532
+01:15:54,110 --> 01:15:57,940
+Fast-forward a decade, and you have a billion people using...
+
+1533
+01:15:57,940 --> 01:15:59,610
+Very strange experience.
+
+1534
+01:15:59,610 --> 01:16:01,800
+Do you keep a journal?
+
+1535
+01:16:02,010 --> 01:16:04,540
+When my kid was born, my first kid,
+
+1536
+01:16:04,540 --> 01:16:10,980
+I would get home at the end of the day and be rocking him to sleep and just talk to him or whatever.
+
+1537
+01:16:11,190 --> 01:16:12,270
+So I was just like,
+
+1538
+01:16:12,270 --> 01:16:15,510
+"Need to come up with things to talk about," so I would just tell him about my day and what we were
+
+1539
+01:16:15,510 --> 01:16:16,250
+struggling with,
+
+1540
+01:16:16,250 --> 01:16:18,350
+and kind of like what I was worried about and what was happening.
+
+1541
+01:16:18,350 --> 01:16:21,400
+It was kind of fun for me to do, and I was like, "This is sort of interesting,
+
+1542
+01:16:21,400 --> 01:16:23,300
+and someday it'll be interesting for him to have this."
+
+1543
+01:16:23,300 --> 01:16:24,790
+So, I started writing to him.
+
+1544
+01:16:24,790 --> 01:16:26,600
+Every Sunday, I would write him a letter.
+
+1545
+01:16:26,600 --> 01:16:28,880
+I would just talk, and then I would write it down.
+
+1546
+01:16:28,880 --> 01:16:30,850
+I only ever did eight of them or something.
+
+1547
+01:16:30,850 --> 01:16:32,340
+How many kids do you have?
+
+1548
+01:16:32,340 --> 01:16:33,050
+Two.
+
+1549
+01:16:33,050 --> 01:16:33,750
+Okay.
+
+1550
+01:16:33,750 --> 01:16:35,560
+Bezos has this great line about building Amazon.
+
+1551
+01:16:35,560 --> 01:16:37,960
+He's like, "We're trying to do stuff that we can tell our grandkids about,
+
+1552
+01:16:37,960 --> 01:16:39,100
+that we're proud of," right?
+
+1553
+01:16:39,100 --> 01:16:40,550
+And those things are hard.
+
+1554
+01:16:40,550 --> 01:16:42,710
+The fact that you were writing to your son...
+
+1555
+01:16:42,710 --> 01:16:43,620
+Oh, man.
+
+1556
+01:16:43,620 --> 01:16:44,880
+Keep writing the letters.
+
+1557
+01:16:44,880 --> 01:16:46,980
+And if you don't do that, this is real quick,
+
+1558
+01:16:46,980 --> 01:16:49,740
+just because I've read enough books about this, most of the time, guess what?
+
+1559
+01:16:49,740 --> 01:16:51,640
+Founders don't write autobiographies when they're 40.
+
+1560
+01:16:51,640 --> 01:16:53,760
+They write them when they're 70, and they're looking back,
+
+1561
+01:16:53,760 --> 01:16:57,390
+and they wish they could do it again, and so much has been lost to the sands of time.
+
+1562
+01:16:57,390 --> 01:16:58,660
+They all repeat this.
+
+1563
+01:16:58,660 --> 01:17:00,280
+They're like, "I wish I journaled."
+
+1564
+01:17:00,280 --> 01:17:02,800
+So, even if you don't do it, you have enough resources?
+
+1565
+01:17:02,800 --> 01:17:06,220
+What I would do is have a book written, even if it's for internal purposes only.
+
+1566
+01:17:06,220 --> 01:17:08,070
+Have you ever read "The Little Kingdom" by Michael Moritz?
+
+1567
+01:17:08,070 --> 01:17:09,150
+I never read it.
+
+1568
+01:17:09,150 --> 01:17:10,220
+Oh, you have to.
+
+1569
+01:17:10,220 --> 01:17:12,200
+It's the first six-year history of Apple written by Michael Moritz.
+
+1570
+01:17:12,200 --> 01:17:12,880
+Yeah.
+
+1571
+01:17:12,880 --> 01:17:14,480
+Isn't it crazy that he wrote that book?
+
+1572
+01:17:14,480 --> 01:17:15,550
+He's a phenomenal writer.
+
+1573
+01:17:15,550 --> 01:17:16,620
+He's a great writer.
+
+1574
+01:17:16,620 --> 01:17:17,560
+Like, crazy writer.
+
+1575
+01:17:17,560 --> 01:17:18,430
+Beautiful writer.
+
+1576
+01:17:18,430 --> 01:17:20,810
+Winds up being one of the best venture capitalists of all time, I guess.
+
+1577
+01:17:20,810 --> 01:17:21,490
+Yeah.
+
+1578
+01:17:21,490 --> 01:17:22,820
+But the point is to have...
+
+1579
+01:17:22,820 --> 01:17:24,940
+That book ends, Steve hasn't even been kicked out of Apple yet.
+
+1580
+01:17:24,940 --> 01:17:25,620
+Yeah.
+
+1581
+01:17:25,620 --> 01:17:26,950
+So, you get what actually happened.
+
+1582
+01:17:26,950 --> 01:17:28,150
+You're going to want this.
+
+1583
+01:17:28,150 --> 01:17:31,180
+You might not want it now, but you're damn sure going to want it when you're 60 or 70.
+
+1584
+01:17:31,180 --> 01:17:33,560
+The thing that was so interesting was the mindset of writing to your kid.
+
+1585
+01:17:33,560 --> 01:17:35,020
+Like, you really can't hide behind anything.
+
+1586
+01:17:35,160 --> 01:17:37,900
+Like, you're like, "I really care what my kid's going to think about me," so like,
+
+1587
+01:17:37,900 --> 01:17:39,770
+"This thing happened, you know, didn't feel great about it,
+
+1588
+01:17:39,770 --> 01:17:41,940
+better do it differently next week." Like, it was a very interesting,
+
+1589
+01:17:41,940 --> 01:17:43,180
+extremely interesting mental framework.
+
+1590
+01:17:43,180 --> 01:17:45,340
+Maybe I'll find some way to do it again.
+
+1591
+01:17:45,340 --> 01:17:47,130
+Not maybe, you're going to do it.
+
+1592
+01:17:47,130 --> 01:17:47,860
+Okay.
+
+1593
+01:17:47,860 --> 01:17:49,480
+Sam, thanks for taking the time.
+
+1594
+01:17:49,480 --> 01:17:50,740
+This was awesome, man.
+
+1595
+01:17:50,740 --> 01:17:51,640
+Thank you.
+
+1596
+01:17:51,640 --> 01:17:52,550
+Appreciate it.
+
+1597
+01:17:53,460 --> 01:17:55,510
+I hope you enjoyed this episode.
+
+1598
+01:17:55,510 --> 01:17:58,800
+Please remember to subscribe, wherever you're listening and leave a review.
+
+1599
+01:17:58,800 --> 01:18:01,840
+And make sure you listen to my other podcast, Founders.
+
+1600
+01:18:01,840 --> 01:18:03,110
+For almost a decade,
+
+1601
+01:18:03,110 --> 01:18:05,880
+I've obsessively read over 400 biographies of history's greatest entrepreneurs,
+
+1602
+01:18:05,880 --> 01:18:08,380
+searching for ideas that you can use in your work.
+
+1603
+01:18:08,380 --> 01:18:12,420
+Most of the guests you hear on this show first found me through Founders.
+
