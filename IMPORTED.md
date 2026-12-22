@@ -52,5 +52,6 @@
 | 6 Minute English | 2026-12-03-Is ignoring someone ever OK？ | 2026-12-21 | 103 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
 | 6 Minute English | 2026-12-10-The future of Vietnam’s coffee | 2026-12-21 | 109 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
 | 6 Minute English | 2026-12-17-How to enjoy winter | 2026-12-21 | 113 | 改播官网干净版音频（downloads.bbc.co.uk），字幕对齐干净版时间轴 |
+| 思文，败类 | 1-叛逆妇女王思文的简短自述 | 2026-12-22 | 1672 | 本机转录+审校后，向日葵逐句复核修正21处再导入；原音频时间轴（首句72.47s片头音乐后） |
 
 注：BBC RSS 为 Triton 动态广告插入，宣传段长度随会话/UA 变化，字幕无法与 RSS 音频对齐；2026-12-21 起 Meridian 中 30 集 BBC 全部改播官网干净版音频，仓库字幕为干净版时间轴。06-18、07-16 两集漏转段落已于 2026-12-21 晚补全（06-18 增至 112 句、07-16 增至 110 句）并重新导入 Meridian。

@@ -46,14 +46,17 @@
       "guid": "xyz-64230458179eec533195b9f4",
       "episode_link": "https://www.xiaoyuzhoufm.com/episode/64230458179eec533195b9f4",
       "official_transcript_url": null,
-      "status": "done",
+      "status": "imported",
       "result": {
         "files": [
           "思文，败类/1-叛逆妇女王思文的简短自述.srt",
           "思文，败类/1-叛逆妇女王思文的简短自述.json"
         ],
         "segment_count": 1672,
-        "note": "本机 faster-whisper-large-v3 GPU 全量转录；逐句通读审校+疑点片段高精度复听+第二轮独立复查并校验格式。已核对宝鸡/宝中、南怀瑾/老子、程璐、上野千鹤子、芭克、人工造口等专名术语。102-103 姥姥电话原话较含混，保留原转写未强行改写。时间轴未平移，末句 2865.68s < duration_sec。"
+        "note": "本机 faster-whisper-large-v3 GPU 全量转录；逐句通读审校+疑点片段高精度复听+第二轮独立复查并校验格式。已核对宝鸡/宝中、南怀瑾/老子、程璐、上野千鹤子、芭克、人工造口等专名术语。102-103 姥姥电话原话较含混，保留原转写未强行改写。时间轴未平移，末句 2865.68s < duration_sec。",
+        "imported_at": "2026-12-22",
+        "muse_corrections": 21,
+        "muse_review": "逐句复核1672句，修正21处（代词她/她们11处、的/地/得8处、中医→综艺、一两副→一两服）；对齐核对：实测音频3021.96s，首句72.47s（片头音乐后），末句2865.68s后为片尾曲。另有约30处存疑未改（听不清/语序），不影响导入。"
       }
     },
     {
