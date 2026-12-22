@@ -366,8 +366,15 @@
       "guid": "xyz-67bd6b16606e5c5940b3c3d8",
       "episode_link": "https://www.xiaoyuzhoufm.com/episode/67bd6b16606e5c5940b3c3d8",
       "official_transcript_url": null,
-      "status": "pending",
-      "result": null
+      "status": "done",
+      "result": {
+        "files": [
+          "思文，败类\\74-去！没见过的世界.srt",
+          "思文，败类\\74-去！没见过的世界.json"
+        ],
+        "segment_count": 337,
+        "note": "本机large-v3批量解码112大段，按标点比例切分337条；逐句审校：修正主播/节目名、信息茧房、篮球/NBA、女刊男刊《悟空传》、《花木兰》、默多克/邓文迪、我见犹怜、工具化、井井有条、鲁豫、东方明珠、诺巴顿牙膏口播/安瓶/牙菌斑/牙线、徐文兵伤心概念、广告信任、武志红、王菲/小红莓/邓丽君、静安寺/巨鹿路/进贤路、宜家自提、拓展边界等；存疑个别口语保留。"
+      }
     },
     {
       "item_id": 360,
