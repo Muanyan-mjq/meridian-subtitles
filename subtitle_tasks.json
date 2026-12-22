@@ -557,8 +557,15 @@
       "guid": "xyz-687ccedfa9dec9250038ddb7",
       "episode_link": "https://www.xiaoyuzhoufm.com/episode/687ccedfa9dec9250038ddb7",
       "official_transcript_url": null,
-      "status": "pending",
-      "result": null
+      "status": "done",
+      "result": {
+        "files": [
+          "思文，败类\\85-天气这么热，我们还有心情养生吗？.srt",
+          "思文，败类\\85-天气这么热，我们还有心情养生吗？.json"
+        ],
+        "segment_count": 176,
+        "note": "本机large-v3批量解码124大段，按标点比例切分176条；逐句审校：修正主播名、三伏天养生局/方回春堂/五指毛桃/薏米、徐文兵《黄帝内经四季养生法》、肾精/肾水、腋下生风、腠理、空调衫、冬病夏治、三伏灸、运化、六味地黄丸、湿邪/痰邪、养脾胃、李辛《精神健康讲记》、八段锦/站桩、三焦小肠、心火炽盛、阿胶/固元膏/滋腻、内湿/外湿、除湿袋/除湿机、藿香正气水/阴暑/中暑/中成药、营气卫气/固摄、晚酌的流派、淌汗、倾倒垃圾、《黄帝内经》等。"
+      }
     },
     {
       "item_id": 343,
