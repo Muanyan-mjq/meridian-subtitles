@@ -243,8 +243,15 @@
       "guid": "xyz-67308951f373fe5d4d1a4153",
       "episode_link": "https://www.xiaoyuzhoufm.com/episode/67308951f373fe5d4d1a4153",
       "official_transcript_url": null,
-      "status": "pending",
-      "result": null
+      "status": "done",
+      "result": {
+        "files": [
+          "思文，败类/63-保持自我更新，人生就永远有新故事可讲.srt",
+          "思文，败类/63-保持自我更新，人生就永远有新故事可讲.json"
+        ],
+        "segment_count": 1721,
+        "note": "本机 faster-whisper-large-v3 GPU 全量转录并逐句全文审校、第二轮复查。修正思文/袁袁、爹味、遣词造句、惜字如金、黄金末期、纸媒、面露难色、阈值、买房/周期、舒适区、李安、大师地位、陈嘉映、《安娜·卡列尼娜》、吐纳导引术、独立女性、陈奕迅、wake up/unawaken等大量专名、同音错字、代词、的/地/得、标点；删除18处重复/尾部音乐幻觉（1739→1721段，末尾保留两位主播各一句拜拜）。存疑听感：原第872段"
+      }
     },
     {
       "item_id": 338,
