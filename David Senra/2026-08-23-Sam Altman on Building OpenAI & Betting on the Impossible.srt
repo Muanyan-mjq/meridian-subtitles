@@ -7,47 +7,47 @@ I just brought up Tobi Lütke and the fact that I recorded with him previously.
 Why'd you say that you think he's one of the most interesting CEOs right now?
 
 3
-00:00:10,180 --> 00:00:14,320
+00:00:10,700 --> 00:00:16,240
 One of the things that struck me the most about Tobi is in the very early days of AI,
 
 4
-00:00:14,320 --> 00:00:16,910
+00:00:16,240 --> 00:00:20,500
 and then at every moment along the curve that it's developed,
 
 5
-00:00:16,910 --> 00:00:18,720
+00:00:20,500 --> 00:00:23,500
 he has been the most forward-leaning CEO.
 
 6
-00:00:18,890 --> 00:00:21,790
+00:00:23,500 --> 00:00:25,720
 He's in there writing the software himself.
 
 7
-00:00:21,790 --> 00:00:24,030
+00:00:25,720 --> 00:00:27,000
 He is experimenting with it.
 
 8
-00:00:24,030 --> 00:00:27,620
+00:00:27,000 --> 00:00:31,450
 He sends us extremely detailed feedback on the product offering,
 
 9
-00:00:27,620 --> 00:00:29,960
+00:00:31,450 --> 00:00:33,360
 on the capabilities of the models.
 
 10
-00:00:29,960 --> 00:00:35,230
+00:00:33,360 --> 00:00:38,080
 Before anybody else was saying this, he was like, "We are not an NPC company,
 
 11
-00:00:35,230 --> 00:00:38,240
+00:00:38,080 --> 00:00:39,980
 and thus we are going to adopt agents.
 
 12
-00:00:38,240 --> 00:00:40,330
+00:00:39,980 --> 00:00:41,200
 Otherwise we're totally screwed.
 
 13
-00:00:40,330 --> 00:00:42,900
+00:00:41,200 --> 00:00:42,900
 We're going to build it ourself."
 
 14
@@ -55,43 +55,43 @@ We're going to build it ourself."
 Every time I talk to him, he is at the edge of what anyone, CEO or not, is doing.
 
 15
-00:00:47,370 --> 00:00:48,540
+00:00:47,370 --> 00:00:48,320
 He builds himself.
 
 16
-00:00:48,540 --> 00:00:49,710
+00:00:48,320 --> 00:00:48,580
 He understands it.
 
 17
-00:00:49,710 --> 00:00:53,980
+00:00:48,580 --> 00:00:55,940
 He has a great, deep feel, and he is always six, eight months ahead of any other CEO.
 
 18
-00:00:54,220 --> 00:00:58,050
+00:00:55,940 --> 00:00:59,040
 Do you remember when he wrote, I think this was probably like a year and a half ago,
 
 19
-00:00:58,050 --> 00:01:00,000
+00:00:59,040 --> 00:01:02,480
 maybe 2024, he wrote that letter saying that,
 
 20
-00:01:00,000 --> 00:01:04,200
+00:01:02,480 --> 00:01:05,040
 "The first thing you have to do is see if AI can solve your problem." And then even back then,
 
 21
-00:01:04,200 --> 00:01:07,280
+00:01:05,040 --> 00:01:08,300
 it was maybe, I don't know, 18 months, 24 months ago, people went crazy.
 
 22
-00:01:07,280 --> 00:01:08,870
+00:01:09,620 --> 00:01:10,540
 They thought it was ridiculous.
 
 23
-00:01:08,870 --> 00:01:10,460
+00:01:10,540 --> 00:01:11,160
 They thought it was ridiculous.
 
 24
-00:01:10,460 --> 00:01:11,850
+00:01:11,160 --> 00:01:11,850
 This is my point.
 
 25

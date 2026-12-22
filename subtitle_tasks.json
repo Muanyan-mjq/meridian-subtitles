@@ -1000,7 +1000,8 @@
         "imported_at": "2026-12-22T16:00:33+08:00",
         "muse_corrections": 0,
         "muse_review": "2026-12-22 Muse 逐句复核修正0段/粗段后导入；存疑3处未强改：1438 use RL to beat this video（官网稿同此，未改）；1002-1003 work that maybe does require genius-level intelligence（官网稿同此，疑漏not，未改）；597 Kelly/1361 Ludvig 官网稿同此拼写，未改",
-        "alignment_fix": "2026-12-22 实测：三种UA下载Megaphone音频完全一致4696.32s（has-ads:0，无DAI）；全局及5分钟窗偏移±0.15s内，句界提前中位0.18s，整体后移0.18s重导入Meridian（1603段）"
+        "alignment_fix": "2026-12-22 实测：三种UA下载Megaphone音频完全一致4696.32s（has-ads:0，无DAI）；全局及5分钟窗偏移±0.15s内，句界提前中位0.18s，整体后移0.18s重导入Meridian（1603段）",
+        "alignment_fix_2": "2026-12-22 Marius 反馈第三句多停约3秒、后面提前。实测（whisper词级时间戳+静音边界）：非全程偏移，开头186粗段之首段内部按标点匀速切分误差——第3段实际10.70s发声（字幕10.18s）、句内停顿11.95-13.24s，第5段实际20.50s（字幕16.91s，提前3.6s），第8段实际27.00s（字幕24.03s），第14段42.90s锚点恢复；第二块第17-24段最大提前2.5s（第20段实际62.48s vs 字幕60.00s），第25段起恢复；中段2300s抽查对齐±1s内。已重排第3-13、15-24段时间（文本段数不变）重导入，segmentCount=1603。"
       }
     }
   ],
