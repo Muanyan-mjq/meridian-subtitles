@@ -387,8 +387,15 @@
       "guid": "xyz-67c68e0fb0167b8db95dc133",
       "episode_link": "https://www.xiaoyuzhoufm.com/episode/67c68e0fb0167b8db95dc133",
       "official_transcript_url": null,
-      "status": "pending",
-      "result": null
+      "status": "done",
+      "result": {
+        "files": [
+          "思文，败类\\75-为什么身处高山，我们更容易接近自我？.srt",
+          "思文，败类\\75-为什么身处高山，我们更容易接近自我？.json"
+        ],
+        "segment_count": 335,
+        "note": "本机large-v3批量解码104大段，按标点比例切分335条；逐句审校：修正主播/节目名、始祖鸟/《高山教她的第一堂课》、杨小华/周毅君、内啡肽、国际高山向导、横看成岭侧成峰、愚公移山、臣服/接纳/无为/大我、尼采、大自然不评判、宝鸡岐山、舐犊情深、《黑镜》、出厂设置、双子山、李诞、千步山、旷野、喜马拉雅式/阿尔卑斯式登山、华山/失恋、蝴蝶效应/重启人生等；存疑个别口语保留。"
+      }
     },
     {
       "item_id": 355,
