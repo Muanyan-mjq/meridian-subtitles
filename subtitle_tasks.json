@@ -546,8 +546,15 @@
       "guid": "xyz-68e7a7bd525f51df38759958",
       "episode_link": "https://www.xiaoyuzhoufm.com/episode/68e7a7bd525f51df38759958",
       "official_transcript_url": null,
-      "status": "pending",
-      "result": null
+      "status": "done",
+      "result": {
+        "files": [
+          "思文，败类/91-日常生活，让我又悟出了点啥？第五弹.srt",
+          "思文，败类/91-日常生活，让我又悟出了点啥？第五弹.json"
+        ],
+        "segment_count": 1051,
+        "note": "魔搭CPU medium 全量转录粗稿，本机逐句全文审校、第二轮复查。修正思文/袁袁、播音名、悟出、功利、《冰血暴》《旺角卡门》、站如松坐如钟、姜Dora、社会经验、不近人情、寓言故事、冰血暴、守护神、抑制/搞砸/挫折/德不配位等大量同音错字、专名、代词、的/地/得、标点；删除末尾1段字幕组幻觉（1052→1051段）。存疑听感：原第6段演讲老师姓名"
+      }
     },
     {
       "item_id": 337,
