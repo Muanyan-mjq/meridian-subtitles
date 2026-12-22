@@ -985,7 +985,8 @@
         "note": "英文集：本机faster-whisper large-v3批量解码186段（约21.9x实时，全程214秒）用于时间轴，文本逐句对照官网完整逐字稿校对/aligned（15816词，96.1%直接匹配；官网稿含David Senra/Sam Altman说话人标记），按标点切分1603条，时间严格递增，起点2.42s，末句4692.42s≤音频4696.32s；保留英文原文，未套用《思文，败类》命名；存疑人名拼写以官网为准（如Tobi Lütke、Codex、OpenAI等）。所有播客任务清零。",
         "imported_at": "2026-12-22T16:00:33+08:00",
         "muse_corrections": 0,
-        "muse_review": "2026-12-22 Muse 逐句复核修正0段/粗段后导入；存疑3处未强改：1438 use RL to beat this video（官网稿同此，未改）；1002-1003 work that maybe does require genius-level intelligence（官网稿同此，疑漏not，未改）；597 Kelly/1361 Ludvig 官网稿同此拼写，未改"
+        "muse_review": "2026-12-22 Muse 逐句复核修正0段/粗段后导入；存疑3处未强改：1438 use RL to beat this video（官网稿同此，未改）；1002-1003 work that maybe does require genius-level intelligence（官网稿同此，疑漏not，未改）；597 Kelly/1361 Ludvig 官网稿同此拼写，未改",
+        "alignment_fix": "2026-12-22 实测：三种UA下载Megaphone音频完全一致4696.32s（has-ads:0，无DAI）；全局及5分钟窗偏移±0.15s内，句界提前中位0.18s，整体后移0.18s重导入Meridian（1603段）"
       }
     }
   ],
