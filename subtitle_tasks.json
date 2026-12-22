@@ -641,8 +641,15 @@
       "guid": "xyz-68bfcc9a2c82c9dcca77cd31",
       "episode_link": "https://www.xiaoyuzhoufm.com/episode/68bfcc9a2c82c9dcca77cd31",
       "official_transcript_url": null,
-      "status": "pending",
-      "result": null
+      "status": "done",
+      "result": {
+        "files": [
+          "思文，败类\\89-中式血脉觉醒.srt",
+          "思文，败类\\89-中式血脉觉醒.json"
+        ],
+        "segment_count": 184,
+        "note": "本机large-v3批量解码131大段，按标点比例切分184条；逐句审校：修正主播/节目名、Off&Relax桂花系列口播（焕亮/毛躁/报暗号）、翡翠（珠圆玉润/羊脂玉/玻璃种冰种）、焙火/贵茶、红木家具/实木家具、金丝楠/斑竹、千层底布鞋、薏米爆米花、正安山药鸡内金/山楂条、名家/张大千、返璞归真/聚酯纤维/暗纹、《金瓶梅》西门庆/暴发户、治未病、篆书/大篆小篆、刘小样《平原上的娜拉》/张悦、宝鸡岐山/韭菜小麦/玉米结穗、曹丕、阿胶、商丘人/老鸹窝/山西移民/高适、西藏血统高反、蟠桃会、汉服、DNA检测等。"
+      }
     },
     {
       "item_id": 351,
