@@ -408,8 +408,15 @@
       "guid": "xyz-67d27a71e924d4525a4ce165",
       "episode_link": "https://www.xiaoyuzhoufm.com/episode/67d27a71e924d4525a4ce165",
       "official_transcript_url": null,
-      "status": "pending",
-      "result": null
+      "status": "done",
+      "result": {
+        "files": [
+          "思文，败类\\76-乐观，真的会让人命好吗？.srt",
+          "思文，败类\\76-乐观，真的会让人命好吗？.json"
+        ],
+        "segment_count": 405,
+        "note": "本机large-v3批量解码120大段，按标点比例切分405条；逐句审校：修正主播/节目名、孤独与悲观、张德芬、智障儿童欢乐多、配得感、未雨绸缪、Spicy Comedy/Nora、雅诗兰黛智妍胶原霜/类肉毒肽、放浪形骸、面试/初筛/怯生生、圆圆的勇敢、裸辞、公众号写作与个体阅读、私事分享、西安电子科技大学/通信工程/挂科、深圳IT红利、得病/养病/《动物世界》、吸引力法则、《秘密》、中医信条、朋友借钱不还、兰小欢《置身事内》后记、苏轼、国歌?（唱啊跳的）等；存疑个别口语保留。"
+      }
     },
     {
       "item_id": 354,
