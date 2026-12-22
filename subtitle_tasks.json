@@ -205,8 +205,15 @@
       "guid": "xyz-66b33a35e0957daebd8b32c9",
       "episode_link": "https://www.xiaoyuzhoufm.com/episode/66b33a35e0957daebd8b32c9",
       "official_transcript_url": null,
-      "status": "pending",
-      "result": null
+      "status": "done",
+      "result": {
+        "files": [
+          "思文，败类\\55-老年生活大畅想：健康、智慧与两室一厅.srt",
+          "思文，败类\\55-老年生活大畅想：健康、智慧与两室一厅.json"
+        ],
+        "segment_count": 123,
+        "note": "本机 large-v3 批量解码 119 大段（21.7x），逐句通读审校后按标点切分 123 条；修正主播/节目名“思文、袁袁”《思文，败类》、小雨伞保险口播、伊藤比吕美《初老的女人》《闭经记》、塞林格《九故事》《麦田里的守望者》、梁文道/随机波动、《燃情克利夫兰》、Victoria Chase、纪录片、浦东滨江、《困在时间里的父亲》、六十而耳顺/七十而从心所欲不逾矩/三十而立/四十而不惑/五十而知天命、亚里士多德、静安公园、作息、尤克里里、人工造瘘、蔡崇达《命运》等；时间单调覆盖至 2827.08s（音频 2831s）。存疑口语保留。"
+      }
     },
     {
       "item_id": 361,
@@ -405,8 +412,15 @@
       "guid": "xyz-67b2aa2f606e5c5940eb071c",
       "episode_link": "https://www.xiaoyuzhoufm.com/episode/67b2aa2f606e5c5940eb071c",
       "official_transcript_url": null,
-      "status": "pending",
-      "result": null
+      "status": "done",
+      "result": {
+        "files": [
+          "思文，败类\\72-与戴锦华聊天：生命这本账，最终会被平掉.srt",
+          "思文，败类\\72-与戴锦华聊天：生命这本账，最终会被平掉.json"
+        ],
+        "segment_count": 153,
+        "note": "本机 large-v3 批量解码 121 大段，逐句通读审校后按标点切分 153 条；修正“思文、袁袁”《思文，败类》、戴锦华、青葱计划（中国导演协会）、平遥影展藏龙/卧虎、自传、倾诉、纳西索斯、代际、夕阳工业、站着说话不腰疼、balzac 35岁、内耗、里德舅妈、恶意贬义、抱独身主义、4-2-1综合症、望女成凤/望子成龙、《好东西》、《赛博格时代的爱情面面观》、以此为生等；第90段原转录 60 秒重复“对对对”已按上下文清理为“终于建立了你的羁绊，对对对。”；时间单调覆盖至 2904.87s（音频 2919s）。存疑处保留或按语义最低限度整理。"
+      }
     },
     {
       "item_id": 364,
@@ -990,6 +1004,6 @@
       }
     }
   ],
-  "updated_at": "2026-12-22T16:00:33+08:00",
+  "updated_at": "2026-12-22T17:15:51+08:00",
   "additional_shows_note": "tasks 中 item_id=421 为 David Senra 单集任务（show 字段区分），其余 38 集为思文，败类；顶层 show/purpose 指思文，败类那组"
 }
