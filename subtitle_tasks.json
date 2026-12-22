@@ -620,8 +620,15 @@
       "guid": "xyz-68ad5b1d293471fed48554e6",
       "episode_link": "https://www.xiaoyuzhoufm.com/episode/68ad5b1d293471fed48554e6",
       "official_transcript_url": null,
-      "status": "pending",
-      "result": null
+      "status": "done",
+      "result": {
+        "files": [
+          "思文，败类\\88-三年不上班，我们的安全感来自哪里？.srt",
+          "思文，败类\\88-三年不上班，我们的安全感来自哪里？.json"
+        ],
+        "segment_count": 214,
+        "note": "本机large-v3批量解码122大段，按标点比例切分214条；逐句审校：修正主播名、蚂蚁保长钱保口播、三星李富真、笑果文化、活期账户、《小狗钱钱》、复利/指数级、尤克里里、房贷、胡曼黎《蛮好的人生》、儒释道融合（拿得起放得下）、贾宝玉、心如磐石等；口播段落保留。"
+      }
     },
     {
       "item_id": 357,
