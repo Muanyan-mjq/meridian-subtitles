@@ -599,8 +599,15 @@
       "guid": "xyz-68a2e9b642cc2798e7264e29",
       "episode_link": "https://www.xiaoyuzhoufm.com/episode/68a2e9b642cc2798e7264e29",
       "official_transcript_url": null,
-      "status": "pending",
-      "result": null
+      "status": "done",
+      "result": {
+        "files": [
+          "思文，败类\\87-低能量人也能好好生活的清单.srt",
+          "思文，败类\\87-低能量人也能好好生活的清单.json"
+        ],
+        "segment_count": 158,
+        "note": "本机large-v3批量解码119大段，按标点比例切分158条；逐句审校：修正主播/节目名、容貌焦虑/钝感力、郁滞型/郁滞体质、i一点、频道、social、诺巴顿口播（蜂王浆/乳香/粉盐/纪梵希调香/香型/大促/梦游仙境礼盒）、《精气神养生法》张其成/养气七法（少言语、戒色欲、薄滋味、咽津液、莫嗔怒、美饮食、少思虑）、《寿亲养老新书》、P人、断舍离、李辛《儿童健康讲记》、梁冬、祈祷/观音等；低置信处按上下文校正。"
+      }
     },
     {
       "item_id": 334,
