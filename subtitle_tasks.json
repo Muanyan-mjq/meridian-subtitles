@@ -184,6 +184,20 @@
       "result": null
     },
     {
+      "item_id": 377,
+      "episode": 55,
+      "title": "老年生活大畅想：健康、智慧与两室一厅",
+      "published_at": "2024-08-07",
+      "audio_url": "https://media.xyzcdn.net/lgSDs2e4lv8_FHaIP3HT-BO1onWY.m4a",
+      "duration_sec": 2831,
+      "speech_start_offset_sec": 0,
+      "guid": "xyz-66b33a35e0957daebd8b32c9",
+      "episode_link": "https://www.xiaoyuzhoufm.com/episode/66b33a35e0957daebd8b32c9",
+      "official_transcript_url": null,
+      "status": "pending",
+      "result": null
+    },
+    {
       "item_id": 361,
       "episode": 60,
       "title": "如何面对你，我俗气的恶意",
@@ -291,6 +305,20 @@
       "speech_start_offset_sec": 0,
       "guid": "xyz-6791e46f247d51713ccaf29e",
       "episode_link": "https://www.xiaoyuzhoufm.com/episode/6791e46f247d51713ccaf29e",
+      "official_transcript_url": null,
+      "status": "pending",
+      "result": null
+    },
+    {
+      "item_id": 376,
+      "episode": 72,
+      "title": "与戴锦华聊天：生命这本账，最终会被平掉",
+      "published_at": "2025-02-17",
+      "audio_url": "https://media.xyzcdn.net/64228877179eec53318a7182/ljg0MRvoctp1Vpb2E--ld4x2ClXI.m4a",
+      "duration_sec": 2919,
+      "speech_start_offset_sec": 0,
+      "guid": "xyz-67b2aa2f606e5c5940eb071c",
+      "episode_link": "https://www.xiaoyuzhoufm.com/episode/67b2aa2f606e5c5940eb071c",
       "official_transcript_url": null,
       "status": "pending",
       "result": null
@@ -664,6 +692,6 @@
       "result": null
     }
   ],
-  "updated_at": "2026-12-22T12:50:25+08:00",
+  "updated_at": "2026-12-22T12:54:22+08:00",
   "additional_shows_note": "tasks 中 item_id=421 为 David Senra 单集任务（show 字段区分），其余 38 集为思文，败类；顶层 show/purpose 指思文，败类那组"
 }
